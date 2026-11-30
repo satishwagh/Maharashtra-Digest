@@ -1,0 +1,807 @@
+{
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30T10:29:14.334Z",
+  "cities": {
+    "mumbai": {
+      "politics": [
+        {
+          "id": "mumbai-politics-0-1796034548592",
+          "title": "Manisha Mhaiskar set to be Maharashtra’s second woman Chief Secretary - The Indian Express",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWnB0VmlIQl9PVHliUVpqNmw5TU9veVlzcjg4dDlzZndGa19VaGxpMzc2Y1A2Yy1aNkU1RlJQcEl3WFdITkNfVERfLTRWb2wtMlpQWEhmWHVuQ3BLeWJhdE44ZTJ1TWw3MXdFYmRXVDNPZzg5eHlJLUZ0MVg5VzRGSmRHT3RGaEEzZ0xJYkN4TTNuSmJwZ29JWTJtX0l6cldjTk8wZGFsLTNFZER3U0N2Z3l6WkJsQdIBvAFBVV95cUxNVWhYbjVwNmJXQlNDVlN5bTBLUlZsaXBzSlRjZ0RBY0k1blpBOFpXeVNzVnV1SnNqbzJzWGlrU3JodjFzX1VTdlRhUU1pRjNQZVVub3ByYmVJei1vMGRWcnlLc19oSkZ2bW02N2RGLUJ2Q0R4TEdST1kwVzJZM3ZDLXJ1cmJKa0U4ZXhPYVltX3NXTDlMSGtsVklKUlh0aTRZb0pCVFBQcTd5OWYta25tYnVHVHpEZkZUbktGdA?oc=5",
+          "time": "3h ago",
+          "body": "Manisha Mhaiskar set to be Maharashtra’s second woman Chief Secretary  The Indian Express",
+          "category": "politics",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Manisha Mhaiskar set to be Maharashtra’s second woman Chief Secretary The Indian Express"
+            ],
+            "tldr": "Manisha Mhaiskar set to be Maharashtra’s second woman Chief Secretary The Indian"
+          }
+        },
+        {
+          "id": "mumbai-politics-1-1796034548592",
+          "title": "I Feel Immense Pain: NCP (SP) MLA Rohit Pawar Writes to Supriya Sule, Urges Her to Oppose Delimitation Bill - TheWire.in",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONzRsQW5SYU51SS0zTk9XR2RPRnRtaThpRWFVcG54YzlzcXY1elRvMDgxWTU0MWUzUVUtXzZwYi1KWjd0RnhUQjNmU1gxemdhakRoMHFMendocmZPVmFhVU02dWNzdlQ2MGxoR2ticFlDT2hNem9iUjZWSFQ5T3RKU0hIVmV6bm93TTBGUXFDY3FwOVFoekNqV3RjWVZYbXJzR2JxYVFjY2NMV2VT0gGyAUFVX3lxTFBtUDVTMTk3Z1NyMGp5WU44dlpzTG1fNXdqQUF1Q25qQjdUN3BQUUVnRXFZWlczSm11U3dPcGtYbjU0dVQ4OWtYaXJObkNNNVZWeHdTWUY5QU9tWHE1RWhvNXF1VEdJZ0hXYlVLVFVxRHE3U1FORThYRGE5Tm5kM1JETWoyb0xLTzR5X2hwUWhxZVNDTjBDSDJYcDZkT0hQYnhGUURUMmQ2MENDWGczcFc2bEE?oc=5",
+          "time": "2h ago",
+          "body": "I Feel Immense Pain: NCP (SP) MLA Rohit Pawar Writes to Supriya Sule, Urges Her to Oppose Delimitation Bill  TheWire.in",
+          "category": "politics",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "I Feel Immense Pain: NCP (SP) MLA Rohit Pawar Writes to Supriya Sule, Urges Her to Oppose Delimitation Bill TheWire.in"
+            ],
+            "tldr": "I Feel Immense Pain: NCP (SP) MLA Rohit Pawar Writes to Supriya Sule, Urges Her "
+          }
+        },
+        {
+          "id": "mumbai-politics-2-1796034548592",
+          "title": "Manisha Mhaiskar appointed Maharashtra Govt Chief Secretary - Hindusthan Samachar English",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbDFQUEY4cHBncGFUemFFTXVzM1I2bkc4cGRWQ2s5TGozeDBYWkdSeHFTbTRvcGFJdVJKY050YXNmREV6aXdoQmJCTnhJekEwelF6QlBHVjJwaDROQjd6LTFqYnQ3dkNYejJIeFp6UFNjVHRmcVFxNHVMcGtZN2R0d3d4WWEzeFVkaTZMUUwxUjhSUE0?oc=5",
+          "time": "3h ago",
+          "body": "Manisha Mhaiskar appointed Maharashtra Govt Chief Secretary  Hindusthan Samachar English",
+          "category": "politics",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Manisha Mhaiskar appointed Maharashtra Govt Chief Secretary Hindusthan Samachar English"
+            ],
+            "tldr": "Manisha Mhaiskar appointed Maharashtra Govt Chief Secretary Hindusthan Samachar "
+          }
+        },
+        {
+          "id": "mumbai-politics-4-1796034548592",
+          "title": "'Country’s interests more important than party': Uddhav urges Pawar to rethink delimitation - The New Indian Express",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQ0doQkQ4UjhqcmJxeHJJSXV1QVlaSm5OUG1GR1hiaDZfOGdNeGM3Nk1vQ1BMSDhJaXlxTVc5elR0M3VPVVNTRVNuVlJ5RVk2NW1aNEQwb0x6MXJ0NnZpeERRUVB3THNuTVJRa3BsaWhacUt4LVZfV0lCcEFybUxSVG4wbWxYR3JIZHVLTHViUjduVUNfYkNEdzNmNnBlZmNybWtvZm9SclBjSXJZcHpoQkZwRTVKbFhpRWdUQXFsejdicUNneGVEem1HUExCU2h1ZkMyVtIB4gFBVV95cUxQdHVvOHp2Z2VGUWY0bmp4T3V0SDk5N1haZHJGUHBuRXBjaFlibkh6czNiS2U1OEdQcHdQS3FBRW5qQXZMQ3FRbGJ5NXVlbTFrVlh0ZENoMjMyc2E5b3F6Q1VvcDh0YVhJRVZOUEtzYllDdTR2elFRRi1TSk0tT0tncGlmT0hRTWY5Ynh2R3NScjU2TUNNQ3V1ZXBTaFgxTmdOY3pYTVVWZmlLT1pEV2RVMnB6NFB4YVpxVk1PU0t5Nmg0aXJSNlowOWJwU3NON0JmaFZkemxkTFR0cTRuNTM5THZB?oc=5",
+          "time": "20h ago",
+          "body": "'Country’s interests more important than party': Uddhav urges Pawar to rethink delimitation  The New Indian Express",
+          "category": "politics",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "'Country’s interests more important than party': Uddhav urges Pawar to rethink delimitation The New Indian Express"
+            ],
+            "tldr": "'Country’s interests more important than party': Uddhav urges Pawar to rethink d"
+          }
+        },
+        {
+          "id": "mumbai-politics-5-1796034548592",
+          "title": "\"I support women’s reservation, but you are doing politics\": Thackeray opposes Delimitation Bill; questions committee composition - ANI News",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQb2pVd2lWbnoxVzJnR2s3cUlDY015cDdra3FhdGlrUzVsaWxrekxoUFBuOFUtMl9aZ3BLajNzMUl5N2loRWMwaU0zSk01UlBlZG5tZXVIcU9BS0R5SE9nZlkzQ29xTVRlMjFrNUZ3MWlla2NsbFFvQjZaX2lsZy0yNjdfQ09OT01QZjlKT2hVaHBCd3NuZmlHRXdISm5NeHFUNTd0VXMzR3A1NkFPLVBVQkdWejZMWGdFeUZDWjBGQVBaUTkwYmJ2NkRRcm5BckV4TGp1cDVJUWxPLVpZUlF1NzU0Q1ZYQkhhZzdtdkZPTnZxSVlnaVp0bWs5UjZ1Um5RX09xeHFuaVNwbnlUZzU5aTdUNHFiUQ?oc=5",
+          "time": "22h ago",
+          "body": "\"I support women’s reservation, but you are doing politics\": Thackeray opposes Delimitation Bill; questions committee composition  ANI News",
+          "category": "politics",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "\"I support women’s reservation, but you are doing politics\": Thackeray opposes Delimitation Bill; questions committee composition ANI News"
+            ],
+            "tldr": "\"I support women’s reservation, but you are doing politics\": Thackeray opposes D"
+          }
+        },
+        {
+          "id": "mumbai-politics-6-1796034548593",
+          "title": "Protein powder or medicine? New FDA rules draw a sharper line - The Indian Express",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPenkzOHJ3ZC1FOGRiNGp4V2dkN1lXQ0tNaExhLVdsN0NBQWpUVGZyNnNxTy1SY3U4bTMxSmpaS1FrUEVBWi1uRXdUdXdGd2pXOHI5ZkdrYmFKQVBhZjJwRGJ6VTh1S0hRN0pxU2hDbk1ZUGZYd2NQZkZ6N29aclVBY1gzM2FQTjllSXRab0V4a2lJOGs1RmFaNlcxZXI0bnVNNUZ3TjdKYzhpanc0ZVNTNV9LSXRicUdsUUHSAcABQVVfeXFMTV9lS1hlZG9pdk9WNm5tUklPbmxyVGt1cHQzZTRMTld5cjJzRjhNd1FYR0UwM2Fwb0FaTXc5OTRCbTU5aWU4MUF5ZEpZYnpObFg2RmZXbU9nWnlmb2Y1VDg4ZjA0czgzeTNMZlVuWmQxMHZPdDRPdUZlWU1ZWUNwQVk0NzBxUk1KMnd0SnphYXlsY25hWGxmcHdHMWZIUDhXUGFqQml2QnQyZGZwQTZIbUdZbV9HeDhxVHhwNllsVGFN?oc=5",
+          "time": "Just now",
+          "body": "Protein powder or medicine? New FDA rules draw a sharper line  The Indian Express",
+          "category": "politics",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Protein powder or medicine?",
+              "New FDA rules draw a sharper line The Indian Express"
+            ],
+            "tldr": "Protein powder or medicine?"
+          }
+        },
+        {
+          "id": "mumbai-politics-7-1796034548593",
+          "title": "\"Political Harakiri\": Maharashtra CM Fadnavis on Opposition to Proposed Delimitation Bill - Deccan Chronicle",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPanJwS1JfWFdpdU5DUkJGOXBZSDdFdVJQLXZsQmluNXNNOVNfZEM1ZDFOU1VnNjhPV1dRd29QWGxjSzR3YVpuYXZmRlAwcnFMNnFCWUNqUkxpZXJIX1VmWmthTDExcks3RkE1WWluWHo5TDEwYXB1ZXMxNHljMFhLYXJubUkwdDVyR1J0anh5NVk1N3JhZ1JfOUJFa1lPY0paWkVkY2VuZUdmOHkxRzVYVXNiN3pydmhBakVDeXF5bFhLRmVCWnhrMi14Sl9Ybzg1eWt6SWVyVWdNZ9IB3wFBVV95cUxOVUtNclZCdEZ1alZ0MzVEMElIY0VRN3E4dGhNLVFkTkdmV0RONzFOYm1HSGZBLWJVc2hnNHdyNW5GaTkyRFV2U1lIZDd3MlZ5UUVRNGlIUkVjZlFJdTlacUliczJ5aDJnZWZ4cm1jWFpRaDY1Vi1PTlU0MF83V29QZElPOEtISHdhNmlDSHJMc3VDWDJjVzlDZlNhR1NDX3RxeXc0dC1lMHNTdDlLcDczd1RfWGQtaUItVi1QV0pXdU83bjdyX1k1b3FiNFVtSm1mQkF6MmpVVFVzaTlxTnpJ?oc=5",
+          "time": "23h ago",
+          "body": "\"Political Harakiri\": Maharashtra CM Fadnavis on Opposition to Proposed Delimitation Bill  Deccan Chronicle",
+          "category": "politics",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "\"Political Harakiri\": Maharashtra CM Fadnavis on Opposition to Proposed Delimitation Bill Deccan Chronicle"
+            ],
+            "tldr": "\"Political Harakiri\": Maharashtra CM Fadnavis on Opposition to Proposed Delimita"
+          }
+        },
+        {
+          "id": "mumbai-politics-9-1796034548593",
+          "title": "Read A major political shake-up in Maharashtra after December? Bacchu Kadu makes a bold claim: Sharad Pawar’s NCP to join the government. - Gallinews",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOeGNTYlQwTV81SHR4TExGX2NQN3BxcUFzSmxPOFBMeWw5NjBtUk95MnpTTUZfSVZpdlZfLUpQczFtNV85dnRKSGVhckxFajJ5YzVzODBfT3dSMGZJbk4zTTI1Y0o5OG03WFRiM1FLR3ZfdGR2LTh6UFB4NEM2X0hZOW1rT1lGS01NR05vbVNFSDNpYkJzM2F1dXVTZ0xHM0ZWVnJMVzNkczRpMjRvZE1YdFZpWEdNSlZGNVFjR1BuQmVPU3FWY2NfNWtmcW13ZUttLUxqT0praWNLa0tXcGRCaHhlZG1JZw?oc=5",
+          "time": "1h ago",
+          "body": "Read A major political shake-up in Maharashtra after December? Bacchu Kadu makes a bold claim: Sharad Pawar’s NCP to join the government.  Gallinews",
+          "category": "politics",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Read A major political shake-up in Maharashtra after December?",
+              "Bacchu Kadu makes a bold claim: Sharad Pawar’s NCP to join the government."
+            ],
+            "tldr": "Read A major political shake-up in Maharashtra after December?"
+          }
+        }
+      ],
+      "finance": [
+        {
+          "id": "mumbai-politics-8-1796034548593",
+          "title": "Adani Group Seeks Govt Nod to Enter Airline Sector, Proposes Airport-Airline Cross-Investment - TheWire.in",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZGc1ZDlCMl9sRWFtbGhLM0RrOEo3V2E3SjlZcXZjd1R5Z2p1YTBwbVdXME5qS3JtNFpScDFmM3U4bXM2UjZaWXdOblJhSndiZS1feTFxU1IyRGpmOGhzR09kVThnd0Nxc0YwbDBxVl8xYTNfaVlzWHZRQTlxbGRVb1F3RTJMbnNZVEhQbS1uN0d6anB6MUM0M3REd18wWUMxRUNfTlhpT0gzWHZHVk9hTU1YZ0lraGhGVVBnZmJDdXZaUWNFd1E5Y1gzODR0aEnSAc8BQVVfeXFMTWRnNWQ5QjJfbEVhbWxoSzNEazhKN1dhN0o5WXF2Y3dUeWdqdWEwcG1XVzBOaktybTRaUnAxZjN1OG1zNlI2Wll3Tm5SYUp3YmUtX3kxcVNSMkRqZjhoc0dPZFU4Z3dDcXNGMGwwcVZfMWEzX2lZc1h2UUE5cWxkVW9Rd0UyTG5zWVRIUG0tbjdHempwejFDNDN0RHdfMFlDMUVDX05YaU9IM1h2R1ZPYU1NWGdJa2hoRlVQZ2ZiQ3V2WlFjRXdROWNYMzg0dGhJ?oc=5",
+          "time": "20h ago",
+          "body": "Adani Group Seeks Govt Nod to Enter Airline Sector, Proposes Airport-Airline Cross-Investment  TheWire.in",
+          "category": "finance",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Adani Group Seeks Govt Nod to Enter Airline Sector, Proposes Airport-Airline Cross-Investment TheWire.in"
+            ],
+            "tldr": "Adani Group Seeks Govt Nod to Enter Airline Sector, Proposes Airport-Airline Cro"
+          }
+        },
+        {
+          "id": "mumbai-finance-0-1796034548609",
+          "title": "Why is the Stock Market Up Today? BSE Sensex Soars Over 750 Points; Nifty 50 Above 25,800 - Kotak Neo",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSFhuSkJiQ1p6aHRjNlNGeERnd1dVTlB1S1V3YTE1aDFLdjl0VHBSVkRneGdaVzUtVjZzSzRIVVB0OXhsVlFhbDY5dW54cTdjRTk2SlhJbUhYcDZtcDFobzNXZGl1S3FUMlFzZ2RmRmZKZjNhajRrUkdIV0ViNnI0Nw?oc=5",
+          "time": "3h ago",
+          "body": "Why is the Stock Market Up Today? BSE Sensex Soars Over 750 Points; Nifty 50 Above 25,800  Kotak Neo",
+          "category": "finance",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Why is the Stock Market Up Today?",
+              "BSE Sensex Soars Over 750 Points; Nifty 50 Above 25,800 Kotak Neo"
+            ],
+            "tldr": "Why is the Stock Market Up Today?"
+          }
+        },
+        {
+          "id": "mumbai-finance-1-1796034548609",
+          "title": "Sensex Surges 863 Points; Nifty Near 25,860 on Strong Asia - HDFC Sky",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQMlVfNDlUNGVVSXprVEVtdGVpTFptS2RLcHZXTHlVeW5RYmdNcFpXMTNGT055SUgzamdaWENfVkJpRUJlWE1DTkNvUnBPQ1g0Wm05UjRaMzhtUEJ2WGs3QWtYNEdKd25WUlZGYVVBWjNocUJrOUJBTGZRVHJXVGpJTHV0Z1JubnR1VVU1bF9SR2htam1oa3Q1V1FwRzlqUDExZWFUcHUtUG1vZm50SG50VUxTMGd1eFF0Wm9KSmE2Z2U4SHh4Q0tNMk1odnV4MHRlMU9nMmRSZWtfaXdzSkxQczdIcUFEUkRFdGlEWG9lQUtuODJ1ZGR5aFlXRG5VRlJJLXM4?oc=5",
+          "time": "5h ago",
+          "body": "Sensex Surges 863 Points; Nifty Near 25,860 on Strong Asia  HDFC Sky",
+          "category": "finance",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Sensex Surges 863 Points; Nifty Near 25,860 on Strong Asia HDFC Sky"
+            ],
+            "tldr": "Sensex Surges 863 Points; Nifty Near 25,860 on Strong Asia HDFC Sky"
+          }
+        },
+        {
+          "id": "mumbai-finance-2-1796034548609",
+          "title": "Stock markets rally in early trade on strong foreign fund inflows, buying in bank shares - The Hindu",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOMFpnRmQ2YS10ZDVXQWJTWGZHNUIyYmplaFUtTnRNdER5Q1h4NVgyWHFkdFk1VUpDa3diZ3g0Zm1XSDlKdGFSZl9jZDhQaHhsVU9MYUJrU2l5RlNRS2xKZVpDOVJPVERKTXU4UHVKQmdCdE9BZTE5aE1PX0haakNYc3R6Vl85WGhHOWxQMkdQU0otZWZCVktZYnZzVnBfY1NGZGZQOElraHhVLVA3VUxEekZPZHNiemc5R0ZEYnVEUWlOblNOZlJ6cEE1MUxRdFQwSFZQWXMyUUo3U21RTGczSmlROVBoVG55dlFJ0gHrAUFVX3lxTE4wWmdGZDZhLXRkNVdBYlNYZkc1QjJiamVoVS1OdE10RHlDWHg1WDJYcWR0WTVVSkNrd2JneDRmbVdIOUp0YVJmX2NkOFBoeGxVT0xhQmtTaXlGU1FLbEplWkM5Uk9UREpNdThQdUpCZ0J0T0FlMTloTU9fSFpqQ1hzdHpWXzlYaEc5bFAyR1BTSi1lZkJWS1lidnNWcF9jU0ZkZlA4SWtoeFUtUDdVTER6Rk9kc2J6ZzlHRkRidURRaU5uU05mUnpwQTUxTFF0VDBIVlBZczJRSjdTbVFMZzNKaVE5UGhUbnl2UUk?oc=5",
+          "time": "5h ago",
+          "body": "Stock markets rally in early trade on strong foreign fund inflows, buying in bank shares  The Hindu",
+          "category": "finance",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Stock markets rally in early trade on strong foreign fund inflows, buying in bank shares The Hindu"
+            ],
+            "tldr": "Stock markets rally in early trade on strong foreign fund inflows, buying in ban"
+          }
+        },
+        {
+          "id": "mumbai-finance-3-1796034548609",
+          "title": "Sensex, Nifty rise as Indian stocks head for strongest month since 2020 - Free Press Kashmir",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNc0FydXJKdlJkQUZheHA0QlJsQ3d4eWowdFJrdURIX2d0bWM0aVRBUTNGVXVXWTk4Nk1wVzFxQ19DbXhBYzBWd05XRUVJQmE4TzE2QUVEeTVTWlAyelU2U0E0UUU3NmZJOWQ4d1hZOXVpZUFiY1VWNFI3V0JXY2tCY3NLVzVDRUd4TEJ2a0pYa3VDbzhaQTN4MGxXM3ZvVUxBanViWUFyT3Zvb0dxQ0tWNlR30gG3AUFVX3lxTE1Na2tzY1p5bWtPdWpNQTJmYWI3OUhTOFQtUURhd0xMYlZzejFYRG1OWmJrS3cxS0pBb2VQMU5QVzBQT3g3Z1dNWVMzNjdlbFFDRzdoUVhLUGdUdFZBVjVKUC11VS1SYm8xNWZZaVFOMEZNWjZUMVNUdEZtLUNtYzgtX3Zvd1NhMW1sX3FZbDBsVk9GRXExRWx2V1BZQ3FOTllteTNYWHpxXzM1RWxNZmlPTGxlR2xqZw?oc=5",
+          "time": "1h ago",
+          "body": "Sensex, Nifty rise as Indian stocks head for strongest month since 2020  Free Press Kashmir",
+          "category": "finance",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Sensex, Nifty rise as Indian stocks head for strongest month since 2020 Free Press Kashmir"
+            ],
+            "tldr": "Sensex, Nifty rise as Indian stocks head for strongest month since 2020 Free Pre"
+          }
+        },
+        {
+          "id": "mumbai-finance-4-1796034548609",
+          "title": "Indian Stocks Rally as Sensex Jumps 773 Points, Nifty Closes Above 25,250 - INDIA New England News",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNR216Q0l0LWVPSmd5eHZNZGtkWkNSSWg3NHhxT1FHM2NNVHlKZW11VFBRM2FXZTdnZWVjN2hDUjJCZ2VrWlQ3c3RENUFzOElhcUowMjJyeFI1MExaM3FDU1U1X2dqMk8tV0ZDTmY2R1dNVmNXdHFkVXJ5SXZlbWVIU0gzVGE5VnFLYks2aVZTUXVuU05wY2kwSXUwZDJqQXZpTlE?oc=5",
+          "time": "2h ago",
+          "body": "Indian Stocks Rally as Sensex Jumps 773 Points, Nifty Closes Above 25,250  INDIA New England News",
+          "category": "finance",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Indian Stocks Rally as Sensex Jumps 773 Points, Nifty Closes Above 25,250 INDIA New England News"
+            ],
+            "tldr": "Indian Stocks Rally as Sensex Jumps 773 Points, Nifty Closes Above 25,250 INDIA "
+          }
+        },
+        {
+          "id": "mumbai-finance-5-1796034548609",
+          "title": "Stock market holiday in December 2026: NSE, BSE to remain closed on THIS day; check MCX holiday schedule - Upstox",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNSWN6eWExdkI5VWxHaUNjQzFnaWdPd2dvZmJmZExUVUpDOTAyN0loS011cV9Yb1E0ZzdFVUVLU1V4NWFhVDBxcWdlU0R4MG1UNGZlUDZGOWpBOElBeXpJeVd5TnFfYXZCUFpkT0pKTkZ6Y3JXUlFuQ0dmaWJSM0VoUkFnVFVMV3lGZmRXQy1ER1RfQVBVLV9sWFB0Q2NGODBjVDY3T3gzNlAzZFFKdlJDUWVKWk83eWR2ZEJVbzNqYnFLcWlrM2plYk4zSXVRclhsNXZWUENSM3RaWE9aZXVKaWtVYlBNR0pnbF92cjdkdVRQamM?oc=5",
+          "time": "3h ago",
+          "body": "Stock market holiday in December 2026: NSE, BSE to remain closed on THIS day; check MCX holiday schedule  Upstox",
+          "category": "finance",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Stock market holiday in December 2026: NSE, BSE to remain closed on THIS day; check MCX holiday schedule Upstox"
+            ],
+            "tldr": "Stock market holiday in December 2026: NSE, BSE to remain closed on THIS day; ch"
+          }
+        },
+        {
+          "id": "mumbai-finance-7-1796034548609",
+          "title": "Today's Market: Sensex Today Rallies 700 Points | Nifty Above 25,800 | Realty Stocks Shine - Indian Stock Market News - Equitymaster",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUFJqNmxXZlhsWmlfYmgzaGVMN3RRWlJ4cWNYQUlKS3VJUGtmaUFiMWRWSU1vMFJaTjBacXZheXc3UmhmS0VPbGNVQkczQTdOTW9GU0FmUk5TRVY1cmJmWE5ZX1VnbF9iZTdTeWxYNWE4Ni1LX1J3cU5zRTlSVUlWNndKbUZ0WXR0NFZpOFE2UTRvLVpiRUJDYVJFeDJWaWFkMVoxeXU5dTY5dFBlcDU2aXFZeFR3cXViTGd5VkQ2U2taX0xNdXBSZS0yZTA?oc=5",
+          "time": "6h ago",
+          "body": "Today's Market: Sensex Today Rallies 700 Points | Nifty Above 25,800 | Realty Stocks Shine - Indian Stock Market News  Equitymaster",
+          "category": "finance",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Today's Market: Sensex Today Rallies 700 Points | Nifty Above 25,800 | Realty Stocks Shine - Indian Stock Market News Equitymaster"
+            ],
+            "tldr": "Today's Market: Sensex Today Rallies 700 Points | Nifty Above 25,800 | Realty St"
+          }
+        }
+      ],
+      "technology": [
+        {
+          "id": "mumbai-politics-3-1796034548592",
+          "title": "Oppn dash to Chennai, Mumbai brings no hope; govt looking at 370+ support for bills - The Times of India",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNbkpRVGlPNFAwYUNhSWFqOWtxSFYxczdMc0hkNFRWcXlYZ2xnTDN5clUxcmZvX1NQOF9FRGZOZXEzSF9YTzV1S1BrTEw3V1ZJSTU0SmF3SzBEQnMyM3BzUThNNnp3WWNKdTYzT3FhQXc5RnhOVHhiOXZSOWg0OGdhNTVZQ0gzQ3RiVzZ2VndrbUw0S2dpNTNOS09rbGVIckdnSWsxd2RZOGNqQVFINFpKcDZrXzN3d0lLdmxVY1ZuZWt3aHBBd2NrMkFabHRZS1dZOVp4TWpqV2UxUEtfUHU4aldB0gHnAUFVX3lxTFBlZGhrcE5tbElhTmY0el9HSER0amVVS0NUQzZkOTlnelZwTm1IMi1UZ2RTQjBlMFF4Zzd5RTU2VkFCcDIwWU5tUGMxRXNBNU5tb3ZReldoaXVJS1dBRzd5ZUpDMWJZbjJ1TE9NTU1fRVVZc1k1VllnZzg2ZGxhc253WUhpelY0TVJTWkFMakF4NjJaSFJETEpCbE1lZVJZbVpXRnI2Ml8xdXhuYV9nTjIwWGdyLWtuWnhUeFNyM3gweXRFUzlFZGpSU1d1Y3lCaFVPVDZSUlNueE5FaXJOZG4zNTZtcHB3WQ?oc=5",
+          "time": "13h ago",
+          "body": "Oppn dash to Chennai, Mumbai brings no hope; govt looking at 370+ support for bills  The Times of India",
+          "category": "technology",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Oppn dash to Chennai, Mumbai brings no hope; govt looking at 370+ support for bills The Times of India"
+            ],
+            "tldr": "Oppn dash to Chennai, Mumbai brings no hope; govt looking at 370+ support for bi"
+          }
+        },
+        {
+          "id": "mumbai-politics-10-1796034548593",
+          "title": "Mumbai News LIVE Updates: Manisha Patankar-Mhaiskar appointed Maharashtra’s new Chief Secretary - Mid-Day",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNOHRfVUtuMDNNazN3TVdST0R3VE1BYWxVSGxHQWNJN1NGQWRpdVVxTmpvVkFieVJKa3hybzcyWmtQbEhpUVZkc09aV19OckYtZHF2dzFrV01YUS1qWXVSQUotLVFrS2tyY2VNcFBmT1JlMXhOUUlCOUxZeWhqMnRlY2VTc2JQMDZfOXlBcUxhUlJlcDl3bktQaV9Hb2FlWUFIWUJiWFpMbkNjbk90dFZqbGQyZzFHd3lQRWg4SE80aUJZenJGblRmQ3hpeV9uYVRfOGpJMmNVc3lwVGMxbkNfWXR1VE94MEp0MXFsZTJBSk44SDdpaU1wbl9JNWxBMmlHb09r?oc=5",
+          "time": "2h ago",
+          "body": "Mumbai News LIVE Updates: Manisha Patankar-Mhaiskar appointed Maharashtra’s new Chief Secretary  Mid-Day",
+          "category": "technology",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Mumbai News LIVE Updates: Manisha Patankar-Mhaiskar appointed Maharashtra’s new Chief Secretary Mid-Day"
+            ],
+            "tldr": "Mumbai News LIVE Updates: Manisha Patankar-Mhaiskar appointed Maharashtra’s new "
+          }
+        },
+        {
+          "id": "mumbai-politics-11-1796034548593",
+          "title": "Mumbai's sewage could power Maharashtra's data centre boom: Govt plans to treat 350 million litres wastewa - The Economic Times",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxPRVlpbzRxQ19nX3Z6UUc0UmtFa1c5bHdhM0JUSVd4UURVSU1zUjdMNVlDaG8yUmp2Y1ZzdGFfWktHMmVEU0ZtbGF4OXVYTURCOUwyT1MycnhFY3Y5M2ZYclhmWDZzdkdhYkFrWDBMbElWazU3SzVCdGtkaGFfWmlhbWM4MEtWUm82Q2ZwaG04bGJTUldvUUdJbldMUzR0VVdWd2tWeXVRdWw3M0tHX3BvUVg4bWJoSXkyWV9CUXZ0MFdXb2tyU1RnRi1uSXhWbWx3N09FTGZreWdRLWtZMWtmanR2bkFPR2paVGFkQU14VU1kQlVRajB1NkNLamNKa3d1U2k1LUhjRmh1WENZTkF4V3ZCeDRyTTJOeUh3cVJGMk1wVTNtbnJYc1lpTXJtWl9hRVR1dnZxM0FDOVRRMnN3dWxYQzluYi1uWnZ2V0RjLWJ3bml2TmxVdEh4M1ZWNjN2N3VXNldB0gHrAkFVX3lxTE9QUmF2S2J0T2szc1liZUR0ZmpkdDFlUUZma1BFbXl1dWVRYWZZSk1rR0dVV2dZamZXa3ltQ3AwbG5wUmh4RVQxbzIwZ1pmdTVqZVRIMlI5VWdzMHcwRjAtMVhRSUk3UHNYRXFMdlB0TlB3UXVqcXVEa2d6aUZGSVdHSjBOYWhwZVZObjBHbjhTb0FXNHJrOUp4b3lqRVVpV1VBaFRKejdBUXhHcWlUZE5GSV80dVNqOXF2M2dpQzJjNUdQVmdGblhBSVRJR3pLOW5tRXhTbHphZ1d4U050dXBWRXk4S2hXT1ltTFdLNG9EMXdVb3ViMUdkdWl2M3VLdUN4T1VSdjZEVVE5SWFwcTNKdFp0QTRYN0psVEZJcXVFc21qNEVWM1RnTGJvV2VHekRrcWE1N0QwVlMwTV9tYjk1c2JlNUQwT2pIZzB6VE94TUU2QmZxZEhOd0tuMUp4Y2JLWWs5ZGk5alUySQ?oc=5",
+          "time": "1h ago",
+          "body": "Mumbai's sewage could power Maharashtra's data centre boom: Govt plans to treat 350 million litres wastewa  The Economic Times",
+          "category": "technology",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Mumbai's sewage could power Maharashtra's data centre boom: Govt plans to treat 350 million litres wastewa The Economic Times"
+            ],
+            "tldr": "Mumbai's sewage could power Maharashtra's data centre boom: Govt plans to treat "
+          }
+        },
+        {
+          "id": "mumbai-technology-0-1796034549938",
+          "title": "Maharashtra to train 9,692 newly appointed teachers under NEP: Education Commissioner - ET Education",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOQkdKUkZXVXVUTloxSE5HVGNWbWhNa1RGeDJxTDR3MXNSZ2ZIZ3Riak9WVV9uREtKdm96WU5Fa0JBN2JJOWdHczU4OWl6QzdqVXdaR3Q1cndFVXJkSlI4VDZmUmhKWWpaNGxGMHp2WHZqRURiMjRFMk9VeWxhTVI3VGpPRGhXaFdMYjF2azY0d0Y5LTE3dEo5YlhtUHhuc3ZfLWcwQW9UaHpLbEJRaVdLejROdzExTy1PTzhSMnY3MUFBd0ZYS0x6UFhwYkhNVGV0Zkh1S1FEMEtmQTV4dzhicnJlRmpwbkYwMUFnVGdHYmZ1N0N10gH6AUFVX3lxTE1jTU41V1Iwc3dlSVB2dDhFcDE5WlEzTWc2MW5yNkJOellsSmVPNmFPZkoySW1CejMyaG9SejhtUk9qekg2cnhZZ3RsdDlKS2FoQVlWQUZBZlhhQ3ZWeEtjRVdGLXRmbnRRVXJYZW1sUFc3dG80SVlabFNORjlwTEVYbU5Mblg3MGFFQm5UbFlmb2tCQ3NrZ21xVHkxSVBzd1dvNzI0YVVZV2RMWktOWkVRRVN6cTNJUU5HV1ljT2JBQlNydWxHVEtLcWZMbF9CNWVyWGtJMnNTWHljY3JMTEpmTlFyelBURVhkSFdOdl9qMHNkTUtFY25EWmc?oc=5",
+          "time": "4h ago",
+          "body": "Maharashtra to train 9,692 newly appointed teachers under NEP: Education Commissioner  ET Education",
+          "category": "technology",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Maharashtra to train 9,692 newly appointed teachers under NEP: Education Commissioner ET Education"
+            ],
+            "tldr": "Maharashtra to train 9,692 newly appointed teachers under NEP: Education Commiss"
+          }
+        },
+        {
+          "id": "mumbai-technology-1-1796034549938",
+          "title": "Nasscom opens Mumbai office to boost tech ecosystem - Inshorts",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQY2k2N0RCNEs0b1dIekZTUFNiWjZtcEZSRlAybFFfSGVnMFJMZDdfMGRSUmdrQkFWa1Y3eFZITjRzV0VweDVpNURnTUdDTnI1MHZMcnRFVzFJVHR1dXVjcGQ5dk9HYVdBMzFkUS1pcjRBQzhCa3R5YmNEN3lfUDN5RGR4Rm10dFZXalpNNEZBNzdMVWVxTFBxdTF3?oc=5",
+          "time": "3h ago",
+          "body": "Nasscom opens Mumbai office to boost tech ecosystem  Inshorts",
+          "category": "technology",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Nasscom opens Mumbai office to boost tech ecosystem Inshorts"
+            ],
+            "tldr": "Nasscom opens Mumbai office to boost tech ecosystem Inshorts"
+          }
+        },
+        {
+          "id": "mumbai-technology-4-1796034549938",
+          "title": "Fortune 500 Healthcare Company Awards Multi-Million-Dollar Contract to Kellton - Lokmat Times",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOT0tEN3RzNjNyZ1h0VmdlMHBrai0zZlVTX29naHdYc09DWnpzeV8xeVc1VHNFNDNsS2hORnBHUFlzQmdEQjJCNlNCeGIyX3BraUduTzJPelhwMGwxMDNSVGVFaXYxYnd6WmI4aEVJZTl0OWRrZGYzMDUxWTF1U0I0QUsyMlhodGlrZVNiek5LWURKcTdCd2NOd3VaR29FSmlrVUpCN2ZXTEs2ZFZBVDJ5ZU8zbHMxbE9rU0RXWmhB0gHDAUFVX3lxTFBwYkp6RllaZjY0dm5ZZENTT0N2M0w4MDlPMTQwaDFHbGVIcXZJcUs0bVRTb2pJSGhCOVE1Y3F4RTJ2RE93RUc1OGt6b1JWZkpHcHFtMTZTbjRDYzhHWGh2QXVKSEpMNEFkWDc1bHJhTHB2X0YxczdTd3JpVXpmZ2UzME9PN2xUY1I4dEpIS2FMckZqQW1OZUR4TUNIMHJMdXlCWEFtSkNEYUlkcnpWdTZmTWhkSm80N2F3RHNjMVROdnV3RQ?oc=5",
+          "time": "4h ago",
+          "body": "Fortune 500 Healthcare Company Awards Multi-Million-Dollar Contract to Kellton  Lokmat Times",
+          "category": "technology",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Fortune 500 Healthcare Company Awards Multi-Million-Dollar Contract to Kellton Lokmat Times"
+            ],
+            "tldr": "Fortune 500 Healthcare Company Awards Multi-Million-Dollar Contract to Kellton L"
+          }
+        },
+        {
+          "id": "mumbai-technology-6-1796034549938",
+          "title": "Jugnu Ishiqui and Husband Ryan Balchand Announce Their First Child, Embark on a New Chapter Together - The Tribune",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNU19SSlBXbV9MVmRkLUgwRThIaUNuZThTdFlBV0ctc3oySDVybndsanlfSWEzRHloYWpvdHh6Mk9CVGR4alUxR001Q3JvdzFGZmwxN0FRb0ZzVHhnWnVLR0gyc3pqOEIzelNUbXR5d0pLR21yNmU4N2gtWktKM2tMbldCRUoxc3R1enBRUklUZk1QTDk1bkFwZ2tiYWthOEljUlFTc0MweU5EYnFjdjZEOGl5MnpCWjl6UWFJVm1sOHVWaFhUaVF2M0UyQVRRalgtUURHdl9TZUNBZTQ2OVN5OWpZR1hLdTFGcW9CUjlCRGtfQ29PMmtVbm9Bd9IB-wFBVV95cUxNU19SSlBXbV9MVmRkLUgwRThIaUNuZThTdFlBV0ctc3oySDVybndsanlfSWEzRHloYWpvdHh6Mk9CVGR4alUxR001Q3JvdzFGZmwxN0FRb0ZzVHhnWnVLR0gyc3pqOEIzelNUbXR5d0pLR21yNmU4N2gtWktKM2tMbldCRUoxc3R1enBRUklUZk1QTDk1bkFwZ2tiYWthOEljUlFTc0MweU5EYnFjdjZEOGl5MnpCWjl6UWFJVm1sOHVWaFhUaVF2M0UyQVRRalgtUURHdl9TZUNBZTQ2OVN5OWpZR1hLdTFGcW9CUjlCRGtfQ29PMmtVbm9Bdw?oc=5",
+          "time": "4h ago",
+          "body": "Jugnu Ishiqui and Husband Ryan Balchand Announce Their First Child, Embark on a New Chapter Together  The Tribune",
+          "category": "technology",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Jugnu Ishiqui and Husband Ryan Balchand Announce Their First Child, Embark on a New Chapter Together The Tribune"
+            ],
+            "tldr": "Jugnu Ishiqui and Husband Ryan Balchand Announce Their First Child, Embark on a "
+          }
+        },
+        {
+          "id": "mumbai-sports-0-1796034549950",
+          "title": "Mumbai Indians Squad - Auction Tracker IPL 2026 - Cricbuzz",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE95emdCR0FFZ0JuUU1fNEZHRU1ydFQ2VlJyejlwMmJkUmtxU08tcl9wWXpNem9nbThydGVJNEo3ODNYYWxVM1pLR0NGcWFQekFicmtzckVmMVpsWmZXTVo1WmlwUEM4cWtNdm9MR0dnazNHUUE?oc=5",
+          "time": "1h ago",
+          "body": "Mumbai Indians Squad - Auction Tracker IPL 2026  Cricbuzz",
+          "category": "technology",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Mumbai Indians Squad - Auction Tracker IPL 2026  Cricbuzz"
+            ],
+            "tldr": "Mumbai Indians Squad - Auction Tracker IPL 2026  Cricbuzz"
+          }
+        }
+      ],
+      "sports": [
+        {
+          "id": "mumbai-sports-1-1796034549950",
+          "title": "Rohit Sharma MI Skipper Again; R Ashwin Cautions 5-Time IPL Winners About 'Deeper Issues' - MensXP",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNM1BEZlVGRUZtbS1kWlhxQlQzT0NyUk9xQjJZOE1hdG9DWi0tT2JMd3J5U2trY3FOb3JndlJvSXNESmJzTHZudUhLdl9GR09VUEQtd25PRUV5UHFXYldsSnZEU1l0VjRyMFVGUWpPTHRuLVd0ZDRHdThaQ0JDc0VhX1RJbExRaUtqaGRxb1U0LXZFTHFWSnFJdnVzcF9mdVVHZVFiSnpnSmlDNi1hb093NFNJZTM0dVBrdlFOUGxJTnpTbk4zNERseVVsVXpLZ2JDdFHSAdcBQVVfeXFMT0NOclhUcGJJRlpKdGlCdVB0N1hsTkp4OUY3bDBPeThuWjlNdXdJMnAzel91X253UVIycldCZGQyRjVpNDlyQmVPU09WYnhGOGI3SVJvLUltRE56YThpN0VYNG5vSEE5UXhYd3hoNUU5SnE1ZGdjd1VRSmw2aFMwOWlxTmlNUW1lWlJNLUZ2N2liVW5YZFZTSW83dG1CWmlxV2tIaFBjNWR0LWMwd1JlWjdiUThDV2NtbW9NSDlLTEUteWNma3JfSE5ZTTUzMUQxUE8xYXhiSTg?oc=5",
+          "time": "5h ago",
+          "body": "Rohit Sharma MI Skipper Again; R Ashwin Cautions 5-Time IPL Winners About 'Deeper Issues'  MensXP",
+          "category": "sports",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Rohit Sharma MI Skipper Again; R Ashwin Cautions 5-Time IPL Winners About 'Deeper Issues' MensXP"
+            ],
+            "tldr": "Rohit Sharma MI Skipper Again; R Ashwin Cautions 5-Time IPL Winners About 'Deepe"
+          }
+        },
+        {
+          "id": "mumbai-sports-2-1796034549950",
+          "title": "Auction Tracker IPL 2026: All Teams & Purse Details - Cricbuzz",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBkc1dpeUZ0ODB1elozXzlUVGhncUFlUmFramhvOXVWV2FRSVlrOVBWM0FEUVA2bmdMUFNGbC11MU9OS2RxNklqYXRhOTNRc19DdnVLdGxIbzZTTGFkbHBxbTBNSVQ2eGpuNmY2RVJyWQ?oc=5",
+          "time": "3h ago",
+          "body": "Auction Tracker IPL 2026: All Teams & Purse Details  Cricbuzz",
+          "category": "sports",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Auction Tracker IPL 2026: All Teams & Purse Details Cricbuzz"
+            ],
+            "tldr": "Auction Tracker IPL 2026: All Teams & Purse Details Cricbuzz"
+          }
+        },
+        {
+          "id": "mumbai-sports-3-1796034549950",
+          "title": "MI vs PBKS, 24th Match, Indian Premier League 2026 - Squads - Cricbuzz",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMWRtelpKUkYzanExR0tudFphSGw4UEpqVjlDb2NYV0hSQUdmWnQtdHhVT05sa1NCZFJPUkFRWjNCZlVTVDFXZExVeEh6R3YzOWQtRWxYVi15d1Q4eldqU21IU05reE5zOVdFWUFxNnJVRnBNY3JmalJ0SnBTblJYTnhuSEMwTDRReUh1UjJLTWxyRzVXRmZkcGJubEFqeDhJSkF3?oc=5",
+          "time": "17h ago",
+          "body": "MI vs PBKS, 24th Match, Indian Premier League 2026 - Squads  Cricbuzz",
+          "category": "sports",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "MI vs PBKS, 24th Match, Indian Premier League 2026 - Squads Cricbuzz"
+            ],
+            "tldr": "MI vs PBKS, 24th Match, Indian Premier League 2026 - Squads Cricbuzz"
+          }
+        },
+        {
+          "id": "mumbai-sports-9-1796034549950",
+          "title": "Royal Challengers Bengaluru Cricket Team matches, scorecards, news and statistics - Cricbuzz",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOd3BrR0xnVlg3ZGtobG5zMExtcFRXMnBPWmJ0bFlzcmNjMHV0OU1GX2VqZUVMUTBiQUVhLTZYLUdxXzBJUnU4NEU5ZFl0TFZGOXNMRGZCeklFamxMTWpOclhURXV3ald3V3AwRU1hRldCWmgzbkJnbl9PMkVJNHNKSDlR?oc=5",
+          "time": "7h ago",
+          "body": "Royal Challengers Bengaluru Cricket Team matches, scorecards, news and statistics  Cricbuzz",
+          "category": "sports",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Royal Challengers Bengaluru Cricket Team matches, scorecards, news and statistics Cricbuzz"
+            ],
+            "tldr": "Royal Challengers Bengaluru Cricket Team matches, scorecards, news and statistic"
+          }
+        },
+        {
+          "id": "mumbai-sports-1-1796034552435",
+          "title": "KL Rahul equals Gambhir's Test record with unbeaten fifty against New Zealand",
+          "source": "TOI Sports",
+          "sourceUrl": "",
+          "time": "Just now",
+          "body": "KL Rahul has showcased his talent by matching Gautam Gambhir's record of fifty-plus scores in Test cricket, remaining unbeaten on 50 as India reached 115/1 at the end of the day. After a rocky start, where they fell to 116/6, India managed to recover and finish with a total of 246. New Zealand, having declared their second innings at 307/5, have set a formidable target of 418 runs.",
+          "category": "sports",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "KL Rahul has showcased his talent by matching Gautam Gambhir's record of fifty-plus scores in Test cricket, remaining unbeaten on 50 as India reached 115/1 at the end of the day.",
+              "After a rocky start, where they fell to 116/6, India managed to recover and finish with a total of 246.",
+              "New Zealand, having declared their second innings at 307/5, have set a formidable target of 418 runs."
+            ],
+            "tldr": "KL Rahul has showcased his talent by matching Gautam Gambhir's record of fifty-p"
+          }
+        },
+        {
+          "id": "mumbai-sports-4-1796034552436",
+          "title": "India vs New Zealand: Batting time: Check. Over to rainy Day 5 now",
+          "source": "TOI Sports",
+          "sourceUrl": "",
+          "time": "4h ago",
+          "body": "India put survival ahead of scoring as KL Rahul and Yashasvi Jaiswal began the chase of 418, with rain forecast to dominate Day 5. New Zealand declared after extending their lead beyond 400, leaving India a tricky, stop-start challenge to save the Test and preserve their unbeaten record on the tour.",
+          "category": "sports",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "India put survival ahead of scoring as KL Rahul and Yashasvi Jaiswal began the chase of 418, with rain forecast to dominate Day 5.",
+              "New Zealand declared after extending their lead beyond 400, leaving India a tricky, stop-start challenge to save the Test and preserve their unbeaten record on the tour."
+            ],
+            "tldr": "India put survival ahead of scoring as KL Rahul and Yashasvi Jaiswal began the c"
+          }
+        },
+        {
+          "id": "mumbai-sports-7-1796034552436",
+          "title": "'Seen forecasts go wrong more than 200 times': India coach optimistic despite rain threat",
+          "source": "TOI Sports",
+          "sourceUrl": "",
+          "time": "3h ago",
+          "body": "New Zealand declared at 307/5, setting India a daunting 418-run target, with Rachin Ravindra scoring 120 and Daryl Mitchell making 76. India finished Day Four at 115/1, needing another 303 runs. KL Rahul remained unbeaten on 50 alongside Devdutt Padikkal (36). Rain threatens the final day, while batting coach Sitanshu Kotak remains optimistic about India's chances.",
+          "category": "sports",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "New Zealand declared at 307/5, setting India a daunting 418-run target, with Rachin Ravindra scoring 120 and Daryl Mitchell making 76.",
+              "KL Rahul remained unbeaten on 50 alongside Devdutt Padikkal (36).",
+              "Rain threatens the final day, while batting coach Sitanshu Kotak remains optimistic about India's chances."
+            ],
+            "tldr": "New Zealand declared at 307/5, setting India a daunting 418-run target, with…"
+          }
+        },
+        {
+          "id": "mumbai-sports-9-1796034552436",
+          "title": "KL Rahul scripts history, becomes only second Indian after Gavaskar with this feat",
+          "source": "TOI Sports",
+          "sourceUrl": "",
+          "time": "5h ago",
+          "body": "KL Rahul made history by exceeding 2,000 Test runs in SENA countries during the second Test against New Zealand at Hagley Oval. With this feat, he becomes just the second Indian opener, following Sunil Gavaskar, to achieve this milestone. Rahul's average stands at an impressive 39.25 in these challenging conditions, solidifying his reputation as a formidable player in Test cricket.",
+          "category": "sports",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "KL Rahul made history by exceeding 2,000 Test runs in SENA countries during the second Test against New Zealand at Hagley Oval.",
+              "With this feat, he becomes just the second Indian opener, following Sunil Gavaskar, to achieve this milestone.",
+              "Rahul's average stands at an impressive 39.25 in these challenging conditions, solidifying his reputation as a formidable player in Test cricket."
+            ],
+            "tldr": "KL Rahul made history by exceeding 2,000 Test runs in SENA countries during the "
+          }
+        }
+      ],
+      "city": [
+        {
+          "id": "mumbai-general-1-1796034551095",
+          "title": "Ex-Meta engineer who became US citizen and then moved back to Bengaluru after 18 years in America says his children adapted well in India: 'Home is where life takes us'",
+          "source": "Times of India",
+          "sourceUrl": "",
+          "time": "6d ago",
+          "body": "Ex-Meta engineer who became US citizen and then moved back to Bengaluru after 18 years in America says his children adapted well in India: 'Home is where life takes us'. [object Object]",
+          "category": "city",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Ex-Meta engineer who became US citizen and then moved back to Bengaluru after 18 years in America says his children adapted well in India: 'Home is where life takes us'. [object Object]"
+            ],
+            "tldr": "Ex-Meta engineer who became US citizen and then moved back to Bengaluru after 18"
+          }
+        },
+        {
+          "id": "mumbai-general-2-1796034551095",
+          "title": "Indian-origin hotelier in New York forced staff to work 112 hours a week without pay",
+          "source": "Times of India",
+          "sourceUrl": "",
+          "time": "8d ago",
+          "body": "Indian-origin hotelier in New York forced staff to work 112 hours a week without pay. [object Object]",
+          "category": "city",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Indian-origin hotelier in New York forced staff to work 112 hours a week without pay. [object Object]"
+            ],
+            "tldr": "Indian-origin hotelier in New York forced staff to work 112 hours a week without"
+          }
+        },
+        {
+          "id": "mumbai-general-3-1796034551096",
+          "title": "US feels like a golden prison: Google engineer on H-1B visa says he's moving to the UK without a job, says he hasn't traveled outside US for 18 months out of fear",
+          "source": "Times of India",
+          "sourceUrl": "",
+          "time": "9d ago",
+          "body": "US feels like a golden prison: Google engineer on H-1B visa says he's moving to the UK without a job, says he hasn't traveled outside US for 18 months out of fear. [object Object]",
+          "category": "city",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "US feels like a golden prison: Google engineer on H-1B visa says he's moving to the UK without a job, says he hasn't traveled outside US for 18 months out of fear. [object Object]"
+            ],
+            "tldr": "US feels like a golden prison: Google engineer on H-1B visa says he's moving to "
+          }
+        },
+        {
+          "id": "mumbai-general-4-1796034551096",
+          "title": "No proof that assault was motivated by bias: Indian-origin Samit Apurva Patel, who attacked Somali-American Uber driver, released from jail; placed on electronic home monitoring",
+          "source": "Times of India",
+          "sourceUrl": "",
+          "time": "9d ago",
+          "body": "No proof that assault was motivated by bias: Indian-origin Samit Apurva Patel, who attacked Somali-American Uber driver, released from jail; placed on electronic home monitoring. [object Object]",
+          "category": "city",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "No proof that assault was motivated by bias: Indian-origin Samit Apurva Patel, who attacked Somali-American Uber driver, released from jail; placed on electronic home monitoring. [object Object]"
+            ],
+            "tldr": "No proof that assault was motivated by bias: Indian-origin Samit Apurva Patel, w"
+          }
+        },
+        {
+          "id": "mumbai-general-6-1796034551096",
+          "title": "Indian man found dead inside burning car in Canada, had 'limited known' contacts",
+          "source": "Times of India",
+          "sourceUrl": "",
+          "time": "11d ago",
+          "body": "Tushar Sharma, a resident of Surrey, was discovered dead in a burning vehicle on October 29. Firefighters located human remains while extinguishing the fire in Langley, British Columbia. The Integrated Homicide Investigation Team is investigating the case for potential motives and contacts. Police believe Sharma was specifically targeted despite his limited criminal background and acquaintances. Investigators request public assistance with information and any related CCTV or dashcam footage.",
+          "category": "city",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Tushar Sharma, a resident of Surrey, was discovered dead in a burning vehicle on October 29.",
+              "The Integrated Homicide Investigation Team is investigating the case for potential motives and contacts.",
+              "Investigators request public assistance with information and any related CCTV or dashcam footage."
+            ],
+            "tldr": "Tushar Sharma, a resident of Surrey, was discovered dead in a burning…"
+          }
+        },
+        {
+          "id": "mumbai-general-7-1796034551096",
+          "title": "'Responsibility to banish hatred': Mamdani condemns anti-Indian racism at Diwali event",
+          "source": "Times of India",
+          "sourceUrl": "",
+          "time": "12d ago",
+          "body": "Mayor Zohran Mamdani addressed rising incidents of racism targeting the Indian-American community during a Diwali celebration. He emphasized the need for collective responsibility in combating hate and ensuring safety for Hindus and Sikhs. Thirteen US lawmakers have requested a federal investigation into a disruption of a Diwali event in Seattle. They referred to troubling patterns of anti-South Asian hate across the country.",
+          "category": "city",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Mayor Zohran Mamdani addressed rising incidents of racism targeting the Indian-American community during a Diwali celebration.",
+              "He emphasized the need for collective responsibility in combating hate and ensuring safety for Hindus and Sikhs.",
+              "They referred to troubling patterns of anti-South Asian hate across the country."
+            ],
+            "tldr": "Mayor Zohran Mamdani addressed rising incidents of racism targeting the Indian-American community…"
+          }
+        },
+        {
+          "id": "mumbai-general-8-1796034551096",
+          "title": "Los Angeles City Council adopts Diwali resolution, honours Indian Consul General",
+          "source": "Times of India",
+          "sourceUrl": "",
+          "time": "15d ago",
+          "body": "Los Angeles City Council recognized Diwali and honored Consul General Dr KJ Srinivasa for his community contributions. The event featured cultural performances and was attended by various representatives from the Indian-American community. A resolution was passed to extend Diwali greetings to residents across Los Angeles. Both Dr Srinivasa and Mayor Nithya Raman committed to strengthening ties between India and Los Angeles.",
+          "category": "city",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Los Angeles City Council recognized Diwali and honored Consul General Dr KJ Srinivasa for his community contributions.",
+              "The event featured cultural performances and was attended by various representatives from the Indian-American community.",
+              "Both Dr Srinivasa and Mayor Nithya Raman committed to strengthening ties between India and Los Angeles."
+            ],
+            "tldr": "Los Angeles City Council recognized Diwali and honored Consul General Dr KJ…"
+          }
+        },
+        {
+          "id": "mumbai-general-10-1796034551096",
+          "title": "Indian PhD student Bilal Kazi jailed in UK for 30 years for preying on young girls on Snapchat. He was overstaying his student visa",
+          "source": "Times of India",
+          "sourceUrl": "",
+          "time": "16d ago",
+          "body": "Indian PhD student Bilal Kazi jailed in UK for 30 years for preying on young girls on Snapchat. He was overstaying his student visa. [object Object]",
+          "category": "city",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Indian PhD student Bilal Kazi jailed in UK for 30 years for preying on young girls on Snapchat.",
+              "He was overstaying his student visa. [object Object]"
+            ],
+            "tldr": "Indian PhD student Bilal Kazi jailed in UK for 30 years for preying on young gir"
+          }
+        }
+      ]
+    },
+    "aurangabad": {
+      "city": [
+        {
+          "id": "aurangabad-city-0-1796034552656",
+          "title": "Silver Rate Today in Aurangabad (30 Nov 2026) - Kotak Neo",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5jS1Z3VGhsdEcwSW4tQWIwanc2clp0SkZIRjB3NV9xSGRDS2FCVmhraXVhbk1nUXc3VDNydW51Q3ZQeDBVRTZ5OWdiU1NMeERpTkpFaXBoSEo3SXdKUEpOZ0ZuaU9OMzZ3WTFxZ2JUOWo5MmdvRTdtWGxn?oc=5",
+          "time": "8h ago",
+          "body": "Silver Rate Today in Aurangabad (30 Nov 2026)  Kotak Neo",
+          "category": "city",
+          "city": "aurangabad",
+          "summary": {
+            "bullets": [
+              "Silver Rate Today in Aurangabad (30 Nov 2026)  Kotak Neo"
+            ],
+            "tldr": "Silver Rate Today in Aurangabad (30 Nov 2026)  Kotak Neo"
+          }
+        },
+        {
+          "id": "aurangabad-city-1-1796034552656",
+          "title": "Maharashtra to Report ₹2 Lakh and Above Cash Property Deals to Income Tax Department - TaxGuru",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObjI1RE03OXBucmx4bnpldjdSN1dSS3BFSmpSRXRKWUhRZGxWQ1RJZXlNMGo5aEJlLXFhXzFLUXFIVkRGbHZkSWp4M0xERFBIbXk4ZjhvQlJyenJxVDR6Wng1NFh6VFdCX3N1QXlkcDhuWTF1SEdzdDIycXF5TWkwMkhSZTlaVzRqVmJRNks1azBQeVh2TnF5cWFKbUN0aWdLblc3SDhMMHI?oc=5",
+          "time": "Just now",
+          "body": "Maharashtra to Report ₹2 Lakh and Above Cash Property Deals to Income Tax Department  TaxGuru",
+          "category": "finance",
+          "city": "aurangabad",
+          "summary": {
+            "bullets": [
+              "Maharashtra to Report ₹2 Lakh and Above Cash Property Deals to Income Tax Department TaxGuru"
+            ],
+            "tldr": "Maharashtra to Report ₹2 Lakh and Above Cash Property Deals to Income Tax Depart"
+          }
+        },
+        {
+          "id": "aurangabad-city-2-1796034552656",
+          "title": "JSW Motors to introduce Combat SUV this week, marks entry as standalone carmaker - India Today",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNcGhfYUxhUkRIN0dMYm5xUWFERHM2WEZJel9EVy1TNEp4X2FzemxjTE96OXN3NjF2aXFqaXZ2UFZVNks2eHc2QjUzeW1ZeXhRdW5QZUh3eldoZ05LUVFuUmNDMmgyYnJQQ3VpdXkwSnpUV3Q5QW9iTl82b2pYNmJVTEotS3VsYjdISWR1Z0RGNXdyYmdrV3BSbDNUVXhxOTJXUnhRQktWcXZvQURHWVhFWFVaa3BqVDh4VGRZSmdocHpDRVdva3JQTDF5UjhmSkUtZWgtYjVUX2dneU5wVnMzOUdkVdIB4wFBVV95cUxNcGhfYUxhUkRIN0dMYm5xUWFERHM2WEZJel9EVy1TNEp4X2FzemxjTE96OXN3NjF2aXFqaXZ2UFZVNks2eHc2QjUzeW1ZeXhRdW5QZUh3eldoZ05LUVFuUmNDMmgyYnJQQ3VpdXkwSnpUV3Q5QW9iTl82b2pYNmJVTEotS3VsYjdISWR1Z0RGNXdyYmdrV3BSbDNUVXhxOTJXUnhRQktWcXZvQURHWVhFWFVaa3BqVDh4VGRZSmdocHpDRVdva3JQTDF5UjhmSkUtZWgtYjVUX2dneU5wVnMzOUdkVQ?oc=5",
+          "time": "2h ago",
+          "body": "JSW Motors to introduce Combat SUV this week, marks entry as standalone carmaker  India Today",
+          "category": "city",
+          "city": "aurangabad",
+          "summary": {
+            "bullets": [
+              "JSW Motors to introduce Combat SUV this week, marks entry as standalone carmaker India Today"
+            ],
+            "tldr": "JSW Motors to introduce Combat SUV this week, marks entry as standalone carmaker"
+          }
+        },
+        {
+          "id": "aurangabad-city-3-1796034552656",
+          "title": "21 Panna villagers, including women, kids, pushed in forced labour in K'taka; MP Police begin rescue - The Times of India",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPWHQyNk1Cak9HbFNYanUwdFhEREh1UGdxSV9EUVZFSUp4emZ5MmVWMWhCQ2ZfWmF0eVUwWFFCY3ZNaWNTQlJocExBU1NCNlNjczh5ODlBUXRGaW5hZ3N4dmx3eUpRSkw0OXlMaU9UVHRiRDdHNTNqRHE4a19GQWFlVG9PS3M2OWFTTmhpa3g2VjNLQV9oWFVLNi1OREJQRmN0dnB2ZkxaTmcyTGphN2Roejg1UndGWlFUWFVQUlBweFBHMEhzUTNodFJ1VDh4TE5kc2Z0UFZBSy1PWEEwcGZMVUUyWGlPV19nV0F2XzhCNmZSY1dqbDU3OTVsSkp2S0pkWWhF0gGDAkFVX3lxTE9YdDI2TUJqT0dsU1hqdTB0WERESHVQZ3FJX0RRVkVJSnh6ZnkyZVYxaEJDZl9aYXR5VTBYUUJjdk1pY1NCUmhwTEFTU0I2U2NzOHk4OUFRdEZpbmFnc3h2bHd5SlFKTDQ5eUxpT1RUdGJEN0c1M2pEcThrX0ZBYWVUb09LczY5YVNOaGlreDZWM0tBX2hYVUs2LU5EQlBGY3R2cHZmTFpOZzJMamE3ZGh6ODVSd0ZaUVRYVVBSUHB4UEcwSHNRM2h0UnVUOHhMTmRzZnRQVkFLLU9YQTBwZkxVRTJYaU9XX2dXQXZfOEI2ZlJjV2psNTc5NWxKSnZLSmRZaEU?oc=5",
+          "time": "8h ago",
+          "body": "21 Panna villagers, including women, kids, pushed in forced labour in K'taka; MP Police begin rescue  The Times of India",
+          "category": "city",
+          "city": "aurangabad",
+          "summary": {
+            "bullets": [
+              "21 Panna villagers, including women, kids, pushed in forced labour in K'taka; MP Police begin rescue The Times of India"
+            ],
+            "tldr": "21 Panna villagers, including women, kids, pushed in forced labour in K'taka; MP"
+          }
+        },
+        {
+          "id": "aurangabad-city-4-1796034552656",
+          "title": "MCC NEET PG Counselling 2026: Colleges for 60000 Rank in OBC-NCL Category - Careers360",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTC11dGRhWG9QVHB1cmVMemxWSXB4X1I0ckEwSlNwTzNVSkplbGp0QjZlME1FdmU4dHpfUUZHeXdwZi12WmNkQjMySFJuNUNsaUZxNEtrY2ViQURwWV9Ld19ldDZrREJFVUZkaVdCMUExVURKUUtPZTJ2YURVMEdfNDRndVhwR19mcDhEMTNrMnowZW1KM2swb3JUa3JZS2ZPRW1Pak00bVRWT3VYVDlkSW1qOA?oc=5",
+          "time": "Just now",
+          "body": "MCC NEET PG Counselling 2026: Colleges for 60000 Rank in OBC-NCL Category  Careers360",
+          "category": "finance",
+          "city": "aurangabad",
+          "summary": {
+            "bullets": [
+              "MCC NEET PG Counselling 2026: Colleges for 60000 Rank in OBC-NCL Category Careers360"
+            ],
+            "tldr": "MCC NEET PG Counselling 2026: Colleges for 60000 Rank in OBC-NCL Category Career"
+          }
+        },
+        {
+          "id": "aurangabad-city-5-1796034552656",
+          "title": "Quadrant Televentures Limited Discloses ₹159.85 Crore Default on Preference Shares - scanx.trade",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNX2ZUMS1SQzV6QzNmQndxcjNZc0toc3FxdTRpREljWml3V1pTa25pZ3dDOUl2OUtFTHBfR3VoMDZqamFDWlBRTzNkaG5VdlBlbWVhNWk5dTVKY2xfbHFyM2lCZmQweS1sMkgyWTg0YUtVN1RrU0dCanFXOXpNNEpNNzhSWDUwcTI1SlFmRmMwcnNlZlNsRHFqaFBWNm1WXzF0Z1c1N1UzMHdhbE4zVjVHTHNpbmNORWNVbEthUkQzTDBlZGkycktPUE9qUkFUNXc5NjJzUA?oc=5",
+          "time": "19h ago",
+          "body": "Quadrant Televentures Limited Discloses ₹159.85 Crore Default on Preference Shares  scanx.trade",
+          "category": "finance",
+          "city": "aurangabad",
+          "summary": {
+            "bullets": [
+              "Quadrant Televentures Limited Discloses ₹159.85 Crore Default on Preference Shares scanx.trade"
+            ],
+            "tldr": "Quadrant Televentures Limited Discloses ₹159.85 Crore Default on Preference Shar"
+          }
+        },
+        {
+          "id": "aurangabad-city-6-1796034552656",
+          "title": "Upcoming car launches and debuts in December 2026 - Autocar India",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUmJnQVExeUZQSUNyUHlDNE9Rbmt6WWpwZkJFNkY3b3dlZy1EOTlWR2ltM1JmQTkxYUZIUHFvSnRmZWdBdEhrOEs1em5wdEtVb0dreGtVOVZSUFQ5TDdYUEpsVjZseTNPYmp6UHFITEEwYnFyWWdBQmRldWt4ZFl4UnRyZnhEcHB6SHIwUUpjN1Ixc2VGRG1qODFWanZKb1XSAZ8BQVVfeXFMUFJiZ0FRMXlGUElDclB5QzRPUW5rellqcGZCRTZGN293ZWctRDk5VkdpbTNSZkE5MWFGSFBxb0p0ZmVnQXRIazhLNXpucHRLVW9Ha3hrVTlWUlBUOUw3WFBKbFY2bHkzT2JqelBxSExBMGJxcllnQUJkZXVreGRZeFJ0cmZ4RHBwekhyMFFKYzdSMXNlRkRtajgxVmp2Sm9V?oc=5",
+          "time": "6h ago",
+          "body": "Upcoming car launches and debuts in December 2026  Autocar India",
+          "category": "city",
+          "city": "aurangabad",
+          "summary": {
+            "bullets": [
+              "Upcoming car launches and debuts in December 2026 Autocar India"
+            ],
+            "tldr": "Upcoming car launches and debuts in December 2026 Autocar India"
+          }
+        },
+        {
+          "id": "aurangabad-city-7-1796034552656",
+          "title": "JSW Motors Jaecoo J5-Based SUV Spied Undisguised in India - Motoroids",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQamRyTktLOWZPYVBKQVFfeEw5djNXOWZhVXVmU3NXQ3NNMVpaVlZqYTdVT19JTl9PbmEwb2RkNkdBMU1hYXFzM1ppd3VabUx6emVaeE91QkxWazhlTk5oang3QVRYY0l6eV84YmhZQWhYSTlXbGVnUnFhQXdSbG9abnc4QXNOaXh5ZDhfbXlROVhWTUU?oc=5",
+          "time": "1h ago",
+          "body": "JSW Motors Jaecoo J5-Based SUV Spied Undisguised in India  Motoroids",
+          "category": "city",
+          "city": "aurangabad",
+          "summary": {
+            "bullets": [
+              "JSW Motors Jaecoo J5-Based SUV Spied Undisguised in India Motoroids"
+            ],
+            "tldr": "JSW Motors Jaecoo J5-Based SUV Spied Undisguised in India Motoroids"
+          }
+        }
+      ]
+    }
+  }
+}
