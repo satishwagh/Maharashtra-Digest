@@ -1,0 +1,797 @@
+{
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-05T09:42:32.631Z",
+  "cities": {
+    "mumbai": {
+      "politics": [
+        {
+          "id": "mumbai-politics-0-1796463747131",
+          "title": "Adani's meeting with Sharad Pawar, late-night talks with CM Fadnavis, Shinde spark political buzz - The New Indian Express",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNYTVQUmhBNVdXNFVVUDU4MVVKVlY4UlZxRVNXNEtsSEdzczE3R0I4UlVPbVYzR0FmeU5xb1hKU0hpTmwzdExUZVBmWnlQSnc3SzBEb296OEVlajRfd3VUNnh1ZndqZmVxbXIzVkM4VkhwUkhqUVpRWlF6eHNaS3c5NS11alhOTi1Oc0Q2N1BEMWp5aUNhNTA5SmtxZ2xLOXFvc01XUEVkYlJpS2MwMVpVUEZ4VE5zSFNzazhmbGRNXzlUV1dzeEF5dEVUbTdSTHIzNWVtQnF6ZTRKSGp6OXBTblRvSWprQkczdDVUR0dwRdIB_AFBVV95cUxNWENvWmdySXpXa1dNaDBIM2w0NHBOZHItdWVydWxfd2Z2VlFkS2pEdm9SbmdEY1FTYTlOa1ljNTJObnI3ZmVybDFuclcweTF6NlloNkM2YnpDcnN6S0dmUzVmMlJoVjI3SG1waVdjYXdPcFUtbXlpVEFpYlhwamM0M3FhLTRNN1FOS1RqV18yYlBjSi1Rekc1NmdmQ2hHZlJMZG9vcHNpQ0FGT25ScVRVem9BMkJ3YnFWbm1sejFMeDY5LWVkYmxXUjBYTVF1ekpzanBaWUVrc2dXRmFxbmZfdXBxNGV3X2lnemVLVWJhSjF1bjBXZU0xU0FnVnk?oc=5",
+          "time": "2h ago",
+          "body": "Adani's meeting with Sharad Pawar, late-night talks with CM Fadnavis, Shinde spark political buzz  The New Indian Express",
+          "category": "politics",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Adani's meeting with Sharad Pawar, late-night talks with CM Fadnavis, Shinde spark political buzz The New Indian Express"
+            ],
+            "tldr": "Adani's meeting with Sharad Pawar, late-night talks with CM Fadnavis, Shinde spa"
+          }
+        },
+        {
+          "id": "mumbai-politics-1-1796463747131",
+          "title": "Mumbai to be in 'rebuilding phase' till 2035, says CM Fadnavis; promises 'sustainable city' - ET Government",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPeXd5amxfMzFSV1hvdjlpbmwwY1hyclU2UUdDNkU2WUxDTGVHYjJnRHI1bkJRaEtLXzR5ZzRncGh6WlMzRzlFVkhTcUZKSndXWUVUZVJRRU9Ta3ZsU1J0QW9uS0VRbmppM3ZfWjl6cDFPcUw3SUpXZmwwbkEyZDJ6eE0tanRCZ04wQTYzRVlnU0d6OXlJeXJfc04yeWdNelR6WGVEcHVCS3JLb3JYODlOWkdJUThwZ0xkMTdTbHd2NFNqTGdvSGhDclRDb25BOWJvUHZjT1dndGRYVjV4Y3pIMEdrRHNYWXplWElEZVJoRjk2d9IB9wFBVV95cUxQOERwaGM5RTdNRi1SRUNXek5GUzYxa19DTkJKMENGQTZiajAxZjB6QTNWZDJwSnhFRS1ZTjZITzdqbkMxSUxzNmdTN3B0Z0hPR1ZpcFZXdENNSmJielo0VFA2Z0NBYWpoZXZzT3VsdGhnVThlUTctOHdYTE9iSjhCanRuVk1ocjN5QlZUQTVUQ2JvdjVUQndHNnZ0WE1oZ2doRlgxYXBZUU90SjFvaU9OazI5LUlnLWpvZG1yZUVuWWlMakV3LWVHQjZ6RWRoQVVuNGZybGFUUmg1bklkeGNhcl9ZWGk0TURqeDJGRk9MV1BLZ0hxR1JB?oc=5",
+          "time": "15h ago",
+          "body": "Mumbai to be in 'rebuilding phase' till 2035, says CM Fadnavis; promises 'sustainable city'  ET Government",
+          "category": "politics",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Mumbai to be in 'rebuilding phase' till 2035, says CM Fadnavis; promises 'sustainable city' ET Government"
+            ],
+            "tldr": "Mumbai to be in 'rebuilding phase' till 2035, says CM Fadnavis; promises 'sustai"
+          }
+        },
+        {
+          "id": "mumbai-politics-2-1796463747131",
+          "title": "SC clears decks for redevpt of slums in Mumbai’s Dharavi - The Hitavada",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUGRTdUxxVjRGSFJ3MFFsSnZkVzB2dE9MeU1BMTBPNmh2bmQ0WHVPTzZpa3hCNXdKVzFybEI5X1BqYVUwaTB0TzNqMUJNUEdUdmVSc29JdlJKZ09ZOHR6R21iYkpuVFBUZ1pFV3Jrb2JLR2J5SWZLS01RZXlabXpWbUU3cXFFYWxKRTJBVkl0RVlGemRMbDh1aTFlOHk2THptTmxDTEdmQQ?oc=5",
+          "time": "3h ago",
+          "body": "SC clears decks for redevpt of slums in Mumbai’s Dharavi  The Hitavada",
+          "category": "politics",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "SC clears decks for redevpt of slums in Mumbai’s Dharavi The Hitavada"
+            ],
+            "tldr": "SC clears decks for redevpt of slums in Mumbai’s Dharavi The Hitavada"
+          }
+        },
+        {
+          "id": "mumbai-politics-3-1796463747131",
+          "title": "\"850 MPs in Parliament against democracy\": Sanjay Raut accuses Centre of buying votes to pass Delimitation Bill - https://www.indiagazette.com/",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOUEI5MWdqQVRJWlh5UVdYdmZGREFZcW9iYUJZenBRTEQ3SEdPQVR1MUJxRWhDYm56S1RMdWE2V2dvRzJsYXNrclBNVVgzQkVKcVpoWGJPbENfSEJiMXdXWWZEVFoxMnVSLUxVYmJpd25vcUVQOVk4V29BZjdNNFpkY0VndHIySk9xSU9NLTZSV1NGTjc2VUZHYVlFMzdjaVRZQzBzb1ROMXNXT1Y5Ql83V3hLdlA0TDgxQ0JTbXBSaGxzUWNwTjBqWVEzTXhGNHh5NXM5amRxRWhxWGZnYTJDT2FuUFRoMTA?oc=5",
+          "time": "7h ago",
+          "body": "\"850 MPs in Parliament against democracy\": Sanjay Raut accuses Centre of buying votes to pass Delimitation Bill  https://www.indiagazette.com/",
+          "category": "politics",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "\"850 MPs in Parliament against democracy\": Sanjay Raut accuses Centre of buying votes to pass Delimitation Bill https://www.indiagazette.com/"
+            ],
+            "tldr": "\"850 MPs in Parliament against democracy\": Sanjay Raut accuses Centre of buying "
+          }
+        },
+        {
+          "id": "mumbai-politics-4-1796463747131",
+          "title": "India Post launches India Post Global Express (IPGX) to boost International Export Services - www.pib.gov.in",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9kc0RJMWhobHg4SWhCc3FTcGFFajFwUlpud2VyaVJWOVoxN0NEOUowZ2Nxdno4ZXJ4QzZzcXl6NVpsS01UeVhvN1V4cVpnbnZucXhLX3hsa0NaZFJaclpqQzFBd0tKWFBYNDNua2RSQW5NY3Q4Ty1vLUQxUEc?oc=5",
+          "time": "20h ago",
+          "body": "India Post launches India Post Global Express (IPGX) to boost International Export Services  www.pib.gov.in",
+          "category": "politics",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "India Post launches India Post Global Express (IPGX) to boost International Export Services www.pib.gov.in"
+            ],
+            "tldr": "India Post launches India Post Global Express (IPGX) to boost International Expo"
+          }
+        },
+        {
+          "id": "mumbai-politics-5-1796463747131",
+          "title": "Industrialist Gautam Adani meets Maharashtra CM Fadnavis, Shinde - The New Indian Express",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMVBtb3Y2XzZrbEdVcW41UzZoZG4wbWZnVndTRk9rN2RvNnAzVUdzQVRCbU5Ya0k3TEZJcXdQSktDM1ZSVWZhVTlTeXdmcFJTWDRHaEt5M0g0Q3A4QzEzRHlOV0p4eDZGbExVMy1Mb1RNcWxFRG9maUVzc2xpMHBEazh2dnRNbGh4WVNsc1FsT3ZjN2tTQTkxa3ZydTlWa0RvV2QwZUx0RS1sVFdUU3p6MDN3ZG5xSVhaZ2FmdDVPTUhPRzZoN0HSAdMBQVVfeXFMTWg3WW1adm8tYUZhQ2QxN3VyNnhjTGJCYWtWV0NKYjJ3d3dKa1RoQlVEelZPbjgzZXJFYlFnUmV0d1hXaGVFcjFUeHZRZVctU01hcEZoQndYcm4wVFdjUEJlcWk2U1JRdjFialJsU0F3VVV1V2ljQmVaRnNoM0pReXRvNy1mdV9tTlhsaFlvdy14d1NQMlQzcWwzWTF2NFFvTlJlVWoxN0YwTE5Gc3NtNmcweVFiNmhWREVqOW9ZZF8xMUs5bzFxV0RWTnlRbTJ0bXNEdw?oc=5",
+          "time": "2h ago",
+          "body": "Industrialist Gautam Adani meets Maharashtra CM Fadnavis, Shinde  The New Indian Express",
+          "category": "politics",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Industrialist Gautam Adani meets Maharashtra CM Fadnavis, Shinde The New Indian Express"
+            ],
+            "tldr": "Industrialist Gautam Adani meets Maharashtra CM Fadnavis, Shinde The New Indian "
+          }
+        },
+        {
+          "id": "mumbai-politics-6-1796463747131",
+          "title": "Navi Mumbai: Women should have an active role in policymaking and governance rather than remaining limited tiaries of government welfare schemes, said BJP Mahila Morcha Maharashtra president and MLA Chitra Wagh while highlighting the importance of - Newsband",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMi7xNBVV95cUxOSFJmejJVUlFHQllHTHpDQlJLMjBqWDhuekZuVHJNUW9oUWxzd3FmUU5XUXBwR1pRVC16WG42UC1RMDgzWmdIWVFSVVZNLUx4aHd0MlZMVi1SZE9rYV93TW95QmNsSzdxNkt1ekVJcHkxdW56ckhiRmpyRzc1N2N1Nl9ERHRFeWNpcUlUTm96U1RXSzFRaTVJbzdPZENTc1lmaTJJcGd2azlFM25jeC0zNjE2ckgyWTVBbnRXZHBYUTljc2E4OENOV0loRXFfX3VicFUyamdqb2Q0NzVzSnROM2l0R2FYWXBTdXBxMk1teWVrX084N3hqMm8xOFhkSzZybWk3Q3gxSjhrdDZ6bmVRT1JCYS04VmN6QThpYkNfRms5Y3ZmaDFCSy1tY3poQlVTRmljbW94eDhWX2ZaTkgyakozNTlmdFpKd0M0am9IZWRXYk8wTVFWMUluMENHSTYxbU81WUtxLUl2RzN3eWl2SzBJNS1JR0ROS3F1ZmZiZURKcFVGN3NrY0xaMmxtamQzZFR6U0g2cmhnUTlwa215X05TenljUEhqbmNhSElqOXQzdVE2REJZQ3k2Z3NBYTRqZHl0MU5nQmlnUEd4Zm82RjNFNlRJYWpQbDZPMUJEbnhSU0hmODU5azdyeGlQOTh1eGtVdVl6WDNyOUUxdTB6VGEyckJhWHdfTWZuTXpWajNpTGNSal9vN3Z0RlFVMmE3RW8xek9UWXRENTd0OFZ4Q3kwMjRjdUxFc0VZRzc0aVVibmtNaUVWcHBLVFRudjVUNk5oV1d1ZDBYeHBYX0szR2lxaDI0QWthWV94TVhpMTloZlFlekR6ejQtVUdqZ1I5b3F2eGJJWG9USi0yZUZrbmdQUklDTVhzVU5VR2V3SUFKbS1FSF9PWXpfVUJpNGZlZHp1RzE4U0V1cDJ2NmlqeGtIYlR3dGhUcDB0NVFaeHU4ZkpaaGxvRjRjU0lXNDllbXJFTmMyWHZrM3NuMFluelA2Y1lHNXdyNEZvS1czYkcwYkh6RmUyNkx0OHVUMGh2N0RWM3I1S1ZjSU4tSmpNbWhvRHI2LVZjc3BTLVJvUFZzb3k1SUI3dl9OOHcxNGZZdzlxTldOREROUmJhMzFUMUpKaW9HWTctX1ZjRWh2VjBLSEVtcXctanBGNUZoM3FlSUFNWl80bHJYQWxvZGpkdXZERGhxUEpoYVpfMFczeXhQSXU1Wm5jZW9XcmI3ZFpXVHJIOGJ5Mm4wTWlBcks5RE5XY3ZPRjZPVHhlbWpZaXY4SHp3SUg5eVFEVHpnRUZ1U05IVUZYZFdnTHY3dkZxWVROYWdhaHA2XzhwRER4TEFjS1U4UE9MY1BkS1BUa3JwN0ZMR2RnMGQ1ZlNGamF5M05KdkpsbHJyOEVZaDd4ZGlMNVcydFdfaHVpb0ZoNUZtdHJtbE1zNGx4MW5LVzVsaDVhXzl2S0ZpamRpeXkxekdFUGE4aWxwU0FTUGpYNzdTb2o0ZW9jZklpd0hhWW9NbzhCSWNPMnVzWV9GTm9RUjFkbndrTUprUVhUS2tWcENGV0h0MV9OMnFnYnh1UFBxN2Fvd2ZLOE1KbXBIRE1HbWxkRUcxMGtUeEpRZlJzRDRSWkcyTVl6MUhVNTZjUGZScEVoRXJBbml4NXY1VG1nUmdyRWtOZWZZWHNqbEpZVDk3YTNTQWZIMzN4cE1pTTN0QWtZZWRxX0pwRHRkMWxfZTNwelhJZTZZejNQeEhIejMyNENkb1c4MDF4emRRbzNHWTJGQ1UtMFQ0VExyN0pjSmxBNVY0c0ZwdTl2UndsZU9aMTRCOW9LYy11NDdQZUFBY0VGajFXVGJZSkx2aFJXc1R3bFpDaTFKNnhPd2Y4QUR0b3hfckZvTXFHM1VFY3JCcjNZaXlGSDZST1l3MjFPNE56YjIwMU95SWVzbDNGZTR6cEl5UmV1WWNKX3JCSUJlUVlla3hNNjZIVGlSM2t4ZS1tQ0o5MW8tT1M3NFRLYWJPdDJuUWdWQlNiVmpvVEVLZTJLN0dlTl9mV0Z6ZHYyemZqb0RIdU1QRFlxQXptNTZsVzJFQ01PeFEwNHhmdC1NZmw3QXU0dzZoYk55YjJBcm5xX0ZiVmdTTkdXR3E3M2Y3ZHNBZ0RIM1dBN3FKc21VMUlydllaV2hOUEZMalFxdFFTWkdaYlJfcllWaFdVZHFlaEFHaktaSGRUbDItdlFnY3FQN3ZhU3llMVVZR0RBY0F0bGhrR0RxVG82VW5pNng1UzkxeUdIQkJlanBpT1M5UUZvb01XTG1jSXdSYWFsMm9MWmpIY2ZTT2JucXJvS3RJNy11dkoyamIxbXhhTS1OaDBYNmJSQzFvUkl3cXVraUNseENneG53dzV4TVBWRHNzNEpTMFMxbEVJcWZNZDhfbDhGRWhSRkp4U3JuYW9QcE1vNV9ZcmJBeTU2My1RM0FKX0trQWpFSGRUeHNyZXRNSzVUVlVmTHA3VWhfTWR4WVJhUUxabzdVZ2xSLTc1bkZaZ0tnTjNCME8yMERwd21oalNqVXVHby1pYzE3NDNLYTBSekU1MzRLZm1qYjFIS1FlUTAyVExFb3RUYl9vWFdFMm5DT1lTSldpVXBtTnRkbDBhcUdDd25FQTZZOXdaNGM5MkExd1hjMkFDQXBCTjRCME1xZUlmWld4QVBmY1pzTzQ5QWEwTmFvejJOMzFuQlBydndmRVlJVFJLbDktc2ZEcnhVcGl2VWNFa25pM29JUVFra0xSRmFTQlYwd3N6dVZvNW5JaHFuaUs1bXFVaW5WUEV1d1FuQWhRNm1TT3BoVWNnaFp5QXp3TXR4YWxqSmZWZWJCYVhYRUo4bjZfWFplNHJGR2ZpWFFxQlZBMEpxb3dzNmdyTk1Ta0NmelprXzhxWW9aUmUySzVxV3pUZXVKUUdqVEMyRmp4RWI3M2dTcjJWSjROTDAwR0FPWGhneVJvSDU0ZUpFSWl3Q0kyOTV4ZzU1amxMRDAweWZRTkYzY3I0TldzUy1aUzFQZnY5UlJrdktsNW1DbFBKZElxakhpdl9PMnlqNjJoTUVlbDA2SDV4NHVFQUdVWF80cVdwbjJydzhwOEhYaTVXM3gwaEZSZ195Vy13a1B3SDFPd2JHUUZaREs1dzQyUzlQVG5XWEZweDlqU3BqMHNlT0cyeDJlRVhMUUVMekxJLU1lZ2FHeFVpR2x2aGllcnViR1RxSnFDWEM2ejJEQ21IelNveTJTek9xWl9SUXpRUkg5T21wYUkwSWVEVDhTNlRmYkFnNkk0ekxDbjhCeTVVbGFqS1JVYmhhY2VmQzZzWjV3NlVaVU04dXd1Y3A5V3V6SUZvcXA2ZnYwZ1M2Z0t1WHZjbWRPUHVPYlFPRElFdE1xdGdkWQ?oc=5",
+          "time": "21h ago",
+          "body": "Navi Mumbai: Women should have an active role in policymaking and governance rather than remaining limited tiaries of government welfare schemes, said BJP Mahila Morcha Maharashtra president and MLA Chitra Wagh while highlighting the importance of  Newsband",
+          "category": "politics",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Navi Mumbai: Women should have an active role in policymaking and governance rather than remaining limited tiaries of government welfare schemes, said BJP Mahila Morcha Maharashtra president and MLA Chitra Wagh while highlighting the importance of Newsband"
+            ],
+            "tldr": "Navi Mumbai: Women should have an active role in policymaking and governance rat"
+          }
+        },
+        {
+          "id": "mumbai-politics-7-1796463747131",
+          "title": "Maharashtra Govt Appoints IAS Dr G.V.S. Pavan Datta as Malegaon Municipal Commissioner - APAC Media",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZXhnQ0s4N2F0YUNmdk5qcHdHczF5a2dmODcwTmNlQXg3MWo0YjdLaFZoWW9vTTRTSUM4ZHo3T2VHRVpLNjBJdVk4YkxJenoxT1hxajNDNVhITXRRcDlpYUZ1b0ZNcWhQYlh0M083ckJiV0Q0b21kNlJVdnFBN3ZySFMwM19KZDZVeXVITVJ5Mk55eHBqYTJudnJJN2o5Z0JwcEx3bXF0eHg5dnhuWGwwSi1jTmFvUHZ2R2ducV9VQQ?oc=5",
+          "time": "22h ago",
+          "body": "Maharashtra Govt Appoints IAS Dr G.V.S. Pavan Datta as Malegaon Municipal Commissioner  APAC Media",
+          "category": "politics",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Maharashtra Govt Appoints IAS Dr G.V.S.",
+              "Pavan Datta as Malegaon Municipal Commissioner APAC Media"
+            ],
+            "tldr": "Maharashtra Govt Appoints IAS Dr G.V.S."
+          }
+        }
+      ],
+      "finance": [
+        {
+          "id": "mumbai-finance-0-1796463747005",
+          "title": "Why is the Stock Market Up Today? BSE Sensex Soars Over 550 Points; Nifty 50 Nears 25,750 - Kotak Neo",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSFhuSkJiQ1p6aHRjNlNGeERnd1dVTlB1S1V3YTE1aDFLdjl0VHBSVkRneGdaVzUtVjZzSzRIVVB0OXhsVlFhbDY5dW54cTdjRTk2SlhJbUhYcDZtcDFobzNXZGl1S3FUMlFzZ2RmRmZKZjNhajRrUkdIV0ViNnI0Nw?oc=5",
+          "time": "3h ago",
+          "body": "Why is the Stock Market Up Today? BSE Sensex Soars Over 550 Points; Nifty 50 Nears 25,750  Kotak Neo",
+          "category": "finance",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Why is the Stock Market Up Today?",
+              "BSE Sensex Soars Over 550 Points; Nifty 50 Nears 25,750 Kotak Neo"
+            ],
+            "tldr": "Why is the Stock Market Up Today?"
+          }
+        },
+        {
+          "id": "mumbai-finance-1-1796463747005",
+          "title": "Stock markets snap 3-day losing run as bank, IT stocks gain; Sensex up 430 pts after RBI rate hike - Daily Excelsior",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNek1XOVAwNHhaU0FKdl8xSVROcTBqdlUtSkJYd0stRGdmNERHRTZkWDFlTlV2eGpHRjhsZDRrY3F6X281dDloQ0hyYWxnemZrVzFmYzUzNDQ1YWJnN1lpY2otTTZEMXUtaTNzQkxQWXpSUUdOYXRQVEg1Y1k5XzltUmdTV1FBa01DWmxUVzNRMEJaaFlXVzBuSllmUnd1TmRSaVphS1NvMFZCWVA5NG9taTlMYUpwMTFUSzhQSVFQMWpIdmZ1QWxr0gHLAUFVX3lxTFBnVmQzZ3lyTnJVLWhYRWt5T18wM0Rjc2pzX2t4SEd2LTZmWlkyQkR6SmdDRXctMGtDbHdkTnNWaVh4QnVPQjdFX0VRUVY1VjlxbFFfRWtlT2VJMkp4MXJzb3dqa0lxbU5xSHRZcTJvWENkd2lRcjktN1VOUDBjZ0VHMWZ0cjBzenNYVEhMbW05VGkzVnBMRjJ0ZmNFLXVsamFXZ1VQSjBtdG0xYW5mc0NjUzhGSklmMmp4SlFpQlljYXcwRXN4czM5ZVA4?oc=5",
+          "time": "10h ago",
+          "body": "Stock markets snap 3-day losing run as bank, IT stocks gain; Sensex up 430 pts after RBI rate hike  Daily Excelsior",
+          "category": "finance",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Stock markets snap 3-day losing run as bank, IT stocks gain; Sensex up 430 pts after RBI rate hike Daily Excelsior"
+            ],
+            "tldr": "Stock markets snap 3-day losing run as bank, IT stocks gain; Sensex up 430 pts a"
+          }
+        },
+        {
+          "id": "mumbai-finance-2-1796463747005",
+          "title": "Indian stocks rise, bonds fall as RBI intensifies inflation fight with jumbo hike - Reuters",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMDRLNzlkUEttb2VuWUFCUTBLV2NndWxvd2pzb0FQN1lfRGtyTEF1WlZEVTVXSVBEMEZ5aFFlNlJDMWhHTFNteWxPakJlc0FCbUUyMHpyYWJ2Vy1RSkhPUlY5cFVxNUFPYzYxenNCc011WkdsSkhRaElIYW95UFFZTWdpU0xEckJ6V2ZEaklLMmtFdTJrMzZtVi1hY0gySlVjOUJOUVhxMXo5QQ?oc=5",
+          "time": "22h ago",
+          "body": "Indian stocks rise, bonds fall as RBI intensifies inflation fight with jumbo hike  Reuters",
+          "category": "finance",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Indian stocks rise, bonds fall as RBI intensifies inflation fight with jumbo hike Reuters"
+            ],
+            "tldr": "Indian stocks rise, bonds fall as RBI intensifies inflation fight with jumbo hik"
+          }
+        },
+        {
+          "id": "mumbai-finance-3-1796463747005",
+          "title": "Markets snap 3-day losing run as bank & IT stocks gain, Sensex rises 430 points after RBI rate hike - MillenniumPost",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTFE4am00U1BJcmNkc0MyeUJPU0VHel93X3Vfb2R1X1pnZm81cHVWMER6VDBFY0F5czBHeUdQUGZLaHVvOGdVNzR3eFZzbWpjSlI5R3dCc0VDVG5QMUdIMFFTT3JQLXktWU15Z0lBNjhFU1NUNXNaVzMtUzZYS3R2XzQ1ZmFJUG53V05lSVB6ZjFvSXdRdk1BeE44cHROcTA1RWQwVHNmNEpJV05MZnFsRUNfdkw3SU1ja2oyRV9tSGt0OF94R0dRX1lJVEduajZ1a0lZZjBBU1o4Z9IB3wFBVV95cUxPUllUbGZ4MzItZFRCYTZxbXZEWW9hZE40MkF5ZUV4ZkhKc2RYSXVENzRuRjFRVk1BMENaY0RrRTRHWnJNc3RqQ2FFZkZBVHQ4Mll6YTc2RHQ0VEIxV3J5TXlSblBWcjNEVTVXYjBSY2ZzRV9aQ1phQUxYQ1VBWTNzY0dfbWNuQXFTX1llaWdiOXJ5RTM3QTBWWUpQX0E2b25PNV9OV29Ed1d3SGdxM3RqUjFKaFhmdzNWTnpLNXhwX0RKU3pDNnBZSkZPSDlIX2xsalhDYVRjUFdlaEhfN3Nr?oc=5",
+          "time": "16h ago",
+          "body": "Markets snap 3-day losing run as bank & IT stocks gain, Sensex rises 430 points after RBI rate hike  MillenniumPost",
+          "category": "finance",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Markets snap 3-day losing run as bank & IT stocks gain, Sensex rises 430 points after RBI rate hike MillenniumPost"
+            ],
+            "tldr": "Markets snap 3-day losing run as bank & IT stocks gain, Sensex rises 430 points "
+          }
+        },
+        {
+          "id": "mumbai-finance-5-1796463747005",
+          "title": "Bank stocks steer market gains after RBI hikes repo rate by 50 bps - Business Standard",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPdWpGVE0zd2pvWEd5ck1QcFpQX3hFWFJPb3lScV9RelRsaUgweVVvaFZPSTdQMHpSODNPZmV2Z0VqcXZCRElKOTQ2R0V3OXdlU3lwQ09MUHhvVGxockRiQlBfTWkwZW5ldUJ4cHVTbGxLTWNlcnBjOEJZcmUweWdQdU1ueWFpXzJYMHlpZ0o1VkZURlBrNjVqbDc3TXZ5WW9XZ0FfVG53ZWdRNlVBTHVYTmFxcW1Lb1Vicl8tZXFzdFJnQWhQZzBkM2QzUWlpOFNBQ1BfOTNONFhtdnFMT2fSAd4BQVVfeXFMT3VqRlRNM3dqb1hHeXJNUHBaUF94RVhST295UnFfUXpUbGlIMHlVb2hWT0k3UDB6UjgzT2ZldmdFanF2QkRJSjk0NkdFdzl3ZVN5cENPTFB4b1RsaHJEYkJQX01pMGVuZXVCeHB1U2xsS01jZXJwYzhCWXJlMHlnUHVNbnlhaV8yWDB5aWdKNVZGVEZQazY1amw3N012eVlvV2dBX1Rud2VnUTZVQUx1WE5hcXFtS29VYnJfLWVxc3RSZ0FoUGcwZDNkM1FpaThTQUNQXzkzTjRYbXZxTE9n?oc=5",
+          "time": "15h ago",
+          "body": "Bank stocks steer market gains after RBI hikes repo rate by 50 bps  Business Standard",
+          "category": "finance",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Bank stocks steer market gains after RBI hikes repo rate by 50 bps Business Standard"
+            ],
+            "tldr": "Bank stocks steer market gains after RBI hikes repo rate by 50 bps Business Stan"
+          }
+        },
+        {
+          "id": "mumbai-finance-6-1796463747005",
+          "title": "Dixon Share Price Falls Over 3% as Nifty Midcap Stocks Come Under Pressure After RBI Rate Hike - Kotak Neo",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVmJRSVRyNmdFLUQwZTJFLUdEOUpvMnJQWmhQZGpWMnIzQjlaU1NfNzE3dnZZZ28xTVZzLVlHS0dZeG9EeWFtVlNXbDNsRTNmOVE5ZnpBd3NrUmFIb00yemZlLUc0Qjh1SjhBUWdRaEZnWXdhcmRwcDNZWkt1WlNTdWhDcHpULUNubzF4aGNIQWdZSXpxbmpIc0szNGw5VmxyZEtQNW1helhDZU1VclQtbmpxUjh0TGtvRlRlY3lMLUs0ZHJuVnNUV2Z3?oc=5",
+          "time": "23h ago",
+          "body": "Dixon Share Price Falls Over 3% as Nifty Midcap Stocks Come Under Pressure After RBI Rate Hike  Kotak Neo",
+          "category": "finance",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Dixon Share Price Falls Over 3% as Nifty Midcap Stocks Come Under Pressure After RBI Rate Hike Kotak Neo"
+            ],
+            "tldr": "Dixon Share Price Falls Over 3% as Nifty Midcap Stocks Come Under Pressure After"
+          }
+        },
+        {
+          "id": "mumbai-finance-7-1796463747005",
+          "title": "Sensex Rises 430 Points, Nifty Ends at 25,699 - HDFC Sky",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSTFvTWV0VEtrUksxNW1uZjlVQjBWTXpoMWRrYm1Kd2oyNXNEcHctVkVEY0JxZU5VNEQyQ2xzUWhQb0w1Vkg2MHBrM3FhSTVQc0ROSjZ1ZzN4WDQxdmQtalVQT285endPeWt4MDl4cWpRc1Zpb0l1T0FMT3g4M1hPQkZzTEEwSFUydER5ZHZ1TEMzWGN5Y2hUZFQ0TDZyYXBBRkNpakUxaC1RV0lxdUM3QXlTY1JWT3c4bXNJ?oc=5",
+          "time": "22h ago",
+          "body": "Sensex Rises 430 Points, Nifty Ends at 25,699  HDFC Sky",
+          "category": "finance",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Sensex Rises 430 Points, Nifty Ends at 25,699  HDFC Sky"
+            ],
+            "tldr": "Sensex Rises 430 Points, Nifty Ends at 25,699  HDFC Sky"
+          }
+        },
+        {
+          "id": "mumbai-finance-8-1796463747005",
+          "title": "Sensex, Nifty end volatile week with modest gains as profit-booking caps rally - ANI News",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNY2tPRy1jb3VRVlFmTzJnVHpaMG5FY1psbVZ5MjNmNjlPZ2t0bk1SSWZYLUhNYjdZY2RwRXJLTFVCQXp6R2d1R2I2S0ZQNC0yTVotZ3pYbmlqQVhaUjBKNTltOUYyZ3RtRnNaVUtFeTk3anU5MUktaWxaNklGa3otN215UTY5alFuOC1PRnFzNmJ4dy1GMzBta1UzOHc1MEVnOTUtMmN6bHF1VEZ6WFB6SkQ0TDhvYTBBREhnWjlTZTFjM2ZWY0JJ?oc=5",
+          "time": "Just now",
+          "body": "Sensex, Nifty end volatile week with modest gains as profit-booking caps rally  ANI News",
+          "category": "finance",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Sensex, Nifty end volatile week with modest gains as profit-booking caps rally ANI News"
+            ],
+            "tldr": "Sensex, Nifty end volatile week with modest gains as profit-booking caps rally A"
+          }
+        }
+      ],
+      "technology": [
+        {
+          "id": "mumbai-technology-0-1796463748417",
+          "title": "Bipin Lokegaonkar Joins Alkem Laboratories as CISO - hrtoday.in",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9VRGFBQVFQRm1pcjIwRTVaUDdFd1pKbmtxZGpfLTZ0OU96Wk81amhoamNwV3dLUGIyaUdZYmI1cFZlWlBJeDduZzdRSGV3a3JMQUprNVM5QlNBY29WSFVuaGRyRWoycGVrMWpFZW9faWxCSEFYTXBKazZB?oc=5",
+          "time": "4h ago",
+          "body": "Bipin Lokegaonkar Joins Alkem Laboratories as CISO  hrtoday.in",
+          "category": "technology",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Bipin Lokegaonkar Joins Alkem Laboratories as CISO hrtoday.in"
+            ],
+            "tldr": "Bipin Lokegaonkar Joins Alkem Laboratories as CISO hrtoday.in"
+          }
+        },
+        {
+          "id": "mumbai-technology-1-1796463748417",
+          "title": "BITS Pilani placements 2026-27: Over 900 students receive offers, average salary at Rs 30.5 lakh - ET Education",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxObGN6WXIzX1FfVC1tcUhnRDQtVkxSS09TVFM4ZUlJYnc3cXRUUGNpQmpjalVXWmJTeG1nejgwRUZ0U2JkemZ3R2RlLWVpeVhRMHdEZnk2dlE0MF8wTHFKRjZYRnU0cXBBWFNRczFBUlFxQ0MtRjdfeTFmWm9RTzA3MXpOVmJmelRTNl9yeE84aTZTZDlLUnBiYTNlNWJIUGI2MnNIUHFXbHNmVGRTTGE1blNINkdKMExBdTQ4UldzNllCQUVCMlo3VHdzWkktQXFITGlja2U2NFcwMkxTS0d5Wl9uTU9uN0hha3N6WmdLMDEyTGx5V3pwSNIB_gFBVV95cUxNWExZQ3gtS2xaZHJMRDdxMGYzZlN6aldHcWp3V2VPX25LSVlvd3lfc09LdUFsMkZIdDVTc2FudThmdzhxLTR5TnNrS3laNGFmZDRhYlZWZXRKaHY0X1JKeEFUbmZUTWtsZ3pVVEZPYXhWNGtxY3NLX19rSGdwTUtpY0VtWU52R3RNMXFaX29wMmduVnhHYTRWV1E2VTRPQ0pEc1JzQ0dKU2MtOTNRV0g2bzdTU05Wem92dnRSc0JOZDNnb3V3cHBRN3lVTnlNS0YtaHhMbkVYazRIT0hrWTUxME1zc1A0SzRzOGpVUnRoVkpOZF9RM2lWTHE0MXB6Zw?oc=5",
+          "time": "20h ago",
+          "body": "BITS Pilani placements 2026-27: Over 900 students receive offers, average salary at Rs 30.5 lakh  ET Education",
+          "category": "technology",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "BITS Pilani placements 2026-27: Over 900 students receive offers, average salary at Rs 30.5 lakh ET Education"
+            ],
+            "tldr": "BITS Pilani placements 2026-27: Over 900 students receive offers, average salary"
+          }
+        },
+        {
+          "id": "mumbai-technology-3-1796463748417",
+          "title": "Brand Ambassador Ranveer Singh and Colgate MaxFresh Bring A New Campaign To Supercharge Your Morning Energy - Business Standard",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQVnkxUk5YUHNCbldXcEZlNUozWFBfSWtqazlqZDdEUDBoYTVHUUl4czNZc0tiNjhzZzFhcjlGU3JGLUVtNG5HY2hkZFpMWE85WGxEVnR6TnNJZEZfUlllQU1FU2pkUFZIeHFPRE1SSkJHV2xMQTBBbVphQWZzdXQ0Rjk4YkRuYm9YbllGZWhEOVJFRl92Uk5nNmo4U0xLVnBGa3dKY0xBazJFZlJheG4tN0JZalVGWlNwcUwxUDJxaVB5aFc3ZV8yenJtT1MwRlhmbE9ad1lzejk1U1dmZTRJbk5HbXV5V01zc1pRdU1yWGcyUUJGdUxEc2F3Z0lNSHlKa01VX0IxYlpIYkxESTQ2Q3hBN0xkN1piVVgxNtIBnAJBVV95cUxQVnkxUk5YUHNCbldXcEZlNUozWFBfSWtqazlqZDdEUDBoYTVHUUl4czNZc0tiNjhzZzFhcjlGU3JGLUVtNG5HY2hkZFpMWE85WGxEVnR6TnNJZEZfUlllQU1FU2pkUFZIeHFPRE1SSkJHV2xMQTBBbVphQWZzdXQ0Rjk4YkRuYm9YbllGZWhEOVJFRl92Uk5nNmo4U0xLVnBGa3dKY0xBazJFZlJheG4tN0JZalVGWlNwcUwxUDJxaVB5aFc3ZV8yenJtT1MwRlhmbE9ad1lzejk1U1dmZTRJbk5HbXV5V01zc1pRdU1yWGcyUUJGdUxEc2F3Z0lNSHlKa01VX0IxYlpIYkxESTQ2Q3hBN0xkN1piVVgxNg?oc=5",
+          "time": "15h ago",
+          "body": "Brand Ambassador Ranveer Singh and Colgate MaxFresh Bring A New Campaign To Supercharge Your Morning Energy  Business Standard",
+          "category": "technology",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Brand Ambassador Ranveer Singh and Colgate MaxFresh Bring A New Campaign To Supercharge Your Morning Energy Business Standard"
+            ],
+            "tldr": "Brand Ambassador Ranveer Singh and Colgate MaxFresh Bring A New Campaign To Supe"
+          }
+        },
+        {
+          "id": "mumbai-technology-4-1796463748417",
+          "title": "Maharashtra to set up three AI centres in Navi Mumbai, Pune and Nagpur | Mumbai news - Hindustan Times",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNRWQ1QlpheDdJc2VYWWhTRmlEWWhLdjdCUHpQRFZ1dVlrWC1aT3VvRnJYRl9nT0R3MWJ4aXhZUjhSTUNYa2ZmWFh1RWY5eWFYM0oyTFg1WTVDVVV6enRQcmROUk4taXc0MEQyaC0xYVlLOEtMVEY5ejI1TF9KR1JZVHYxa0d2N3I1c2dNYmFid0psZy1pYlNObi0zUHZnc25pX3F6WjBFZVBxWDA4RVV3N3RWOHJxQU9zMkJ5a08yS1hNSmQ2WUZqVTVCT2V1QlJQZzUtLWFKVdIB3AFBVV95cUxNaWR3cTVJX1BBX1dLbzlUVThrVFFYRWtkVGh5S0tzaEZTdEtlV2twQmRBVm42bkZaZ2dzTjZGUmZWTWNJMkk0Q1JUeFAzTUdLWG9kRFdwcGc5OU5sN1hzajViejBpLVV0VFp0SFJNUHdYOEhhZk84b000Rko2TnNyc0Y3WmpvQjU1UlNEejRNdDA5YWx3Y2JwZEtLbjVMTDlYN0d4UEh5Mmc5VHZvdHdxNVRaMm1vZGRrQkgyX2s2ZkhzNmNtemZIWDZPNmkyaXRJaE9qcEs5eDRnZEpG?oc=5",
+          "time": "7h ago",
+          "body": "Maharashtra to set up three AI centres in Navi Mumbai, Pune and Nagpur | Mumbai news  Hindustan Times",
+          "category": "technology",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Maharashtra to set up three AI centres in Navi Mumbai, Pune and Nagpur | Mumbai news Hindustan Times"
+            ],
+            "tldr": "Maharashtra to set up three AI centres in Navi Mumbai, Pune and Nagpur | Mumbai "
+          }
+        },
+        {
+          "id": "mumbai-technology-6-1796463748417",
+          "title": "Rubiscape Joins Forbes India DGEMS 2026 Select 200 for Advancing Indigenous AI Innovations - India's News.Net",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdi1vY0JKVXZDX29RVkx5ZU81QVltT3ZhRnUyOFJmVy0zdmpkS0ZOcVVxSHZ4ak1ZRWI1S3VNSHJ1TkI1OWh3QkozdDdxR0FFdXhtMjNDOVZJMXBuYTRLbVRXR0FOVmpHQjhUT3VLbUVDWVFnd01rNzhLRjUtTGJaVlNGSzl3SjU3OGt1YnBlc19YTEdpRDlhNU5HNE5UeWI5dWs2N0htLUFwQVVvemcwOUZvc0RWdGtyRTU3Z3g4UXRWQWtyLUJJektxZ3E?oc=5",
+          "time": "19h ago",
+          "body": "Rubiscape Joins Forbes India DGEMS 2026 Select 200 for Advancing Indigenous AI Innovations  India's News.Net",
+          "category": "technology",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Rubiscape Joins Forbes India DGEMS 2026 Select 200 for Advancing Indigenous AI Innovations India's News.Net"
+            ],
+            "tldr": "Rubiscape Joins Forbes India DGEMS 2026 Select 200 for Advancing Indigenous AI I"
+          }
+        },
+        {
+          "id": "mumbai-technology-7-1796463748417",
+          "title": "LTM Inaugurates Gemini Customer Experience Center in Bengaluru - India's News.Net",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNEZ3anoxRlZqa2dmMDNaSE1jSGdIaTZfcm02TkJSNDdHV25JWlVuWmc2OHhIWXd2UUxtbVpsblJZS0ZvOEI3QlRoQ2YyR3drRG81NXh1eEdqQ09OMHZ3cVN5TXBNcWFDSzJTcmpLZVRLSk5tN1FYRnVPT2prNEFjNUh2ekJ5ZDFjc3UzakYxR0JUcUZqRThPc3ZaOW1uRVJ5cmxxRjBmbw?oc=5",
+          "time": "22h ago",
+          "body": "LTM Inaugurates Gemini Customer Experience Center in Bengaluru  India's News.Net",
+          "category": "technology",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "LTM Inaugurates Gemini Customer Experience Center in Bengaluru India's News.Net"
+            ],
+            "tldr": "LTM Inaugurates Gemini Customer Experience Center in Bengaluru India's News.Net"
+          }
+        },
+        {
+          "id": "mumbai-technology-0-1796463748355",
+          "title": "AI. Autonomous. Agile. Atmanirbhar.\n\nIndia’s business landscape is evolving, driven by visionary leaders who are embracing innovation, leveraging new-age technologies and building enterprises with the ambition to make a global impact.\n\nOn Architects of Viksit Bharat, hear from Shivani Wagh, Joint MD, Supriya Lifescience Ltd. and Nirmal Jain, Founder & MD, IIFL Group, as they share their perspectives on entrepreneurship, business transformation, innovation and the future of Indian enterprises.\n\nWatch the exclusive interviews | Sunday, 6th December 2026 | 4:26 PM only on Zee Business | TV | YouTube\n\nCelebrating the vision, leadership and entrepreneurial spirit shaping India's journey towards a Viksit Bharat.\n\n#ArchitectsOfViksitBharat #ViksitBharat #AtmanirbharBharat #IndianEnterprises #Leadership #Innovation #ArtificialIntelligence #DigitalTransformation #ZeeBusiness #ZeeMedia #SAP - Facebook",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPWkMyYk5BbWNKQWJybjljV0dWZVkzdkxiS1hZYXlrb2RMRjFPTTcyNGdaeGotWnRyNlAzVGNzWUwxS083UFB0MWNIWGp6cDRUWnJXMXZMZldOOExVVm1DTmlyNnpwRTdfS0VQUmtjZXZfbGw4UWktQm9NMktweGoxSHF4OHBXaTZvRU8xNExmVUpZMk5YWHJFRzg3T2paVVNRYnZPR1BwOS1uNzBTVEd1M1dLbjZiWjBKNGxianNwR1BVWlBYR1pIWkQ3c0dhSFRZR3ZLeVp5YjA4Y2J2WTJLZ3NB?oc=5",
+          "time": "12h ago",
+          "body": "AI. Autonomous. Agile. Atmanirbhar.\n\nIndia’s business landscape is evolving, driven by visionary leaders who are embracing innovation, leveraging new-age technologies and building enterprises with the ambition to make a global impact.\n\nOn Architects of Viksit Bharat, hear from Shivani Wagh, Joint MD, Supriya Lifescience Ltd. and Nirmal Jain, Founder & MD, IIFL Group, as they share their perspectives on entrepreneurship, business transformation, innovation and the future of Indian enterprises.\n\nWatch the exclusive interviews | Sunday, 6th December 2026 | 4:26 PM only on Zee Business | TV | YouTube\n\nCelebrating the vision, leadership and entrepreneurial spirit shaping India's journey towards a Viksit Bharat.\n\n#ArchitectsOfViksitBharat #ViksitBharat #AtmanirbharBharat #IndianEnterprises #Leadership #Innovation #ArtificialIntelligence #DigitalTransformation #ZeeBusiness #ZeeMedia #SAP  Facebook",
+          "category": "technology",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "India’s business landscape is evolving, driven by visionary leaders who are embracing innovation, leveraging new-age technologies and building enterprises with the ambition to make a global impact.",
+              "On Architects of Viksit Bharat, hear from Shivani Wagh, Joint MD, Supriya Lifescience Ltd. and Nirmal Jain, Founder & MD, IIFL Group, as they share their perspectives on entrepreneurship, business transformation, innovation and the future of Indian enterprises.",
+              "Watch the exclusive interviews | Sunday, 6th December 2026 | 4:26 PM only on Zee Business | TV | YouTube Celebrating the vision, leadership and entrepreneurial spirit shaping India's journey towards a Viksit Bharat. #ArchitectsOfViksitBharat #ViksitBharat #AtmanirbharBharat #IndianEnterprises #Leadership #Innovation #ArtificialIntelligence #DigitalTransformation #ZeeBusiness #ZeeMedia #SAP Facebook"
+            ],
+            "tldr": "India’s business landscape is evolving, driven by visionary leaders who are embr"
+          }
+        },
+        {
+          "id": "mumbai-technology-1-1796463748355",
+          "title": "DVC Chairman Rajesh Pandey Visits IIT Bombay to Explore Research Collaboration in Energy Technologies - PSU Connect",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSjdONjlwMVl1emFVcjYtRklWQm5vVHVYelQwVlVsYzg1aW1PSnRGOGVkbGVKdWJSVU1CWHJvZFBvMDhkVzFOOUwwUWNsOVM5dXZYYlZXdjAyakJhX1pESWc5dHB1YWVKNEtCdWxvNzZfWVJCeEVNcXVpOUNZQ2IyQ01sQlJJNElkNVZXQlh4WHZQVXdENEtaWEt3X2tSU1l4TERlcXdkRnBEaENhMVlTaFByX2FhUDlnVlNfdFA5aXpCcmVQV01sbTdVejV4V1prdDQ2eXlNb0ItZw?oc=5",
+          "time": "4h ago",
+          "body": "DVC Chairman Rajesh Pandey Visits IIT Bombay to Explore Research Collaboration in Energy Technologies  PSU Connect",
+          "category": "technology",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "DVC Chairman Rajesh Pandey Visits IIT Bombay to Explore Research Collaboration in Energy Technologies PSU Connect"
+            ],
+            "tldr": "DVC Chairman Rajesh Pandey Visits IIT Bombay to Explore Research Collaboration i"
+          }
+        }
+      ],
+      "sports": [
+        {
+          "id": "mumbai-technology-2-1796463748417",
+          "title": "Biplab Chakraborty Joins Nykaa as SVP, Strategy and Corporate Development - https://hrtoday.in/",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNlZ4Zy1IUHh5RVJwN2RnSWF6ZnZIajZvejBHMjVzemZmLW90WHZUeF9UUm5oTHQycDZCUUFCZVd5ZnFYVUh2d1NUbEtkYlQzczVZU2lHemtsVjA5Qm9CRzRDdEdfYjB0R3lMZU9ieWx6bFY2M3h2WXMtOVpnMWlDeTFWb0NnaU50YU94ZXJPS2hhamZpUHpN?oc=5",
+          "time": "5h ago",
+          "body": "Biplab Chakraborty Joins Nykaa as SVP, Strategy and Corporate Development  https://hrtoday.in/",
+          "category": "sports",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Biplab Chakraborty Joins Nykaa as SVP, Strategy and Corporate Development https://hrtoday.in/"
+            ],
+            "tldr": "Biplab Chakraborty Joins Nykaa as SVP, Strategy and Corporate Development https:"
+          }
+        },
+        {
+          "id": "mumbai-sports-0-1796463748490",
+          "title": "Tilak Varma Auction Price & Team - IPL 2026 - Cricbuzz",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE51RWZ6cm5Rd2gyelhRUUszTy1Zekp4cS1LZ1BNaXNQb1pTcXQwSU9qVkNJSUlxRFNVeHUyblp3VHpsZ0R6czMxdTVLWDdNSU5zS3B6UXRZNkxQVFA2TndOcWZCUTZ1R3pzN2liX3R4M2N6eXEtdTJSVm9R?oc=5",
+          "time": "3h ago",
+          "body": "Tilak Varma Auction Price & Team - IPL 2026  Cricbuzz",
+          "category": "sports",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Tilak Varma Auction Price & Team - IPL 2026  Cricbuzz"
+            ],
+            "tldr": "Tilak Varma Auction Price & Team - IPL 2026  Cricbuzz"
+          }
+        },
+        {
+          "id": "mumbai-sports-1-1796463748490",
+          "title": "Royal Challengers Bengaluru Cricket Team matches, scorecards, news and statistics - Cricbuzz",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOd3BrR0xnVlg3ZGtobG5zMExtcFRXMnBPWmJ0bFlzcmNjMHV0OU1GX2VqZUVMUTBiQUVhLTZYLUdxXzBJUnU4NEU5ZFl0TFZGOXNMRGZCeklFamxMTWpOclhURXV3ald3V3AwRU1hRldCWmgzbkJnbl9PMkVJNHNKSDlR?oc=5",
+          "time": "2h ago",
+          "body": "Royal Challengers Bengaluru Cricket Team matches, scorecards, news and statistics  Cricbuzz",
+          "category": "sports",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Royal Challengers Bengaluru Cricket Team matches, scorecards, news and statistics Cricbuzz"
+            ],
+            "tldr": "Royal Challengers Bengaluru Cricket Team matches, scorecards, news and statistic"
+          }
+        },
+        {
+          "id": "mumbai-sports-2-1796463748490",
+          "title": "Hardik Pandya Auction Price & Team - IPL 2026 - Cricbuzz",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ISWJ4dTVQT2N5QlJGSE0yX0hDb3Iwa2t5bjZHbFF6WVFlbWJEQlM2dnZuYW5NTDZCQndnLVVRRm9tSmhpSHVISW9ISTg1c1BhWmNGN3dMSlpyTk1PbEQ4aThrenVhMElzLWNENk0zdU1ISjZyN1ctXw?oc=5",
+          "time": "15h ago",
+          "body": "Hardik Pandya Auction Price & Team - IPL 2026  Cricbuzz",
+          "category": "sports",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Hardik Pandya Auction Price & Team - IPL 2026  Cricbuzz"
+            ],
+            "tldr": "Hardik Pandya Auction Price & Team - IPL 2026  Cricbuzz"
+          }
+        },
+        {
+          "id": "mumbai-sports-3-1796463748490",
+          "title": "Gujarat Lions Cricket Team matches, scorecards, news and statistics - Cricbuzz",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE93NWIwVmppbU1wUjFNa0ZwSnlFamFGVFRzYW9keTRWamZPUURZaFNPSkU3YXBTdklJa0ZhQWpiQko3Z0NKMXl4MElld3h2ZDJrXzdfRVBHeGRRQUpRRnRmUm5nUG5EemRNdlVpZzA5WVE?oc=5",
+          "time": "2h ago",
+          "body": "Gujarat Lions Cricket Team matches, scorecards, news and statistics  Cricbuzz",
+          "category": "sports",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Gujarat Lions Cricket Team matches, scorecards, news and statistics Cricbuzz"
+            ],
+            "tldr": "Gujarat Lions Cricket Team matches, scorecards, news and statistics Cricbuzz"
+          }
+        },
+        {
+          "id": "mumbai-sports-4-1796463748490",
+          "title": "Auction Tracker WPL 2027: All Teams & Purse Details - Cricbuzz",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9uU1RLZ2g4VnFzSVZoSUd5UFNCeWlONG4yRFpPSXJRU1RzNW8zWjVMaW9JSERMMUNDdEViMkxfU193Tm9JQUNEbHJEM2xEbG1NYUZ2X2pxNW5SV0xYZ00xeFRiU29CeE9nU21rX0hETQ?oc=5",
+          "time": "23h ago",
+          "body": "Auction Tracker WPL 2027: All Teams & Purse Details  Cricbuzz",
+          "category": "sports",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Auction Tracker WPL 2027: All Teams & Purse Details Cricbuzz"
+            ],
+            "tldr": "Auction Tracker WPL 2027: All Teams & Purse Details Cricbuzz"
+          }
+        },
+        {
+          "id": "mumbai-sports-5-1796463748490",
+          "title": "Auction Tracker IPL 2026: All Teams & Purse Details - Cricbuzz",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBkc1dpeUZ0ODB1elozXzlUVGhncUFlUmFramhvOXVWV2FRSVlrOVBWM0FEUVA2bmdMUFNGbC11MU9OS2RxNklqYXRhOTNRc19DdnVLdGxIbzZTTGFkbHBxbTBNSVQ2eGpuNmY2RVJyWQ?oc=5",
+          "time": "20h ago",
+          "body": "Auction Tracker IPL 2026: All Teams & Purse Details  Cricbuzz",
+          "category": "sports",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Auction Tracker IPL 2026: All Teams & Purse Details Cricbuzz"
+            ],
+            "tldr": "Auction Tracker IPL 2026: All Teams & Purse Details Cricbuzz"
+          }
+        },
+        {
+          "id": "mumbai-sports-6-1796463748490",
+          "title": "Tilak Varma Auction Price & Team - IPL 2025 - Cricbuzz",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1oU1hWTWVwRjhOb3VfWXZ0OXdScC1fbDVSYVJzYm4xUU5SN1hHa2N6WU1UZlA0blc3ZFlLaW9nQ3AzS0pGblBuT0c4aHJNY1NiZVpWY0pPSVpFNU9zZXR5MXF0MHR6aFdoX2p5bzVWelFHazNVY1l2aEZ3?oc=5",
+          "time": "16h ago",
+          "body": "Tilak Varma Auction Price & Team - IPL 2025  Cricbuzz",
+          "category": "sports",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Tilak Varma Auction Price & Team - IPL 2025  Cricbuzz"
+            ],
+            "tldr": "Tilak Varma Auction Price & Team - IPL 2025  Cricbuzz"
+          }
+        }
+      ],
+      "city": [
+        {
+          "id": "mumbai-general-2-1796463749622",
+          "title": "Body representing Indian doctors in UK launches legal proceedings against UK govt",
+          "source": "Times of India",
+          "sourceUrl": "",
+          "time": "13h ago",
+          "body": "BAPIO Foundation has initiated legal proceedings against UK health authorities regarding new training regulations. These regulations prioritize British citizens and those with indefinite leave to remain for medical specialty training. The new rules reportedly disadvantage international medical graduates and ethnic minority doctors working in the NHS. BAPIO argues that NHS experience should be valued equally to citizenship status in training applications.",
+          "category": "city",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "BAPIO Foundation has initiated legal proceedings against UK health authorities regarding new training regulations.",
+              "The new rules reportedly disadvantage international medical graduates and ethnic minority doctors working in the NHS.",
+              "BAPIO argues that NHS experience should be valued equally to citizenship status in training applications."
+            ],
+            "tldr": "BAPIO Foundation has initiated legal proceedings against UK health authorities regarding new…"
+          }
+        },
+        {
+          "id": "mumbai-general-3-1796463749622",
+          "title": "Indian-origin man charged with murder of Uber driver Mohamed Yusuf in US released on $1.6 million bail",
+          "source": "Times of India",
+          "sourceUrl": "",
+          "time": "21h ago",
+          "body": "Indian-origin man charged with murder of Uber driver Mohamed Yusuf in US released on $1.6 million bail. [object Object]",
+          "category": "city",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Indian-origin man charged with murder of Uber driver Mohamed Yusuf in US released on $1.6 million bail. [object Object]"
+            ],
+            "tldr": "Indian-origin man charged with murder of Uber driver Mohamed Yusuf in US release"
+          }
+        },
+        {
+          "id": "mumbai-general-4-1796463749622",
+          "title": "Indian-origin Oklahoma paediatrician accused of killing daughter faces new charge over jail assault",
+          "source": "Times of India",
+          "sourceUrl": "",
+          "time": "1d ago",
+          "body": "Indian-origin Oklahoma paediatrician accused of killing daughter faces new charge over jail assault. [object Object]",
+          "category": "city",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Indian-origin Oklahoma paediatrician accused of killing daughter faces new charge over jail assault. [object Object]"
+            ],
+            "tldr": "Indian-origin Oklahoma paediatrician accused of killing daughter faces new charg"
+          }
+        },
+        {
+          "id": "mumbai-general-5-1796463749622",
+          "title": "Palantir CTO Shyam Sankar’s old video on India’s reservation system resurfaces: ‘Father couldn’t get medical seat, he left India’",
+          "source": "Times of India",
+          "sourceUrl": "",
+          "time": "3d ago",
+          "body": "Palantir CTO Shyam Sankar’s old video on India’s reservation system resurfaces: ‘Father couldn’t get medical seat, he left India’. [object Object]",
+          "category": "city",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Palantir CTO Shyam Sankar’s old video on India’s reservation system resurfaces: ‘Father couldn’t get medical seat, he left India’. [object Object]"
+            ],
+            "tldr": "Palantir CTO Shyam Sankar’s old video on India’s reservation system resurfaces: "
+          }
+        },
+        {
+          "id": "mumbai-general-6-1796463749622",
+          "title": "Indian-origin UK dentist 'murdered' wife after discovering her affair with married Jiu-Jitsu instructor; told aunt 'all the pain is gone now'",
+          "source": "Times of India",
+          "sourceUrl": "",
+          "time": "3d ago",
+          "body": "Indian-origin UK dentist 'murdered' wife after discovering her affair with married Jiu-Jitsu instructor; told aunt 'all the pain is gone now'. [object Object]",
+          "category": "city",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Indian-origin UK dentist 'murdered' wife after discovering her affair with married Jiu-Jitsu instructor; told aunt 'all the pain is gone now'. [object Object]"
+            ],
+            "tldr": "Indian-origin UK dentist 'murdered' wife after discovering her affair with marri"
+          }
+        },
+        {
+          "id": "mumbai-general-7-1796463749622",
+          "title": "Who is Samit Apurva Patel? Indian-origin man facing murder charge in Somali-American Uber driver's death; father is Minnesota developer behind $9.5 million stalled hotel project",
+          "source": "Times of India",
+          "sourceUrl": "",
+          "time": "4d ago",
+          "body": "Who is Samit Apurva Patel? Indian-origin man facing murder charge in Somali-American Uber driver's death; father is Minnesota developer behind $9.5 million stalled hotel project. [object Object]",
+          "category": "city",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Who is Samit Apurva Patel?",
+              "Indian-origin man facing murder charge in Somali-American Uber driver's death; father is Minnesota developer behind $9.5 million stalled hotel project. [object Object]"
+            ],
+            "tldr": "Who is Samit Apurva Patel?"
+          }
+        },
+        {
+          "id": "mumbai-general-10-1796463749622",
+          "title": "Ex-Meta engineer who became US citizen and then moved back to Bengaluru after 18 years in America says his children adapted well in India: 'Home is where life takes us'",
+          "source": "Times of India",
+          "sourceUrl": "",
+          "time": "11d ago",
+          "body": "Ex-Meta engineer who became US citizen and then moved back to Bengaluru after 18 years in America says his children adapted well in India: 'Home is where life takes us'. [object Object]",
+          "category": "city",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Ex-Meta engineer who became US citizen and then moved back to Bengaluru after 18 years in America says his children adapted well in India: 'Home is where life takes us'. [object Object]"
+            ],
+            "tldr": "Ex-Meta engineer who became US citizen and then moved back to Bengaluru after 18"
+          }
+        },
+        {
+          "id": "mumbai-general-11-1796463749622",
+          "title": "Indian-origin hotelier in New York forced staff to work 112 hours a week without pay",
+          "source": "Times of India",
+          "sourceUrl": "",
+          "time": "13d ago",
+          "body": "Indian-origin hotelier in New York forced staff to work 112 hours a week without pay. [object Object]",
+          "category": "city",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Indian-origin hotelier in New York forced staff to work 112 hours a week without pay. [object Object]"
+            ],
+            "tldr": "Indian-origin hotelier in New York forced staff to work 112 hours a week without"
+          }
+        }
+      ]
+    },
+    "aurangabad": {
+      "city": [
+        {
+          "id": "aurangabad-city-0-1796463751262",
+          "title": "Silver Rate Today in Aurangabad (05 Dec 2026) - Kotak Neo",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5jS1Z3VGhsdEcwSW4tQWIwanc2clp0SkZIRjB3NV9xSGRDS2FCVmhraXVhbk1nUXc3VDNydW51Q3ZQeDBVRTZ5OWdiU1NMeERpTkpFaXBoSEo3SXdKUEpOZ0ZuaU9OMzZ3WTFxZ2JUOWo5MmdvRTdtWGxn?oc=5",
+          "time": "3h ago",
+          "body": "Silver Rate Today in Aurangabad (05 Dec 2026)  Kotak Neo",
+          "category": "city",
+          "city": "aurangabad",
+          "summary": {
+            "bullets": [
+              "Silver Rate Today in Aurangabad (05 Dec 2026)  Kotak Neo"
+            ],
+            "tldr": "Silver Rate Today in Aurangabad (05 Dec 2026)  Kotak Neo"
+          }
+        },
+        {
+          "id": "aurangabad-city-1-1796463751262",
+          "title": "JSW Combat PHEV SUV: A detailed look inside out - Team-BHP",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5seUljTHJabnVqZENaV3h1MHExQ1h1R2dVM1JGZVZZSFRIY1RRMG11Ml82YTBCYmtUVHZudkpGWXFSNV9POS1Ta1ZPcVJoZ29NVGFWcTdfRi1OWmJTcjN0b2V5Sy1YUThiUnB0REo0OThrQnFDalhJWkdybklGSHfSAYQBQVVfeXFMT3ludU5OMGxmbWhrbzd6RjVlTG1xNUNJWVkyc3BqcXRHbWFkTjZnb2ppaDVCYmJvZ1M1YU9GRFhyTEpFYzVucmQ2Ymk1Mkk0T2Z2cWJ0TlIwbml6dG9kU0wxc0xoS1kzU0Y0ZTlVbkxqcWctU2RwOTNRVklrU0tzZjhBZFZs?oc=5",
+          "time": "4h ago",
+          "body": "JSW Combat PHEV SUV: A detailed look inside out  Team-BHP",
+          "category": "technology",
+          "city": "aurangabad",
+          "summary": {
+            "bullets": [
+              "JSW Combat PHEV SUV: A detailed look inside out  Team-BHP"
+            ],
+            "tldr": "JSW Combat PHEV SUV: A detailed look inside out  Team-BHP"
+          }
+        },
+        {
+          "id": "aurangabad-city-2-1796463751262",
+          "title": "Ather Energy Opens EV Skill Development Centre In Maharashtra - ACKO Drive",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcWl6bmlBRjZKeXpOVk8zU0pGbEFJMllMa2ItellwSW5NNUg1LVdPTDFtMmRqZ1JVTUhYaEFKZjRlRHJCNjRRRWNRZzdTbS1KR3Q2Ujhjd1FwQ1V0ZW9rZFJvZWN3ZE02RzQ2RXhEMm1sdktMZUROa2h4OUFzeXJTRHp4bnpBU05Yd1RaTW1pUjdObXM?oc=5",
+          "time": "19h ago",
+          "body": "Ather Energy Opens EV Skill Development Centre In Maharashtra  ACKO Drive",
+          "category": "technology",
+          "city": "aurangabad",
+          "summary": {
+            "bullets": [
+              "Ather Energy Opens EV Skill Development Centre In Maharashtra ACKO Drive"
+            ],
+            "tldr": "Ather Energy Opens EV Skill Development Centre In Maharashtra ACKO Drive"
+          }
+        },
+        {
+          "id": "aurangabad-city-3-1796463751262",
+          "title": "Gold Rate Today in Aurangabad (04 Dec 2026) - Kotak Neo",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBOYVdlR1NaU29RQzdYR0ZfTkxhMU5wS3VqNjNzQXlXRTBiSHA4cEJpWG1fdFhMa2ZDUzZ0Ri15cC04VEs0djlBZnRCRkZISWczaEhxU2NGSVdBcTNJa0QyLUFUU0dncnJyZWRHSmpqR21ReWsx?oc=5",
+          "time": "8h ago",
+          "body": "Gold Rate Today in Aurangabad (04 Dec 2026)  Kotak Neo",
+          "category": "city",
+          "city": "aurangabad",
+          "summary": {
+            "bullets": [
+              "Gold Rate Today in Aurangabad (04 Dec 2026)  Kotak Neo"
+            ],
+            "tldr": "Gold Rate Today in Aurangabad (04 Dec 2026)  Kotak Neo"
+          }
+        },
+        {
+          "id": "aurangabad-city-4-1796463751262",
+          "title": "Five armed men loot cash, jewellery from Bank in Bihar - The Avenue Mail",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5HV1p5VFJ4dURtbGhkeVIwVmUzVWVrNTl2TWlCZFdSVmpMaWZGWHcwbzR1WUhUdkVVQTBvbU5OQjdOR21DTENWTlhLOUhWTmNyR2pic004NmJSWllpdDRxYkM4OGl2OWFIN2Q2cEFfMng5N0RGLUE?oc=5",
+          "time": "22h ago",
+          "body": "Five armed men loot cash, jewellery from Bank in Bihar  The Avenue Mail",
+          "category": "finance",
+          "city": "aurangabad",
+          "summary": {
+            "bullets": [
+              "Five armed men loot cash, jewellery from Bank in Bihar The Avenue Mail"
+            ],
+            "tldr": "Five armed men loot cash, jewellery from Bank in Bihar The Avenue Mail"
+          }
+        },
+        {
+          "id": "aurangabad-city-5-1796463751262",
+          "title": "Armed gang loot cash, gold worth Rs6 cr from bank in Aurangabad - The Times of India",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcEtGYVNFT3BVdjV4SU9kMERXNWw0WXMwbTF0dnhodHdtOVlsSmdvU1BiZHBtRXpOR3kzR2JmUVdzaDJhX2VYVlFBMVNtSk04Y3o5TGpqT29uSnRhWDMyUV8taTZ1ME9OanBRRlpSOHhYQTBzWjhScE5TUWtUSFExY3duZmJKcFM1bkZLaGZtTXlCelhuWGM1b2d2U2QzNU1Qeko1YUtyQWxOREU0Vkk3NnhBZTlINExpMms5S25WRWRpdkNPVFE1alpCREhrOF9h0gHWAUFVX3lxTE95OHc0eWhqSUdsMDUtX0x4cTRIXzdYUlZoSEgxWVJaQ2pWZHJfYWFiZWtrOV9CZ1JRbUNvSjI4ZnhKWmdxYlhKWmJhc2c5LTJ0bUREcU8tXzEzSEJTeHFLcU9DazJ4alN4cFEzY1YwM0pJVkt6TS1lcjNWekloUlRHd3oyTWlDZDlNbktlSjNnZ1QyUzY0dFdEZlpuOXV3NUdoaWkwMkdhVVV1b01yMEJPaXQwbV9lMjJ3eFZwbE5PeDIyMk1OZXE0dVRKVUV3X0Qzdkh6d2c?oc=5",
+          "time": "20h ago",
+          "body": "Armed gang loot cash, gold worth Rs6 cr from bank in Aurangabad  The Times of India",
+          "category": "finance",
+          "city": "aurangabad",
+          "summary": {
+            "bullets": [
+              "Armed gang loot cash, gold worth Rs6 cr from bank in Aurangabad The Times of India"
+            ],
+            "tldr": "Armed gang loot cash, gold worth Rs6 cr from bank in Aurangabad The Times of Ind"
+          }
+        },
+        {
+          "id": "aurangabad-city-6-1796463751262",
+          "title": "Sena BJP leaders lock horns over fund distribution in Chhatrapati Sambhajinagar - The Week",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOekFvRF94dTMxcHdHQXdhSndNQU9tNGhBNXpqTGlTVlJNRGNmekU2cE9kNTFUZ0k1NlppU0wxQnpOR053bEMzQVFpUVgwaERLRng2bzE2V0FPZ0F5c2VmVGpVdmNkTVRMRWJwVzVqX1VFcFVNcndpamRkWElibkRnMFlMRUo5ZVJPZjRTaC1QOG9SUXlCQVFVa3FpV3FoYThETm1ocmRCd05oeDJibUxfaWVtRGQwUk5LaXNZdkhPc2ROVnBXbEZCaU5MUExQMy1OamU5V1BqUjJIcWpP0gHcAUFVX3lxTE56QW9EX3h1MzFwd0dBd2FKd01BT200aEE1empMaVNWUk1EY2Z6RTZwT2Q1MVRnSTU2WmlTTDFCek5HTndsQzNBUWlRWDBoREtGeDZvMTZXQU9nQXlzZWZUalV2Y2RNVExFYnBXNWpfVUVwVU1yd2lqZGRYSWJuRGcwWUxFSjllUk9mNFNoLVA4b1JReUJBUVVrcWlXcWhhOERObWhyZEJ3Tmh4MmJtTF9pZW1EZDBSTktpc1l2SE9zZE5WcFdsRkJpTkxQTFAzLU5qZTlXUGpSMkhxak8?oc=5",
+          "time": "19h ago",
+          "body": "Sena BJP leaders lock horns over fund distribution in Chhatrapati Sambhajinagar  The Week",
+          "category": "politics",
+          "city": "aurangabad",
+          "summary": {
+            "bullets": [
+              "Sena BJP leaders lock horns over fund distribution in Chhatrapati Sambhajinagar The Week"
+            ],
+            "tldr": "Sena BJP leaders lock horns over fund distribution in Chhatrapati Sambhajinagar "
+          }
+        },
+        {
+          "id": "aurangabad-city-7-1796463751262",
+          "title": "Development and welfare are hallmarks of Mahayuti govt’s two years in office: Shinde - ThePrint",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZGNLb3Z3X3hpQVBjR2Y3V3F3NV82S1AwNGtPaHNiamMzLUxSX1NjSzkybzIxMkxOVnVwNUNLaktrdDhmN3N0QWo2YzhQbnlQVEVjZGxLMElmWm5LcUV4OWZMWWQzRzlEWHJid1E4WjJEdFEybl9ZNHA0VFVSR25OdDdDaF9XQTQwZDFUTTFCZV85a0I2OHl3aHRkY25JU2lnN2l0U2JweUcwbW1mRVh4TDZFVUxmdHh10gG-AUFVX3lxTE5iMTZUd2JwaTBRUWxBcktTUWJ3M3R3VHkzc3MzREtFUFg4aGxCd0g0bXAwVWNDNTMyQkRHUXl0cF9sc3N6bDZsQWdWR2xIZHkxQkhlaUVXVmlpUlV1ZElRZGlLQXBKRHl2SVJ2UGNOMnpZQjZ6Um1pS1pNM1llSTMyRnNEcHVMQWd6UWZXWU9Ha2wyN3FnSlpYelozUVR6VjV4SkRrcDRFSk41NE05eTFhbFN1eEZaVDdMb1hpalE?oc=5",
+          "time": "Just now",
+          "body": "Development and welfare are hallmarks of Mahayuti govt’s two years in office: Shinde  ThePrint",
+          "category": "politics",
+          "city": "aurangabad",
+          "summary": {
+            "bullets": [
+              "Development and welfare are hallmarks of Mahayuti govt’s two years in office: Shinde ThePrint"
+            ],
+            "tldr": "Development and welfare are hallmarks of Mahayuti govt’s two years in office: Sh"
+          }
+        }
+      ]
+    }
+  }
+}
