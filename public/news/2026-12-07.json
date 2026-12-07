@@ -1,0 +1,794 @@
+{
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-07T10:27:29.864Z",
+  "cities": {
+    "mumbai": {
+      "politics": [
+        {
+          "id": "mumbai-politics-1-1796639244577",
+          "title": "Maharashtra government signs MoU with Medtronic to strengthen stroke care - ET HealthWorld",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMingJBVV95cUxPWUR1cXNJaDh6d2FRdmJrN3Jjd0RnbHhVazVBaXMyWFd6b3FIZ0wtZHZ6ajFhX1NaTFlBcDkxWmdvV1hYSVRubXhxcG8yQnNhdlRiUEppZ29WSUlzS2paa1A0bmJsOUZlWkJucHA5ODVSQUJydGhXRmJEelk4eGhkRGt1YWdwaF9vYUpIS21aOWp5SXZEX3VMZnJyLXRFTW41WEpqakdyWnZhSUNBZkRxaUlFZ0l4d3BGT2stS0tRRXFRRkJZSERKb3VBZ2ktTDVzTk00R1NLMTNPYVUtSDRCYzIydkM3NFE3OHpwVXNXUERUZ1VfUjdxU3ZGbUV3ZlJyMEgxWlFqMThzbjBGSFA4cy1kS1FLSnVqYU9CZld3?oc=5",
+          "time": "2h ago",
+          "body": "Maharashtra government signs MoU with Medtronic to strengthen stroke care  ET HealthWorld",
+          "category": "politics",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Maharashtra government signs MoU with Medtronic to strengthen stroke care ET HealthWorld"
+            ],
+            "tldr": "Maharashtra government signs MoU with Medtronic to strengthen stroke care ET Hea"
+          }
+        },
+        {
+          "id": "mumbai-politics-2-1796639244577",
+          "title": "Fadnavis outlines Mumbai 3.0 and 4.0 - Construction Week India",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNU0VKekp2cG8zYXJOUFRuRGxXY1lIQzJDNjNOdFl1RHdzOGVHVlgwSUk5OF92UTliWldPZnVGRkVUMlNicFlCN29SdHFEMUl3QzBfNGhYN0N2dTBEb0JzS0QySkdlcEpaY2Z6aG1HTGNmS3FTeHY3YWttZ09kckd3cFk4UE50NEhWb1B3?oc=5",
+          "time": "18h ago",
+          "body": "Fadnavis outlines Mumbai 3.0 and 4.0  Construction Week India",
+          "category": "politics",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Fadnavis outlines Mumbai 3.0 and 4.0 Construction Week India"
+            ],
+            "tldr": "Fadnavis outlines Mumbai 3.0 and 4.0 Construction Week India"
+          }
+        },
+        {
+          "id": "mumbai-politics-3-1796639244577",
+          "title": "Maharashtra government inks agreement with Medtronic to bolster stroke care in the state - BusinessLine",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNaGxicnFKVl9oLWFYLTJaRHlPSk1kbFh5LTllOTZCNVBDTTJBd0Z1bkZ2T3hObl81OTFzQjNRYXRteEt6dFhUTW9OZnVwWEFSMmd0bnREejI4S3lnVlRNVlN6TVQ2RE5LSU56YS0ydkVzdE94UDMtaGROWDlTTl9KVXBVZlk0RTRWbkk0a2o2X0FYTi1uVGdoZDhJampoQWg5RXQwUXhscXg1d0U3Skx3dWJHVXZyRWtyOEFPczA2Q0E3M1ItMEtuZjhWYjNmdWE0a05SMDR3TjcxLThOZjJsc2o0UG9IMUpxbEowc2RwTkHSAfcBQVVfeXFMTXBYWmVMTTVmREJSbkR5LVVoaEpEaWpMNkJnTGVCcHV2WDY0SzNPa1NvejhOQk5HN2FvM2FsUGEzb0gzMUtRR004T0V5TThEeXFhTHhtcl9vM2NsUTEzd3I4SHp1QUZ3aGd2SUUwYlg1eUFpQlBIUkFuUmxhbXJaWXBNTFJFSjhVNUd1WVZ1MGJWMm80U3o2LUw5WVdKVjIxMThUeEdLUm8tNTNXMUVkZFU5VUZpS3dlOVRVaDl5TGQtYW51dFFLZTN5bDNvYzNNWmhoQm53LXVlUkd1RnlOQ214S0dDUW8yOEtZTmtSWnhVSUlYVjZtTQ?oc=5",
+          "time": "2h ago",
+          "body": "Maharashtra government inks agreement with Medtronic to bolster stroke care in the state  BusinessLine",
+          "category": "politics",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Maharashtra government inks agreement with Medtronic to bolster stroke care in the state BusinessLine"
+            ],
+            "tldr": "Maharashtra government inks agreement with Medtronic to bolster stroke care in t"
+          }
+        },
+        {
+          "id": "mumbai-politics-4-1796639244577",
+          "title": "NCP-SP skips MVA's joint presser ahead of Maha assembly session - Rediff.com",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSzlGN045UjVYdGlaaWJjSmE1WGdXT3RBNHNPR2FaZDNHWDRMWW5OM3ljdkh2ZDRhWDJ5azdNdWpnWERnNkozRHY5c25fNmNsSHNMSHRsTUptbUQydUtxV0tLNHRMc1llcFlab19OaWM5ZC1UYk4yd1VtNVFVUGRTNV9oRVNrM0lISTFpUkdibmxEREFCM0tGUE9EakVmMEU5VkJWX3pnWGxXVUg3bk5F0gGyAUFVX3lxTE0zdmhOLUQybGxrY2szTHVNeFhLRlJnTnlNMEZPbVlkb1h4ckRObXJ6a1dCaU9UQ3ZadTktSDVMaU1kYWJzVENSSmh2cC12SzhIN3BHUW5uUkYyS0dwVi1uVnQtMFBJbVF3Mm9Lc1FiZUF4UFlYVVV0OVd4ZlBGbkNtZkEwc0QzeEIwdVlGeUJsdnlWS3RzOFRCcVJ3LW5uak1lOWJ2ZTdzbDVNN3VCdHl4MFE?oc=5",
+          "time": "22h ago",
+          "body": "NCP-SP skips MVA's joint presser ahead of Maha assembly session  Rediff.com",
+          "category": "politics",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "NCP-SP skips MVA's joint presser ahead of Maha assembly session Rediff.com"
+            ],
+            "tldr": "NCP-SP skips MVA's joint presser ahead of Maha assembly session Rediff.com"
+          }
+        },
+        {
+          "id": "mumbai-politics-5-1796639244577",
+          "title": "Drought-hit talukas rise to 316 in Maharashtra; farm loan waiver scheme to continue: Fadnavis - ThePrint",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONlI1QWRMMnU3dTdEUWF0UGZ4a1ZDSmsyRmZGRFA4WTBqY2VINUM3alBCbzY0cUUyeHZUTGRpNHQ5UTdKTnMxWjlWaUduVG1rZl9MeUh5OGJSbnhhbjBaV0l5YS02NG9TaVV1b2ctSmpYZEF3WHdkUWJrX0N4ajNYeVliNEFhOHpEMldoemtmN1VrZDlvMjB0Vkg0dVRuOElkWVJCYV9FSXdiX1R6RFdwekFLR1JnRm5CZWctNVlKa2xhWGlD0gHKAUFVX3lxTFAzd0hZTTJrMHdGaFIwM0U1Z3c1bGx0QXR2Y0Nsd0FYdFh1TmJhQTVIWDJUMEZBdzRXV2pUSnd5RWlHWWxtNk0wWWVkLUdfbm5vM1NVaUtYNjJKMGMzUG5ITGc1MWxZMUNBZnVNT2Y4T05PM2lvMmpLb1BrSDctN0VQOHdteXpFZXBoRGZaTUFHb3RuVjg1TXNPQV9sdENUZndodndXLThPV0x4TlQ2VFh6ZlRjc1U3VXFZSW43OVhzMGhpejJzbHU1YVE?oc=5",
+          "time": "20h ago",
+          "body": "Drought-hit talukas rise to 316 in Maharashtra; farm loan waiver scheme to continue: Fadnavis  ThePrint",
+          "category": "politics",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Drought-hit talukas rise to 316 in Maharashtra; farm loan waiver scheme to continue: Fadnavis ThePrint"
+            ],
+            "tldr": "Drought-hit talukas rise to 316 in Maharashtra; farm loan waiver scheme to conti"
+          }
+        },
+        {
+          "id": "mumbai-politics-6-1796639244577",
+          "title": "Cortex Datacenters signs MoU with Maharashtra Government for investment in AI data centre - varindia",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQd3FPTkNKbll1cnA2UDJoSjhscjBJMW5rVWRJTVBxMjFMQW5NMUxqazZyX0RGaElBdS1nNWF5ZHB5VDVCNkYtYzJaTjRSS2hrNmhENjRzd29oSEpoalNRWHZkZG5nWGtiMGZSZS1fallFTnRmanF2NEFZU1g0OFF0WmgwOEI2RGhlTWxfc0Fxc0pwRzg5ekxSSWR5WmhyZXl3ZmI2Y2IwOUpkZGdXaWt0ZWdxWF9tVXJnVWFzZjQxTjFORmVCYnlKUFNzcWlvZFU?oc=5",
+          "time": "1h ago",
+          "body": "Cortex Datacenters signs MoU with Maharashtra Government for investment in AI data centre  varindia",
+          "category": "politics",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Cortex Datacenters signs MoU with Maharashtra Government for investment in AI data centre varindia"
+            ],
+            "tldr": "Cortex Datacenters signs MoU with Maharashtra Government for investment in AI da"
+          }
+        },
+        {
+          "id": "mumbai-politics-7-1796639244577",
+          "title": "Mahayuti Government | विरोधी पक्षातील सर्वात प्रभावी नेता कोण? जनतेचं मत काय? सर्वे काय सांगतो? - News18 Marathi",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNkVPcDg5Z2xWdktINVlvaEYzSTNhbHY1UTU4X1ZvekN1VVlUNXdMS1J1RTlHVHI1Q2RQX1cwU21GZWNHZlVTZ3JaTTNTUjBzOEtPa1piRU4za0Rfd0VtZy1iYm1sNzlRRlMwMlh0SGdBUWlyRzRHNk1oWE96UUlYRlc2dw?oc=5",
+          "time": "18h ago",
+          "body": "Mahayuti Government | विरोधी पक्षातील सर्वात प्रभावी नेता कोण? जनतेचं मत काय? सर्वे काय सांगतो?  News18 Marathi",
+          "category": "politics",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Mahayuti Government | विरोधी पक्षातील सर्वात प्रभावी नेता कोण? जनतेचं मत काय? सर्वे काय सांगतो?"
+            ],
+            "tldr": "Mahayuti Government | विरोधी पक्षातील सर्वात प्रभावी नेता कोण? जनतेचं मत काय? सर"
+          }
+        },
+        {
+          "id": "mumbai-politics-8-1796639244577",
+          "title": "BR Ambedkar memorial at Mumbai’s Indu Mills 85% complete, tallest statue work underway: CM Devendra Fadna - The Times of India",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOZmF6Sk9oYWNKTDV4N1ota2p5MkNYUkZNaV9qcnV6Tnp5SXpINU9qWS1LRGlucjhZRmVfLVdrMWxWdkpXMk5rV1RzdjZmYlpRYzAtMndialpLX1ZDV005YnhGRUl6REtubWw5R3hYOW9zekhVOUJLVjJFaUY1M2czUXFGanRZSERhSDRVTndwQW5xZW96SEJGai02V0hYVmFvdGRnSDgyeGd4WWR1bEZHdDE5Z1pMM3E4X0R0cTdSSjdhOTFIdFJwV21VaEhKcXRWYmQtTEdoQjR1ZkJaTkl4N19rOHZyMFphUE41Zzh1WXJkMDlibXRZWGNkRE0wMHhUTmVfTTFaU0dSUdIBjwJBVV95cUxQLUVPU2d4UHN3YWVPV29fcFFYQjUxR2Iwbk1yUlZVeUFvRElCZ2NxQ09KSGI3cVVEekVLbkZtblhTOXBZM21iZmNJTk1HV2FnRWJVN2hDZVRDbktseFd0eE9yWVM3ellmZkZDWkVpN196blFuNVJrVnZLay15ZkUxalBXME93b2NLRFFNMXZWZXk3YjRaWTZCeDNuaHUxMlFhbkY0WldGZ09pN3l5MHdXeHdvUnh3RzVHSTJia25YZDk5VDhVeDJIME5Xc0otUm91VHQ5X19jSl8zajZ6UFVjM1BsbGJCejN2Q1l3cVJpNi15ZFVlR19sbVp4OTA4ODVLUVNFMVRPUkRJNlZoS2ow?oc=5",
+          "time": "5h ago",
+          "body": "BR Ambedkar memorial at Mumbai’s Indu Mills 85% complete, tallest statue work underway: CM Devendra Fadna  The Times of India",
+          "category": "politics",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "BR Ambedkar memorial at Mumbai’s Indu Mills 85% complete, tallest statue work underway: CM Devendra Fadna The Times of India"
+            ],
+            "tldr": "BR Ambedkar memorial at Mumbai’s Indu Mills 85% complete, tallest statue work un"
+          }
+        }
+      ],
+      "finance": [
+        {
+          "id": "mumbai-politics-3-1796639244504",
+          "title": "US Restrictions on cryptography, Eisenkot in Israel, Wall Street transitions to 23/5 trading and much more - LinkedIn",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdDJ5T3Z4Z1AzZnNuSlVHVkxQR3NQejB0a3JiOGZPd0VpNHp3OFNVd2tuM3YzN3pXWFJMVkVDenl6cHA0VkpaVllfQlRsMVpNMnlKTExaT3o5S253QkwzcFlFSW9haHFmYVAxWVBpaGZCc18yUEZvWDlOT1NHTnAzRWJKRU1CMXVtMGJtVS1tM0F2aEJhcU16dzYwSWVodDA4VWYtWXg2Zk0?oc=5",
+          "time": "5h ago",
+          "body": "US Restrictions on cryptography, Eisenkot in Israel, Wall Street transitions to 23/5 trading and much more  LinkedIn",
+          "category": "finance",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "US Restrictions on cryptography, Eisenkot in Israel, Wall Street transitions to 23/5 trading and much more LinkedIn"
+            ],
+            "tldr": "US Restrictions on cryptography, Eisenkot in Israel, Wall Street transitions to "
+          }
+        },
+        {
+          "id": "mumbai-finance-0-1796639244600",
+          "title": "Sensex, Nifty Open Higher; Nifty IT Jumps 1.93% - HDFC Sky",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPa2xqSUJQWWFNWWJHWHc2OFc5azVObm5xdlBGYk03NVh5aEdPYnlTYzkzb2NFbzNZbXZJdGhPaHlyUThLNjBUc1I0OFdtdFBzRjBuVkZyeDR6SElZZTVHZTJISTRSN3FveVhuQ1NWMFMwMmdjdWhqaG5VMktrX0pNaGVsLWR4WHEtNXltaERQWDJvWVI3X0ctT05OajZoY3B5OEpOZHdIRVJJSndIaTRDMHVmQjZKS1BkVUhhN3ROWlJFWTdPZnBiWTJrakp2U2NMTEE?oc=5",
+          "time": "6h ago",
+          "body": "Sensex, Nifty Open Higher; Nifty IT Jumps 1.93%  HDFC Sky",
+          "category": "finance",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Sensex, Nifty Open Higher; Nifty IT Jumps 1.93%  HDFC Sky"
+            ],
+            "tldr": "Sensex, Nifty Open Higher; Nifty IT Jumps 1.93%  HDFC Sky"
+          }
+        },
+        {
+          "id": "mumbai-finance-1-1796639244600",
+          "title": "Market Midday, 7 December 2026: Sensex and Nifty 50 Trade in Green Despite Mixed Global Cues - Kotak Neo",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOEstOFlEdkd4cmg5Nlpia0tYNGM3VjhaOHNHNDhIYjQtT0J6N0RBYlBuOEZpQ1lkeTRaX0F0Q0RULW5XSzFBNjZkUXVkc0IyTVRxYkZIbWprTzAwcERGSEJ1Z3NIRVhTQ20zZzM4OWdBV2h4MGpCbHdfaFBwRThIUVJxX0NnbVEzMVlncThrQzVmT2pOTlVDWmJmWFVLeUpzdEZDQzd1S3NtTUpUdHJjUEhZOEwzMlJleWFza3RFMA?oc=5",
+          "time": "3h ago",
+          "body": "Market Midday, 7 December 2026: Sensex and Nifty 50 Trade in Green Despite Mixed Global Cues  Kotak Neo",
+          "category": "finance",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Market Midday, 7 December 2026: Sensex and Nifty 50 Trade in Green Despite Mixed Global Cues Kotak Neo"
+            ],
+            "tldr": "Market Midday, 7 December 2026: Sensex and Nifty 50 Trade in Green Despite Mixed"
+          }
+        },
+        {
+          "id": "mumbai-finance-3-1796639244600",
+          "title": "Sensex climbs 144.69 points in early trade; Nifty up 28 points - Telegraph India",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQc0J0YWZUYWlqc1N1RVZRaFdydGNOUENDbnYxS2FjLUJHSDkyY0NhakFCUFh6THpiYUpzY2NCYzRqM1E1eTMxU0xGNDBsNmlKcDl3R0pON01UeEg4YkN3bWI1bTJtNFhlajRHLUxOUVpJcDJ4a1gxbHVKMTQwTWx1WWRIUlk4SEx6MG5ETUx6S2tpMjRDaUxnYnktUno1bEJsdFNSXzF1OXItdWVySWRLR0JmSS1vTTcxaDJVT1E5UlA0dXNRWVHSAcsBQVVfeXFMUGJmODVGd3BvUDdTZTFsek1TQ1hPX3FWVUdlUXlPdGNKM3R6ak90VGh6TkVDRmxWbTBINXBrdEJCcXlZNWxLVUpOeE5fbVZxNFhockh4SzIwUm1HQm9hZnE1NXNBSjFqbzhaYXVraEtaUFBxTlhJeE1iMnVUUkREQjRTQk1FM1VhR0FBZTAxczljTFhYa200cDY1Y3ZPU2w1ZkdTZnBzV3g0VnRXS1pjWVRpY2w3QzF2OVdWeHZyNllLWW5Wd3hsMTNReDQ?oc=5",
+          "time": "6h ago",
+          "body": "Sensex climbs 144.69 points in early trade; Nifty up 28 points  Telegraph India",
+          "category": "finance",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Sensex climbs 144.69 points in early trade; Nifty up 28 points Telegraph India"
+            ],
+            "tldr": "Sensex climbs 144.69 points in early trade; Nifty up 28 points Telegraph India"
+          }
+        },
+        {
+          "id": "mumbai-finance-4-1796639244600",
+          "title": "India's margin loans surge to record ₹1.59 trn as retail confidence soars - Business Standard",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPNm1xMGVTRWdTbE9RNHlWZmlOdm5hblJYQ1czUVZzWW4xaExkNnotQVpBeFNycDZJUXhsQjhSWVZGdE1STHkyOHQ0X2JNd0stUHlPbHZ4TTU4VWUwbXVrU1lIakpraFhsMU1HNFY1LWs1bUxNeEl0WXM1UnIxMGtZQjlsYWFHOE9HSHVtbUJ5alVoSXZvVk0zVWlMRXBiSHZsVmxYcFdQUXVjZm5VSDFxLXB4YzBYT3REd203S0NpVl9Zdi10ZVdhRWtjMW9Da2Z6THp4SmpR0gHbAUFVX3lxTFBmU2w3b0twel9hQzFQeVdqYXlpUEhqeEd5eWYteEUySXJQVGYtNFIyMGs4NmswYVFPYllUanZYU0tHa1h4QUg4U0ZRcWotTkZlOGRDLWJkc3piMzB2ZWZGNDFOUmFaa1NHOFpRN2x1a25VQWJ3aXp4R21vMHpBcUFvd2hyMEpEdVV1NDhxM1p1WldlWk5YRjA4cjl4UkJLNUNZTUZGa3JweVJxaVVDQ3VQandDT3QteHVrTWFyWHZIbVRhc20zdUtKekt5RzFFa2xxR1VPY3RzWlhoTQ?oc=5",
+          "time": "4h ago",
+          "body": "India's margin loans surge to record ₹1.59 trn as retail confidence soars  Business Standard",
+          "category": "finance",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "India's margin loans surge to record ₹1.59 trn as retail confidence soars Business Standard"
+            ],
+            "tldr": "India's margin loans surge to record ₹1.59 trn as retail confidence soars Busine"
+          }
+        },
+        {
+          "id": "mumbai-finance-5-1796639244600",
+          "title": "Stock Market Update 7 December 2026: Sensex, Nifty 50 Trade Higher After Market Opening - Kotak Neo",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUTBtWVA3aDVuM3BEQ3QwYUpJb0dYRHJjYVFLNWM1MDFhTkRGTDFqT2tRVFgtSjc0MURuQlFabXp3V0RwOU5ieXZCY0xlUEc3MWNBanZtQkd6SmQ2Q1hfWDNGdnZXZkJvZ28yXzdhdXZoOWFqTDljODdqVExaaDB1QW5ZaE5BcmNIaXktOW1hOUVkYXBVWkE?oc=5",
+          "time": "6h ago",
+          "body": "Stock Market Update 7 December 2026: Sensex, Nifty 50 Trade Higher After Market Opening  Kotak Neo",
+          "category": "finance",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Stock Market Update 7 December 2026: Sensex, Nifty 50 Trade Higher After Market Opening Kotak Neo"
+            ],
+            "tldr": "Stock Market Update 7 December 2026: Sensex, Nifty 50 Trade Higher After Market "
+          }
+        },
+        {
+          "id": "mumbai-finance-6-1796639244600",
+          "title": "IT stocks keep Sensex, Nifty in the green; realty weakest - BusinessLine",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZ0liSkpsNXk1S09DSHhiSG8xaVFnZ3VTUU43blVka1gtdWQzNnU4aTJRS1BCZktrWk5PRFYxalF0UkpoVnpGRmR0ekFxRE9GRnlRVnBoU3RjWDg2eG1ZVWcxWGZuQWt6M3RrbHBQRzUxd3dSM3BORnpzekRrQXl2RHpWaVhpcjUxbC1GYUhfekZNTDU3M25tS3J2b1FGNU56YjEtWkZJcmdKNm91WVRYUnRtaVh4dTlnMENVc9IBwwFBVV95cUxQa1pXdHRwQk9KRmlCbUpVS0lWQmFZck1lUnpraXJrUWVyX2Z5U1gyTUp5ZEFFblpMRU1HOE94S0NnV0JSUWVqNmlvb0JyeFFWckg4QkMxT1dRQ2hMWTRNUjNfSERvOVFnQWlfcExURXl0djFmTndmVGM5dUwyLVdSbTR2US1OMUpkQWNPLUVxRF8wY2VnemNSd25MWFIzbUZvbWQ0REFyNXVTLWdaSXRraFh6Y21OZlpreEo1Ti1KTmtUeG8?oc=5",
+          "time": "2h ago",
+          "body": "IT stocks keep Sensex, Nifty in the green; realty weakest  BusinessLine",
+          "category": "finance",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "IT stocks keep Sensex, Nifty in the green; realty weakest BusinessLine"
+            ],
+            "tldr": "IT stocks keep Sensex, Nifty in the green; realty weakest BusinessLine"
+          }
+        },
+        {
+          "id": "mumbai-finance-7-1796639244600",
+          "title": "Indian Markets Climb: Sensex, Nifty Up on IT Stock Buying - Rediff MoneyWiz",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcUNKQnhYZU1aTXBrOE54NDJSbzk2aDVCM1ZiRWJRWG42aGRWRGhQLTNIM0tpc1RwNjgyMnJQa3dpMFR0ZXJXWlRIY0FjaFV6bGl5cFNuZjd4LUdUai1nNWhnZzBrZjdVM0FVWTBoTGQ5QkY3NnBqNXNSMWY3d0xtdlEwVTFfVzd4WjQ5Z1dQeXFSSkI0am1kT1QxemhuU1BfeEEtcXdCZ0kyZVdIZVIzdNIBsAFBVV95cUxPcUNKQnhYZU1aTXBrOE54NDJSbzk2aDVCM1ZiRWJRWG42aGRWRGhQLTNIM0tpc1RwNjgyMnJQa3dpMFR0ZXJXWlRIY0FjaFV6bGl5cFNuZjd4LUdUai1nNWhnZzBrZjdVM0FVWTBoTGQ5QkY3NnBqNXNSMWY3d0xtdlEwVTFfVzd4WjQ5Z1dQeXFSSkI0am1kT1QxemhuU1BfeEEtcXdCZ0kyZVdIZVIzdA?oc=5",
+          "time": "5h ago",
+          "body": "Indian Markets Climb: Sensex, Nifty Up on IT Stock Buying  Rediff MoneyWiz",
+          "category": "finance",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Indian Markets Climb: Sensex, Nifty Up on IT Stock Buying Rediff MoneyWiz"
+            ],
+            "tldr": "Indian Markets Climb: Sensex, Nifty Up on IT Stock Buying Rediff MoneyWiz"
+          }
+        }
+      ],
+      "technology": [
+        {
+          "id": "mumbai-politics-0-1796639244577",
+          "title": "48 hrs is a long time in politics - Mumbai Mirror",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOemYtdGhNNVdsUnRWRkt5c0RIVmZqYktlaEwwQmo3TmFsVnNILVFEWlhDOGRWcHl3dl95ZnAzc0NZWTBhLUZyS3ZXMTFyMHJwZ1NYaUEwckgyYlkzUEhLRGxIRDlJbWt6M3ZQbnJ2c1JmVGtqV3lCT2FBUjJSZ3hTSy11OA?oc=5",
+          "time": "11h ago",
+          "body": "48 hrs is a long time in politics  Mumbai Mirror",
+          "category": "technology",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "48 hrs is a long time in politics  Mumbai Mirror"
+            ],
+            "tldr": "48 hrs is a long time in politics  Mumbai Mirror"
+          }
+        },
+        {
+          "id": "mumbai-politics-11-1796639244578",
+          "title": "Unexpected backlash | Mumbai news - Hindustan Times",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeEhPa0dTaUhwaXRYaGQwSE5wWEF6c1lZUUVzdVNUQWVGUXF2bjFndy1Zd3hlaHBYRHNSTUxpd3RwUWctOHFQeHZtQmZ0YlBvWnNHbFZfNlI3OFFHcmQ2dDN3NkZfdVp4blZLNDdyc1FJVFB6R19EVFFUdWw5UmRTT18xZG9WU2FOV0hLNnQtbFNybWtO0gGaAUFVX3lxTE5pRHRROHBoZmFQYlVYb2JRVEVvZi0xMHpjX21mRGczc2hNVThyWE0zQ1llZ1FadzhqZUdMcTVWMDZrRnRLS0gycEtadGV2Qk9xUmphMk00MGpJOUpxTmFoNXRsNU56R0tmTF9wQ0g4cFpIZmlYMHBxMmdrOHJSMlpTNzNiX0tJb2h5OVZxTDdhVTZzdExiaW1PM0E?oc=5",
+          "time": "8h ago",
+          "body": "Unexpected backlash | Mumbai news  Hindustan Times",
+          "category": "technology",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Unexpected backlash | Mumbai news  Hindustan Times"
+            ],
+            "tldr": "Unexpected backlash | Mumbai news  Hindustan Times"
+          }
+        },
+        {
+          "id": "mumbai-technology-2-1796639245888",
+          "title": "Bipin Lokegaonkar Joins Alkem Laboratories as CISO - https://hrtoday.in/",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9VRGFBQVFQRm1pcjIwRTVaUDdFd1pKbmtxZGpfLTZ0OU96Wk81amhoamNwV3dLUGIyaUdZYmI1cFZlWlBJeDduZzdRSGV3a3JMQUprNVM5QlNBY29WSFVuaGRyRWoycGVrMWpFZW9faWxCSEFYTXBKazZB?oc=5",
+          "time": "1h ago",
+          "body": "Bipin Lokegaonkar Joins Alkem Laboratories as CISO  https://hrtoday.in/",
+          "category": "technology",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Bipin Lokegaonkar Joins Alkem Laboratories as CISO https://hrtoday.in/"
+            ],
+            "tldr": "Bipin Lokegaonkar Joins Alkem Laboratories as CISO https://hrtoday.in/"
+          }
+        },
+        {
+          "id": "mumbai-technology-4-1796639245888",
+          "title": "Maharashtra board exam registrations fall by 2.72 lakh; drought-driven migration emerges as possible reason - ET Education",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQd1lDUWliTW5yVkNVLVBZVUxXcXZtVHJSSHd3WGlGY01ZcTYxWm02amtvRnFBRGtJazRPNFFZSXlKZ3JZeEV2U3d0djlLUE9jd094WHBwS1BsZzdYQzRDUzZGdFdRTjFGVkxoSTZFODA3RFQteTJDVDdrSWFiOFZwc1NiaDRPTFA2Y3lKTDNNUjRwOTZhbnNMV0h6TmNBQTNSaHU1MENGTllxblNWM0RjTmxtV29haTgwZnltTGUwYy1TZkUydXVZU3l4SWF5SDh2RG9sN2ZZY3hxXzRiVlAxc0Jad2RyWjFWTjRPSHhJbVlYOHJxdFFlc0JTSmhZLW53ek9JZ2drUDLSAY4CQVVfeXFMUGdIcmp0WWxvSkM4UEhKckxDWDZqb0dLSHFSem5fLXlETXhCd2tXcFFhOXN4LWdwWlpBcFBnemhJM0pJdkx3MFJrUUY4T3p6NTZ6X0s2VEV0UGxtV0oweDkzT19NTDNLQ09fRm00UEZQMXRscjdNc0FsNzM1VGRKelh3M1pRUWh1NnJBOGpWc2syVjAxdTRRYnRxYlM4OTkyUVBSbXdLVlFGTFBPelBoekZ4WjlUbUowX1BuUzNIQ1NrRi1NSy1JWE1lbTFpNDBoMFRZVmxrR3VyajlkY25wT05fajFpd1E3Wmp5NGVlUTA4VzJPX3luY2paRy1iekNySnVmMnZNSlNOdmZNQnZn?oc=5",
+          "time": "20h ago",
+          "body": "Maharashtra board exam registrations fall by 2.72 lakh; drought-driven migration emerges as possible reason  ET Education",
+          "category": "technology",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Maharashtra board exam registrations fall by 2.72 lakh; drought-driven migration emerges as possible reason ET Education"
+            ],
+            "tldr": "Maharashtra board exam registrations fall by 2.72 lakh; drought-driven migration"
+          }
+        },
+        {
+          "id": "mumbai-technology-5-1796639245888",
+          "title": "India's data centre capacity to nearly triple by 2030, Mumbai leads expansion plans: CBRE survey - Big News Network.com",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbklOOUFXQUYwOGVQdTNGVjlaRkRPWDVTdHlZOUt5RjVnUFJtc3d0bVE0Q0d1NGxwYzlHWThPeE5vbHRwSFJVUFA3Nm1BNExZamU1ZF9XaFJjd01iOHdQRWZPZDRyQ25mbG03dC15Z0R6N1ZLbmJibWk5SVVGLU9oLWs5cTBIeVpjWmdWc0c2MnE1bU45Zk05bUNHallsNGJ1bjFtVFEtX25reGFyZHgySkRKTjZmOGlTakdoNW5haXF5MEJlaFZZWHlRYWdNOWFJRGFqeA?oc=5",
+          "time": "2h ago",
+          "body": "India's data centre capacity to nearly triple by 2030, Mumbai leads expansion plans: CBRE survey  Big News Network.com",
+          "category": "technology",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "India's data centre capacity to nearly triple by 2030, Mumbai leads expansion plans: CBRE survey Big News Network.com"
+            ],
+            "tldr": "India's data centre capacity to nearly triple by 2030, Mumbai leads expansion pl"
+          }
+        },
+        {
+          "id": "mumbai-technology-7-1796639245888",
+          "title": "Meta tells Bombay HC it won't suspend World Hindu Foundation's Instagram - The Economic Times",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNOHdyajV2cEdpRk1nMVp2T1RoaENUdDN3RkhhS3Z1UDdtc18tRUhFVjNSQ01lWG40Ri1TajB1emlJZEFMTS1VdGpuUjlTZUZMckFISHpSeGRaNFFjVTRUV1JIQ3NTZ2dBLUF3M2Vrb2FNVXJza0MwZnBVbTNRa2tjZGN6dXBtcWxrUk5rRTZKdlc4V3F1V0hzRl96T05URVpwaDdfSFlRTTRvWW92elkxM2xLM2VTemdBc01scjBhS0tWLVN1d205SlZKU21WMmZoOUd0dFJR0gHWAUFVX3lxTE04d3JqNXZwR2lGTWcxWnZPVGhoQ1R0M3dGSGFLdnVQN21zXy1FSEVWM1JDTWVYbjRGLVNqMHV6aUlkQUxNLVV0am5SOVNlRkxyQUhIelJ4ZFo0UWNVNFRXUkhDc1NnZ0EtQXczZWtvYU1VcnNrQzBmcFVtM1Fra2NkY3p1cG1xbGtSTmtFNkp2VzhXcXVXSHNGX3pPTlRFWnBoN19IWVFNNG9Zb3Z6WTEzbEszZVN6Z0FzTWxyMGFLS1YtU3V3bTlKVkpTbVYyZmg5R3R0UlE?oc=5",
+          "time": "2h ago",
+          "body": "Meta tells Bombay HC it won't suspend World Hindu Foundation's Instagram  The Economic Times",
+          "category": "technology",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Meta tells Bombay HC it won't suspend World Hindu Foundation's Instagram The Economic Times"
+            ],
+            "tldr": "Meta tells Bombay HC it won't suspend World Hindu Foundation's Instagram The Eco"
+          }
+        },
+        {
+          "id": "mumbai-technology-8-1796639245888",
+          "title": "2026 Tata Transformation Prize Ceremony Honours Three Scientists Advancing Transformative Research in India - Big News Network.com",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNVWxhQTVvQ2JWVHh3WDJ2NXM3aGtxNWMwRS1iLTFDMmZvc3dnSktRUkZ0MUxjNUFYREdrZjRaMk9IZVcwVnFaenNtNDZibkhjZ1NfMFhCNEo1b3ZDb2d0RkZHZlpMc0Q4WVZpczhiNmVxdjFPU3BqV3JEWUFrVzJfRTQ0R056ZHNuQUw3cE1wdGZGVmluNU9WY200VEFKZFF3cjh5T2pXVlYwWEYycjRBLTdYdm9ieUlDQUNmSG5fQjE0dzJ0Z0ZtSXNhS0I4VHdXLXQ4TndTdnJqSHF0ejczMjMzTzNDNHc5?oc=5",
+          "time": "1h ago",
+          "body": "2026 Tata Transformation Prize Ceremony Honours Three Scientists Advancing Transformative Research in India  Big News Network.com",
+          "category": "technology",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "2026 Tata Transformation Prize Ceremony Honours Three Scientists Advancing Transformative Research in India Big News Network.com"
+            ],
+            "tldr": "2026 Tata Transformation Prize Ceremony Honours Three Scientists Advancing Trans"
+          }
+        },
+        {
+          "id": "mumbai-technology-0-1796639245823",
+          "title": "IIT-B prof’s startup looks to predict chip failures before they occur - The Times of India",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNQllYWjQzNlNrbTF0LVRwS2FSbTJmZzNkaGZTRnVCTG9zaHV2eEhmWG1FSlBlRFI4bTdQWUtPQnp0d1ByRldmdFkxZXB2QkkxQl92Y200dHZjdTUtQ05aaWs3aEExdnZvZG9QcmhOSS10NjVIMUppZExiQjFveHpDNmJiSkdRZFAzaGhyUGJfN1hKU01sYl9WdEV5TUo1M041VmNiMkNXdWZocU9uV0xmTUVUVWZLYVNwSFdkTFFaWWkyM2FrWVVJeW9XQmFscWhLZGhpb3pqN3pVQdIB3wFBVV95cUxQeEVnV1dVSGhhclNhelVQdGNqZmoxMXFqOVRkeWdkQVR4RnIxdF9DNHA3WUJWRkNTTEFUOU0zQjdUZVNSaUtaRUlGOWRZdjVNRHNTdVZ5bFpZUXNJY1Y2SDV5c1EySTJWZmU3NHM1QkRUdVNNTDZqd1hKVWxTM1pKNG5PeXZHM2VqbzIzd1E4clk4UDdTU1RJRG5VbkM3NGh3M0owVF8wTndzdS02Vk1UdHFQclVxVUhrSVRZMzJycm9mOHh0SFBaREpwT3VrZWNjM1M1MWtVMTdiSTZxYjVB?oc=5",
+          "time": "9h ago",
+          "body": "IIT-B prof’s startup looks to predict chip failures before they occur  The Times of India",
+          "category": "technology",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "IIT-B prof’s startup looks to predict chip failures before they occur The Times of India"
+            ],
+            "tldr": "IIT-B prof’s startup looks to predict chip failures before they occur The Times "
+          }
+        }
+      ],
+      "sports": [
+        {
+          "id": "mumbai-sports-1-1796639245910",
+          "title": "Hardik Pandya Auction Price & Team - IPL 2026 - Cricbuzz",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ISWJ4dTVQT2N5QlJGSE0yX0hDb3Iwa2t5bjZHbFF6WVFlbWJEQlM2dnZuYW5NTDZCQndnLVVRRm9tSmhpSHVISW9ISTg1c1BhWmNGN3dMSlpyTk1PbEQ4aThrenVhMElzLWNENk0zdU1ISjZyN1ctXw?oc=5",
+          "time": "6h ago",
+          "body": "Hardik Pandya Auction Price & Team - IPL 2026  Cricbuzz",
+          "category": "sports",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Hardik Pandya Auction Price & Team - IPL 2026  Cricbuzz"
+            ],
+            "tldr": "Hardik Pandya Auction Price & Team - IPL 2026  Cricbuzz"
+          }
+        },
+        {
+          "id": "mumbai-sports-2-1796639245910",
+          "title": "Suryakumar Yadav Auction Price & Team - IPL 2026 - Cricbuzz",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5pdW44ZnF0QnBPVGxXZWNQNnlkaTJsRWZQbXp0R1M0V211QlltMHBxczRnS0FLVS10NFJTYUN2VU9zT3VDUkxLeGV3amlvV1AzREhyeTFnT1N6aGc4cGFBd2VER05DN0Yyb2FUR0tDU0hmaTJWa3JzLQ?oc=5",
+          "time": "5h ago",
+          "body": "Suryakumar Yadav Auction Price & Team - IPL 2026  Cricbuzz",
+          "category": "sports",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Suryakumar Yadav Auction Price & Team - IPL 2026  Cricbuzz"
+            ],
+            "tldr": "Suryakumar Yadav Auction Price & Team - IPL 2026  Cricbuzz"
+          }
+        },
+        {
+          "id": "mumbai-sports-3-1796639245910",
+          "title": "Auction Tracker IPL 2026: All Teams & Purse Details - Cricbuzz",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBkc1dpeUZ0ODB1elozXzlUVGhncUFlUmFramhvOXVWV2FRSVlrOVBWM0FEUVA2bmdMUFNGbC11MU9OS2RxNklqYXRhOTNRc19DdnVLdGxIbzZTTGFkbHBxbTBNSVQ2eGpuNmY2RVJyWQ?oc=5",
+          "time": "7h ago",
+          "body": "Auction Tracker IPL 2026: All Teams & Purse Details  Cricbuzz",
+          "category": "sports",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Auction Tracker IPL 2026: All Teams & Purse Details Cricbuzz"
+            ],
+            "tldr": "Auction Tracker IPL 2026: All Teams & Purse Details Cricbuzz"
+          }
+        },
+        {
+          "id": "mumbai-sports-5-1796639245910",
+          "title": "Auction Tracker IPL 2023: All Teams & Purse Details - Cricbuzz",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5SNkJGdFBYWm9OOWhsd0VLVGU5X09OUUhVM1M4aUlDcy1LMjFaS3UwOW9lM3hfeExCLVBnVmVLbDJEbnJFZW9JQnZDaWstSFhaQ2ozWkQ2RHNVSzZfRXlYcmpnRW9oNkFYM1A5RWd2Yw?oc=5",
+          "time": "5h ago",
+          "body": "Auction Tracker IPL 2023: All Teams & Purse Details  Cricbuzz",
+          "category": "sports",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Auction Tracker IPL 2023: All Teams & Purse Details Cricbuzz"
+            ],
+            "tldr": "Auction Tracker IPL 2023: All Teams & Purse Details Cricbuzz"
+          }
+        },
+        {
+          "id": "mumbai-sports-6-1796639245910",
+          "title": "RCB vs MI, 54th Match, Indian Premier League 2026 - Match Info - Cricbuzz",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOV3J6Q21LZHR1dEZfWHdPaHpyVEZldEkxbmZZY0Vza1NEOFhxTGpQdGpRN0ZPSlp1MmpfM0V0X1c4bTBscWwyMUVGcG91Z2F1Mk8yV05UeVkwUFdxQjNJSDlhcHNEV3RzQmUtTzhrVGYzaFdSMGZHYjRkcjNuTTA3cXkya3Ayc0RvMmNsWGwtVlhQWnlVcHlvQklxS2wxdndw?oc=5",
+          "time": "23h ago",
+          "body": "RCB vs MI, 54th Match, Indian Premier League 2026 - Match Info  Cricbuzz",
+          "category": "sports",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "RCB vs MI, 54th Match, Indian Premier League 2026 - Match Info Cricbuzz"
+            ],
+            "tldr": "RCB vs MI, 54th Match, Indian Premier League 2026 - Match Info Cricbuzz"
+          }
+        },
+        {
+          "id": "mumbai-sports-7-1796639245910",
+          "title": "Royal Challengers Bengaluru Cricket Team matches, scorecards, news and statistics - Cricbuzz",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOd3BrR0xnVlg3ZGtobG5zMExtcFRXMnBPWmJ0bFlzcmNjMHV0OU1GX2VqZUVMUTBiQUVhLTZYLUdxXzBJUnU4NEU5ZFl0TFZGOXNMRGZCeklFamxMTWpOclhURXV3ald3V3AwRU1hRldCWmgzbkJnbl9PMkVJNHNKSDlR?oc=5",
+          "time": "8h ago",
+          "body": "Royal Challengers Bengaluru Cricket Team matches, scorecards, news and statistics  Cricbuzz",
+          "category": "sports",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Royal Challengers Bengaluru Cricket Team matches, scorecards, news and statistics Cricbuzz"
+            ],
+            "tldr": "Royal Challengers Bengaluru Cricket Team matches, scorecards, news and statistic"
+          }
+        },
+        {
+          "id": "mumbai-sports-8-1796639245910",
+          "title": "Quinton de Kock Auction Price & Team - IPL 2026 - Cricbuzz",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5NUDVZUlFKaTZWVmRMbHVwYjNuRjREVWlkZXdlT2FBM2FlZTFYNE84X2ZtVnpVdHM1Vi1MYks5MFhZQlZjLXRrdU9pMXB4Q0ZWazgxRWpxZEJhY1pLWk5TSFl3V0RrLV9nd2M5VkRfdTY0UjdPQVpVSA?oc=5",
+          "time": "16h ago",
+          "body": "Quinton de Kock Auction Price & Team - IPL 2026  Cricbuzz",
+          "category": "sports",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Quinton de Kock Auction Price & Team - IPL 2026  Cricbuzz"
+            ],
+            "tldr": "Quinton de Kock Auction Price & Team - IPL 2026  Cricbuzz"
+          }
+        },
+        {
+          "id": "mumbai-sports-9-1796639245910",
+          "title": "IPL 2027 auction: From Shimron Hetmyer to Matheesha Pathirana, 5 overseas stars who could break bidding records - Livemint",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQU2FHTEVaYUY5UDBRUGgwMXczbTFYYmpwbkZ5T29YSnBMNmZWZVRVOFpoZUNqSUM3dURPYXRteVk3UlhkSm9ZaWpIZTdhRnhSeW9oemxYaEI1eEpsaEVPV3ltYVFRRWRJWW5HWVZha2tEVTN4em1ueVBtQ2oycUZwYlVpUmQ2dC1EdmtseVd1Z2M0Zlpvd1BzVS1CeXpDRWlnRFNDYUdIQkVuRHlwS3EtdTJZUlRHcU1uc3dxcGJGX3pTQ0ZWVWYzQnpsODItQkpXd1JWX3R4a1dyc1FvX0JRV3FvSG55SkZFQmpNWk81Um82YUZSUnRCeEtwNUE5SlREeFBlUFBtT2rSAY4CQVVfeXFMT3Fva05zcDVieTFpUTY5dEpVbG5va2llOU00YzA2dklxZzQwTXNrbHA0X05ZbTNWWGhjVWIzWWNvbEpPaGU4aXN1OXpoSW5weUtfQW5odkZOeG90OGFUdEtKNnpEcnBHeUNJeHIxcndfNzJRY2R2eWZtQzBuMlgzOUhMTXE3MUQ3ZnlxVmI4ckdvb0I4bWtHRUc1d2xVbU9mcWdpSnZ5c3A3cFhRT2Fjb28taFRJb0ZRbHl4dVhQZGpyUGYzZlZGTUFXNHU2dkZoNE53dXFhVTlDQ1ZFamNxSUwyczdyS0s1MWZqSXY0aUZHbEZ2ZWw2U253TFVJV09samJDT1A4S1hSOTNQNVRn?oc=5",
+          "time": "1h ago",
+          "body": "IPL 2027 auction: From Shimron Hetmyer to Matheesha Pathirana, 5 overseas stars who could break bidding records  Livemint",
+          "category": "sports",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "IPL 2027 auction: From Shimron Hetmyer to Matheesha Pathirana, 5 overseas stars who could break bidding records Livemint"
+            ],
+            "tldr": "IPL 2027 auction: From Shimron Hetmyer to Matheesha Pathirana, 5 overseas stars "
+          }
+        }
+      ],
+      "city": [
+        {
+          "id": "mumbai-general-0-1796639247117",
+          "title": "'I expected to miss the money more': Indian returns home after 7 years in Bay Area, says life in US came with constant visa anxiety",
+          "source": "Times of India",
+          "sourceUrl": "",
+          "time": "14h ago",
+          "body": "'I expected to miss the money more': Indian returns home after 7 years in Bay Area, says life in US came with constant visa anxiety. [object Object]",
+          "category": "city",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "'I expected to miss the money more': Indian returns home after 7 years in Bay Area, says life in US came with constant visa anxiety. [object Object]"
+            ],
+            "tldr": "'I expected to miss the money more': Indian returns home after 7 years in Bay Ar"
+          }
+        },
+        {
+          "id": "mumbai-general-1-1796639247117",
+          "title": "In 2021, Indian-origin businessman Amit Patel was shot dead in Georgia. Five years later, FBI raises the reward to $25,000 for any information leading to arrest of two suspects who remain unidentified to date",
+          "source": "Times of India",
+          "sourceUrl": "",
+          "time": "16h ago",
+          "body": "In 2021, Indian-origin businessman Amit Patel was shot dead in Georgia. Five years later, FBI raises the reward to $25,000 for any information leading to arrest of two suspects who remain unidentified to date. [object Object]",
+          "category": "city",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "In 2021, Indian-origin businessman Amit Patel was shot dead in Georgia.",
+              "Five years later, FBI raises the reward to $25,000 for any information leading to arrest of two suspects who remain unidentified to date. [object Object]"
+            ],
+            "tldr": "In 2021, Indian-origin businessman Amit Patel was shot dead in Georgia."
+          }
+        },
+        {
+          "id": "mumbai-general-2-1796639247117",
+          "title": "30-year-old Indian man in Tennessee still missing after abandoned car found; No update on Hari Karasani, Sreeja Reddy Koya",
+          "source": "Times of India",
+          "sourceUrl": "",
+          "time": "21h ago",
+          "body": "30-year-old Indian man in Tennessee still missing after abandoned car found; No update on Hari Karasani, Sreeja Reddy Koya. [object Object]",
+          "category": "city",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "30-year-old Indian man in Tennessee still missing after abandoned car found; No update on Hari Karasani, Sreeja Reddy Koya. [object Object]"
+            ],
+            "tldr": "30-year-old Indian man in Tennessee still missing after abandoned car found; No "
+          }
+        },
+        {
+          "id": "mumbai-general-3-1796639247117",
+          "title": "Amsterdam or India? H-1B Redditor with $1.5M in savings says company in US gave two options to relocate. Social media users warn about weather, loneliness, language",
+          "source": "Times of India",
+          "sourceUrl": "",
+          "time": "1d ago",
+          "body": "Amsterdam or India? H-1B Redditor with $1.5M in savings says company in US gave two options to relocate. Social media users warn about weather, loneliness, language. [object Object]",
+          "category": "city",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "H-1B Redditor with $1.5M in savings says company in US gave two options to relocate.",
+              "Social media users warn about weather, loneliness, language. [object Object]"
+            ],
+            "tldr": "H-1B Redditor with $1.5M in savings says company in US gave two options to reloc"
+          }
+        },
+        {
+          "id": "mumbai-general-6-1796639247118",
+          "title": "Body representing Indian doctors in UK launches legal proceedings against UK govt",
+          "source": "Times of India",
+          "sourceUrl": "",
+          "time": "2d ago",
+          "body": "BAPIO Foundation has initiated legal proceedings against UK health authorities regarding new training regulations. These regulations prioritize British citizens and those with indefinite leave to remain for medical specialty training. The new rules reportedly disadvantage international medical graduates and ethnic minority doctors working in the NHS. BAPIO argues that NHS experience should be valued equally to citizenship status in training applications.",
+          "category": "city",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "BAPIO Foundation has initiated legal proceedings against UK health authorities regarding new training regulations.",
+              "The new rules reportedly disadvantage international medical graduates and ethnic minority doctors working in the NHS.",
+              "BAPIO argues that NHS experience should be valued equally to citizenship status in training applications."
+            ],
+            "tldr": "BAPIO Foundation has initiated legal proceedings against UK health authorities regarding new…"
+          }
+        },
+        {
+          "id": "mumbai-general-7-1796639247118",
+          "title": "Indian-origin man charged with murder of Uber driver Mohamed Yusuf in US released on $1.6 million bail",
+          "source": "Times of India",
+          "sourceUrl": "",
+          "time": "2d ago",
+          "body": "Indian-origin man charged with murder of Uber driver Mohamed Yusuf in US released on $1.6 million bail. [object Object]",
+          "category": "city",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Indian-origin man charged with murder of Uber driver Mohamed Yusuf in US released on $1.6 million bail. [object Object]"
+            ],
+            "tldr": "Indian-origin man charged with murder of Uber driver Mohamed Yusuf in US release"
+          }
+        },
+        {
+          "id": "mumbai-general-8-1796639247118",
+          "title": "Indian-origin Oklahoma paediatrician accused of killing daughter faces new charge over jail assault",
+          "source": "Times of India",
+          "sourceUrl": "",
+          "time": "4d ago",
+          "body": "Indian-origin Oklahoma paediatrician accused of killing daughter faces new charge over jail assault. [object Object]",
+          "category": "city",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Indian-origin Oklahoma paediatrician accused of killing daughter faces new charge over jail assault. [object Object]"
+            ],
+            "tldr": "Indian-origin Oklahoma paediatrician accused of killing daughter faces new charg"
+          }
+        },
+        {
+          "id": "mumbai-general-9-1796639247118",
+          "title": "Palantir CTO Shyam Sankar’s old video on India’s reservation system resurfaces: ‘Father couldn’t get medical seat, he left India’",
+          "source": "Times of India",
+          "sourceUrl": "",
+          "time": "5d ago",
+          "body": "Palantir CTO Shyam Sankar’s old video on India’s reservation system resurfaces: ‘Father couldn’t get medical seat, he left India’. [object Object]",
+          "category": "city",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Palantir CTO Shyam Sankar’s old video on India’s reservation system resurfaces: ‘Father couldn’t get medical seat, he left India’. [object Object]"
+            ],
+            "tldr": "Palantir CTO Shyam Sankar’s old video on India’s reservation system resurfaces: "
+          }
+        }
+      ]
+    },
+    "aurangabad": {
+      "city": [
+        {
+          "id": "aurangabad-city-0-1796639248400",
+          "title": "Silver Rate Today in Aurangabad (07 Dec 2026) - Kotak Neo",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5jS1Z3VGhsdEcwSW4tQWIwanc2clp0SkZIRjB3NV9xSGRDS2FCVmhraXVhbk1nUXc3VDNydW51Q3ZQeDBVRTZ5OWdiU1NMeERpTkpFaXBoSEo3SXdKUEpOZ0ZuaU9OMzZ3WTFxZ2JUOWo5MmdvRTdtWGxn?oc=5",
+          "time": "3h ago",
+          "body": "Silver Rate Today in Aurangabad (07 Dec 2026)  Kotak Neo",
+          "category": "city",
+          "city": "aurangabad",
+          "summary": {
+            "bullets": [
+              "Silver Rate Today in Aurangabad (07 Dec 2026)  Kotak Neo"
+            ],
+            "tldr": "Silver Rate Today in Aurangabad (07 Dec 2026)  Kotak Neo"
+          }
+        },
+        {
+          "id": "aurangabad-city-1-1796639248400",
+          "title": "Godawari secures Rs 21.75 billion SBI financing for 20 GWh BESS manufacturing facility - Powerline Magazine",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUUtkbEFMcVJWTUlPdV9aUVI3QmY1R3VBTU16OGk4SmY1SGhKS1FLS3pxZEtjdXJ1UXU4cGsyYWJXSkpCeEIxbGFGYjdmOUFNcUxpcHlMc2FaZzZlYnZVQWg5dUFiLW92b1pBY3E3dW5TQzVSX3ZOM3NvdWRKaWNNTGFneHBMLWJWdm9oU0ZfVVVhbmpZci1JT3BGYlpvaUdlZkZ1Y0FWV0pDVno1Z2RWNlp0SkoxNW9GUDY3SjBDYVJrZw?oc=5",
+          "time": "4h ago",
+          "body": "Godawari secures Rs 21.75 billion SBI financing for 20 GWh BESS manufacturing facility  Powerline Magazine",
+          "category": "city",
+          "city": "aurangabad",
+          "summary": {
+            "bullets": [
+              "Godawari secures Rs 21.75 billion SBI financing for 20 GWh BESS manufacturing facility Powerline Magazine"
+            ],
+            "tldr": "Godawari secures Rs 21.75 billion SBI financing for 20 GWh BESS manufacturing fa"
+          }
+        },
+        {
+          "id": "aurangabad-city-2-1796639248400",
+          "title": "HC bars disputed Wushu body from holding state selection trials, asks sports directorate to organise sele - The Times of India",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMilwJBVV95cUxObDB6Qms4bjFrTDdBXzAtWWZfZGpiSjQ1Sm1Eb2lVNmVtSXJqSnhkWnhPdmd3Q1pRbGZVdnhYcVJEUDFhNXMwRTM3UE82cEF0T2VURnRFU0QwamJscWIxU3B6RGt1d3FITld3TlpBR3JFbWczbGg4bEM3MC1pa2hRUzRsUjNGalFTdUszcFZsTlFTN3otZXE3N3VQUDJhNE9obXUyWXhSbS1pZGxYT2lJX3oydF95M0JnX2tSRU95Z21rbnh2RnNwUlB0NDJGMl9DWk9QTXVLSDV3R3FOT3BWVkVZN2NxNXdDU200eVdPTFAxUjl6ZC05WF9ZR0hYelYtMllDbUNSX3p6bzh2TnA1MktLV2hwVmvSAZwCQVVfeXFMT243UnpubDE2TGY5bWFYVU9iZ2VldmsyNmxGV2RTeTd0SW8tTmRoWXdqVy1zMmowYkZ0WmVWLTNMLVBQUDVEcm1EaXZoNlpLN1hHMTVfMS1aXzZjN0dWNFI0Q3lKU0VwUEJqbElPelFEdTJlM3ZyUjdqTG51WWhxTkN1MnJPV2hwbDFhOXlqTE1Uc3JINXFXWmtwSXpjdm13Si1yZjVmTm5ocUF1UjlmMVZoNlR5cXBIMDhSaGhLWlp2eFNhWF9LYThPTnM5X2llUm1tWnFDRzVBNXFmbFFiR1otTHprOGU2NEdQQmFReTdPbHhuSS05X0dtSWxGV2NwVEZCZnpSZE9wb3FTeFZPSDVhLWRaVkpCM1NYT0E?oc=5",
+          "time": "15h ago",
+          "body": "HC bars disputed Wushu body from holding state selection trials, asks sports directorate to organise sele  The Times of India",
+          "category": "politics",
+          "city": "aurangabad",
+          "summary": {
+            "bullets": [
+              "HC bars disputed Wushu body from holding state selection trials, asks sports directorate to organise sele The Times of India"
+            ],
+            "tldr": "HC bars disputed Wushu body from holding state selection trials, asks sports dir"
+          }
+        },
+        {
+          "id": "aurangabad-city-3-1796639248400",
+          "title": "CLAT 2027 Marks vs Expected Rank 40–45: Where Do You Stand? - Careers360",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORzZzRzRQTG9FaXRkblVMdVZVallPa0hUSDVxZXc0Z0dRUmNCNzBta2tZQ2hOMk0yOGFaMWJNSmNVdUxHU1hUbHVubTJiYWVHRVNKWWxiWndKLWdBdERLaTl2U0NNT1hlUExEYkNSTVJCLXBQR0g3NFo3MC1SVU5UWGFlNVpFMXB1bmc?oc=5",
+          "time": "20h ago",
+          "body": "CLAT 2027 Marks vs Expected Rank 40–45: Where Do You Stand?  Careers360",
+          "category": "city",
+          "city": "aurangabad",
+          "summary": {
+            "bullets": [
+              "CLAT 2027 Marks vs Expected Rank 40–45: Where Do You Stand?"
+            ],
+            "tldr": "CLAT 2027 Marks vs Expected Rank 40–45: Where Do You Stand?"
+          }
+        },
+        {
+          "id": "aurangabad-city-4-1796639248400",
+          "title": "Rare Tibetan Sand Plover spotted in Chhatrapati Sambhajinagar - The Times of India",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZ0RSbG9iQldNOXlGcHVkeHRfSHhkcTdsZFdpeUd1YUJ1bzNCaEQ1U2M3QVZFZGkxMWNjRFc0U0xzLWN4NTZLMWZWYW1qMkJTbnpPRzBvNlB0VlRPbEliUEd1OTY4Qk5TQU8wSWVjX2dRbHQtZlRoMlRPenNIS0VKTXJVbFZ1dFN0Q05FemdXbWRYU3BmZk5LaWFpbm9XcDlYVk9WU1MyTmdvSUV4ZFoySmwyWS1jTzNLQW8zN2xnSS1LZm5OODZucmFDWkMzNzh4enFsUmpR0gHbAUFVX3lxTE5TSUgzYjJCdjNvUXZ2Q3RGT2tCc3JaT2U0Sk5yTTBsZl9NeWZkdF9vZW8yQjVKWUE2R3l5dnl6bnpjNkhpbjNKOGRxbzVjSzZJVlVnUFd4REJtWkRFVk5CN25nVTZyN2ctMnBPemJ5dnBreTd0dE90cUUwcXJoeF9YWW9nQndDV1dLdGZWcTJvdTlHVzI1ZWZ4Rmc3dnRudGJFODVXcmUySnVucXlSRkljNndMMlJrOFM1bGxoeWlVZHg0cjRMUHpzVS05dWl1Q1Rjd25HV0RWRzYtdw?oc=5",
+          "time": "17h ago",
+          "body": "Rare Tibetan Sand Plover spotted in Chhatrapati Sambhajinagar  The Times of India",
+          "category": "city",
+          "city": "aurangabad",
+          "summary": {
+            "bullets": [
+              "Rare Tibetan Sand Plover spotted in Chhatrapati Sambhajinagar The Times of India"
+            ],
+            "tldr": "Rare Tibetan Sand Plover spotted in Chhatrapati Sambhajinagar The Times of India"
+          }
+        },
+        {
+          "id": "aurangabad-city-5-1796639248400",
+          "title": "Weekly News Wrap: JSW Motors Debuts, Honda Shifts Car Development to India, Electric Car Sales Nearly Double - Autocar Professional",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPdV9wU3hjdjFVMEp3aDNEUTJjdGJXajhzTWpGUTdfZ3dQQWdCRk5sVG9XV3Y1bDFRSkNvdm5tZ2F5N2hpbEpKZWNwVHlzOWJSTDRhNmtvRHBTU2dyb2UtMXk5OTdBS1RIaFBYWjZyRDdIVmhDRXJsdU1ObnA4T1VTemNCU0ZOc0RsNDhRZDJlb2g0Skw3azdxMzJDMWRaMlpEdDRuSDFnLXAySDJZd0RFSHdpa0V6TmdZeXhqeHdDQ3VjeWxjSmp4M0QtRXFOTDk4dUc4WmlYUThPc0XSAeMBQVVfeXFMTmNzOFVmNHBXd2NNU1JoOGE4ZDBydF9FTmxEaDEyOFoxMzJzZjNSZk8wX3FDcXlRemhqeUg4NS1DaUJIWjVXQkhKSG91a1E0N19JbXEtek9ELVo3d2V0V3JTb0g5bF9QdVZFQ2hxZURZNWRtTXVTeGREMWV3bGhON21SWXFQQURfbXZCQS1KdkNzV0huQ3VIVV9sUGk1dG90QUhNTC1QbHpmX1lQM0ZlX21HYmE5RlF2OENtckRrWmdrVS0tcWMwbXJBQWRVT3dRNnRiaUQzSnJSSy1MNjJGaDQwMHM?oc=5",
+          "time": "23h ago",
+          "body": "Weekly News Wrap: JSW Motors Debuts, Honda Shifts Car Development to India, Electric Car Sales Nearly Double  Autocar Professional",
+          "category": "technology",
+          "city": "aurangabad",
+          "summary": {
+            "bullets": [
+              "Weekly News Wrap: JSW Motors Debuts, Honda Shifts Car Development to India, Electric Car Sales Nearly Double Autocar Professional"
+            ],
+            "tldr": "Weekly News Wrap: JSW Motors Debuts, Honda Shifts Car Development to India, Elec"
+          }
+        },
+        {
+          "id": "aurangabad-city-7-1796639248400",
+          "title": "VIDEO: Massive Fire Breaks Out On Moving Shivai Bus In Chhatrapati Sambhajinagar; 40 Passengers Escape Unhurt - Free Press Journal",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPWkVkdjFvb1B2REVrbUdvQkgzdm5XNzlVb1p4Q3dHQkV3dkREbTJ4aWViLWx6eEx1bzZ0d3R6Y0dfZUVtU19EdGlxa0xUSXI5aUJHV0VEMEptUk8wOTBNUlhnaGtiSUZpbTRfaUJrUjJ1NEplM2xVTFdqZjI0Uzk2N0FRUkRTNC1BWkdQam5ORTZkZ1VEc3BPTHBxQno4Qk12V0RTbEx6WThGc1BfVy1MZl9nQkltM3o5dFdtUUVIdHRqRGNhYkdtMTJ0MnFZLUlCMC1FS3F0VlRkdi1m0gHiAUFVX3lxTE5oR3pfT205aWFGbFRSWU9wX0lydTU5MzZfdU5BQXBHRUtLV1B5WFNjQWRBN1Q1dlEzb1dObFQ5dXZnaHFjSTQ2a2pQalZveV9FZGF6QTFJVU8zMDdBX1dGaGNjYk80Vm5acjlBVzdQV0ctcG1RODRjZXNtOUZ2N3VzWFRLS0MyVzRDQ0dkWEYtQ0N1UkhjNTFpaDlOVlRJSlVyd3UyOHpScHNoSUh2MkY1ZTlpRVRLeVFzN2NrTW5HbjZ2MmUtdTg3WC1lakNaWkVQU3VZTS1yTG1PZVdTNHhtV3c?oc=5",
+          "time": "1h ago",
+          "body": "VIDEO: Massive Fire Breaks Out On Moving Shivai Bus In Chhatrapati Sambhajinagar; 40 Passengers Escape Unhurt  Free Press Journal",
+          "category": "technology",
+          "city": "aurangabad",
+          "summary": {
+            "bullets": [
+              "VIDEO: Massive Fire Breaks Out On Moving Shivai Bus In Chhatrapati Sambhajinagar; 40 Passengers Escape Unhurt Free Press Journal"
+            ],
+            "tldr": "VIDEO: Massive Fire Breaks Out On Moving Shivai Bus In Chhatrapati Sambhajinagar"
+          }
+        },
+        {
+          "id": "aurangabad-city-8-1796639248400",
+          "title": "Bus accident in Telangana: 1 critical and 14 injured as vehicle overturns - www.utkalpost.com",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWW5PUzdtTnAxTTNMR0c0WFd0eFhTM0FFaDhsMWtQcVc1d3JxQUIwc3JnNEtRUXlIMDIxOWdBLXc5REdxRnp1TnluUDFkcFY2emFHSm9MQkJFTld5VXJYZVZqVDMtcWowcVVXS3RJY0E0UGJmS0NNUHVJNlpNOTR6aVA5b0VoMlg2TjB6S3JvZWg4ZDFuQTRHbHhhNU0zY2dE?oc=5",
+          "time": "6h ago",
+          "body": "Bus accident in Telangana: 1 critical and 14 injured as vehicle overturns  www.utkalpost.com",
+          "category": "city",
+          "city": "aurangabad",
+          "summary": {
+            "bullets": [
+              "Bus accident in Telangana: 1 critical and 14 injured as vehicle overturns www.utkalpost.com"
+            ],
+            "tldr": "Bus accident in Telangana: 1 critical and 14 injured as vehicle overturns www.ut"
+          }
+        }
+      ]
+    }
+  }
+}
