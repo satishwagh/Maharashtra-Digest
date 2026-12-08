@@ -1,0 +1,796 @@
+{
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T12:17:48.951Z",
+  "cities": {
+    "mumbai": {
+      "politics": [
+        {
+          "id": "mumbai-politics-0-1796732263470",
+          "title": "For now, it’s Pawar vs Pawar - Mumbai Mirror",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5UbXdCQ0JhWWEycER3MDV5STBWcnNPZWpNWjJxX2hvZHhJRUYySERKTHVXZjVqeHBPSDJSOUdNY3NIU0dtVTJCeEJpWkY1T09lbVJ0YjRXQ3lDVlpLYlJMb3ZZc2lVTGYya2NqZ0hYRER5dXI3X2VFeHdjRQ?oc=5",
+          "time": "13h ago",
+          "body": "For now, it’s Pawar vs Pawar  Mumbai Mirror",
+          "category": "politics",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "For now, it’s Pawar vs Pawar  Mumbai Mirror"
+            ],
+            "tldr": "For now, it’s Pawar vs Pawar  Mumbai Mirror"
+          }
+        },
+        {
+          "id": "mumbai-politics-1-1796732263470",
+          "title": "Talks On For Delimitation, Women's Reservation Bills: Dy CM Sunetra Pawar - Deccan Chronicle",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOV29qRTFVVkxUNVItVGhKZlppZmlkYjY4Y1VsT3V0TVVqYzFZR3ZuOWxERnRZVXJLWFZSODNiQjNqektNVFJsSzJaNUpxNThPWlhPeEtJTjJ2UzZyazIweGI1UE5LZXJnb21ZVjZzMEFPVjF0LTMzRVBLS1pyZkdZTTAyT0FrSXJab0ZrX2NEa0QyMFRfc1lwbGUtWnRkS0doVEphZFdvX0VPUUxLMjZ2b0JqdW1DYy1lVVRtQ3RXeGozQ1dzYmtBN3hR0gHKAUFVX3lxTE5Xb2pFMVVWTFQ1Ui1UaEpmWmlmaWRiNjhjVWxPdXRNVWpjMVlHdm45bERGdFlVcktYVlI4M2JCM2p6S01UUmxLMlo1SnE1OE9aWE94S0lOMnZTNnJrMjB4YjVQTktlcmdvbVlWNnMwQU9WMXQtMzNFUEtLWnJmR1lNMDJPQWtJclpvRmtfY0RrRDIwVF9zWXBsZS1adGRLR2hUSmFkV29fRU9RTEsyNnZvQmp1bUNjLWVVVG1DdFd4ajNDV3Nia0E3eFE?oc=5",
+          "time": "3h ago",
+          "body": "Talks On For Delimitation, Women's Reservation Bills: Dy CM Sunetra Pawar  Deccan Chronicle",
+          "category": "politics",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Talks On For Delimitation, Women's Reservation Bills: Dy CM Sunetra Pawar Deccan Chronicle"
+            ],
+            "tldr": "Talks On For Delimitation, Women's Reservation Bills: Dy CM Sunetra Pawar Deccan"
+          }
+        },
+        {
+          "id": "mumbai-politics-2-1796732263470",
+          "title": "Rohit Pawar slams Maharashtra’s Rs 15,000 crore drought relief allocation - Newsband",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVnFfMGY2NnhNM1o5eFlobF9rUV9QQ1VvVzg1LWphUDhHTEg0MGhKNTVOOFpiTTFqYVJLd1oxcVRxdVJ2R2pYS0FVaUtydHNYTVdPcXJwY0JMOFRVVXJXOVZmdktKbHJZT3l5SVQ1MHBIR21jYmQ4VlB1RWtoTkZBZHJleVlfRzI2OTlEdWhLSkRnOHdhNFlDWEhjM2p4WnlyQzY4TktINjZkUW5OS3Nr?oc=5",
+          "time": "Just now",
+          "body": "Rohit Pawar slams Maharashtra’s Rs 15,000 crore drought relief allocation  Newsband",
+          "category": "politics",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Rohit Pawar slams Maharashtra’s Rs 15,000 crore drought relief allocation Newsband"
+            ],
+            "tldr": "Rohit Pawar slams Maharashtra’s Rs 15,000 crore drought relief allocation Newsba"
+          }
+        },
+        {
+          "id": "mumbai-politics-4-1796732263470",
+          "title": "Maharashtra Partners with Medtronic to Strengthen Stroke Care Across Government Hospitals - The Indian Practitioner",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZHNvY2ZLQ0ZlSmMzaGx1NmV3RmU1M01aQ3hVWVFoeVNZS1JxZlhpY25vdzFrQzZnZDR4aUs1cThRWkVJRlJ1N1dCdFV6TVVIVEJrWThXWEk5MTN4N3lFaXF6dWhQQkZCeW4wRFpyMFZPNHFvblJqY0puNnJpNC1RNURRS0tUaVI1VHU5TFVqS3hmQ2t6V1hQZ3ZKckJVeGpaSnROZWVmZDg1b3BvMW8xSjY5NDgzR1ZIWS1WZ3RwaUFQQQ?oc=5",
+          "time": "4h ago",
+          "body": "Maharashtra Partners with Medtronic to Strengthen Stroke Care Across Government Hospitals  The Indian Practitioner",
+          "category": "politics",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Maharashtra Partners with Medtronic to Strengthen Stroke Care Across Government Hospitals The Indian Practitioner"
+            ],
+            "tldr": "Maharashtra Partners with Medtronic to Strengthen Stroke Care Across Government "
+          }
+        },
+        {
+          "id": "mumbai-politics-5-1796732263470",
+          "title": "Samiya Shaikh honoured for lifting standard of Urdu schools in Maharashtra - Awaz The Voice",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbFFfcDYtcFB3MUViV085TWZUWWVjZ0V0emVYVjdMWVA3N3RIdXpMVFhUYWtyX0VHRHNLVVkyUkF0OE1YOUppWGN0T3BKMlBHaUMxWlQzZW1ueWY2Si15ZEFsYktReXY1U3FNcE8tblNyMWRLYW90ck1ydW4tNlFTaUt0X3ZTNURNZnNJMU9rcXc4UFlJWTlScUJJS3p3OTRpUlc4azBSRGYwaXk3dUs5ajVacWtOM0pWcThNaVZKVTR4bG9DQW1v?oc=5",
+          "time": "8h ago",
+          "body": "Samiya Shaikh honoured for lifting standard of Urdu schools in Maharashtra  Awaz The Voice",
+          "category": "politics",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Samiya Shaikh honoured for lifting standard of Urdu schools in Maharashtra Awaz The Voice"
+            ],
+            "tldr": "Samiya Shaikh honoured for lifting standard of Urdu schools in Maharashtra Awaz "
+          }
+        },
+        {
+          "id": "mumbai-politics-6-1796732263470",
+          "title": "\"Govt will not interfere:\" Karnataka CM DK Shivakumar on FIR against BJP MLAs CK Ramamurthy, Prabhu Chauhan - www.indiagazette.com",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQUkwwU0Z1b2pLT2Fodm04a2lPTzljUEx5el93alMwZV93M3NvZlBIY29BVjNaWURZUnZETFJsamEyN2prUWIyandIUE00NVBEN3RfV2J3UG9YSEFoTE9Mdng1VlBmS2VWZlZJcDBObXdVeExJSXpUY0IwMmZIYkhYRU5VWHZaeUhsdWZ0b0VJd3A1cUdrcEhGdW16cmF2OGJvaGxBMkNCWmd4ZUtxZW9EVE9zMzF1TmlzdUNZaWFEc09FcHVxdHlZTTY5QnI0SzhQWTllOVVCX2s3NWhBdW00aQ?oc=5",
+          "time": "6h ago",
+          "body": "\"Govt will not interfere:\" Karnataka CM DK Shivakumar on FIR against BJP MLAs CK Ramamurthy, Prabhu Chauhan  www.indiagazette.com",
+          "category": "politics",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "\"Govt will not interfere:\" Karnataka CM DK Shivakumar on FIR against BJP MLAs CK Ramamurthy, Prabhu Chauhan www.indiagazette.com"
+            ],
+            "tldr": "\"Govt will not interfere:\" Karnataka CM DK Shivakumar on FIR against BJP MLAs CK"
+          }
+        },
+        {
+          "id": "mumbai-politics-7-1796732263470",
+          "title": "Fadnavis completes two years as Maharashtra CM: Promises faster development in next three years - The Times of India",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQWmNKdHZvc0FDMG13Mk55aFJPbHRiQzJQcjg1dVhNV1FESXRobkIwUlBFNFZDX01zalBnMzR4TkpJR2swRVAydnlfSnB1LXFjaFoxTmNURWlHUUZ0T3JBU2ZVQkszMjFxY2U0QzBNd05ObzFqX0xIVWdJZ241Zm1xTEtlYkNLcmM4MktUNllxcTJrMXhqckM2ckxGWFV4bUhkMkwyb055UFJiZTE4WVpwaDZxVUtST3RHYnFQU01rdXFRcFVXOXloTzd4Yk9xQ3BNRHNqSHVGem1TRjdidjVROTZ2MktNaFlobzFwUmxKeVVnMEFk0gH6AUFVX3lxTE50bXQ4NTJUcGdqbllGaDZFWTZFRzV3c1BMUVRuSjFETDM1V0liX3dNZmUyejB3ODJTOFdfTUM4ZDR3RTBLQTMwRWppVW1ZMGJPUHZwV2gtam93VWctR0NleUZTZmNiaVF5endVLUYzZ2k3ZXRubmJudi16NVotZndLTGh6RUJlMjI4aEVZZEo3NC1KRXVncVVNQ0hIb2RmbUV3VjY2N3RjaERhcVFrWlZBU3gySnZNQVpQeWItZzBfTTFWUGpkdkRvWWdRbWQ1UWV2TV84TGxidk1GcnZVZ1BkMEY4U0g1MzlJaXRERjkzaEVjaFVMSWJWN0E?oc=5",
+          "time": "16h ago",
+          "body": "Fadnavis completes two years as Maharashtra CM: Promises faster development in next three years  The Times of India",
+          "category": "politics",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Fadnavis completes two years as Maharashtra CM: Promises faster development in next three years The Times of India"
+            ],
+            "tldr": "Fadnavis completes two years as Maharashtra CM: Promises faster development in n"
+          }
+        },
+        {
+          "id": "mumbai-politics-8-1796732263470",
+          "title": "Manoj Jarange Patil warns of \"fast unto death\" if Mahayuti fails to meet Maratha quota demands - ANI News",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQVDdEc0ZxQmRFZXNRc1hnVWRxeVQ1aE9RNXpOeFJZb2tYQWtnTlJjYU5ZWU9RU0hTOEppQU1DN25MX2syQ1dOSWY4QTV0OEY2WlBvOVVwTEhXeFVWeUVLcDcxZllxTUIwaS1EQVlGVmlOaWdWWVJ1UmZKdkE1TGNNWWQwREZ2VzVEM2FWLWx0MWN0WkZpYndxZm1RRjZncENVN0FWOXkydXBPdEtVYVc4Y3lhSVAzUFMycmdmS1NDbWZ5RGtIVUxCenE4Wndjb0ZhdGhCLUgtZFNfZkdray1WR0t6RncyeWc?oc=5",
+          "time": "6h ago",
+          "body": "Manoj Jarange Patil warns of \"fast unto death\" if Mahayuti fails to meet Maratha quota demands  ANI News",
+          "category": "politics",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Manoj Jarange Patil warns of \"fast unto death\" if Mahayuti fails to meet Maratha quota demands ANI News"
+            ],
+            "tldr": "Manoj Jarange Patil warns of \"fast unto death\" if Mahayuti fails to meet Maratha"
+          }
+        }
+      ],
+      "finance": [
+        {
+          "id": "mumbai-politics-3-1796732263470",
+          "title": "MSRDC to refund toll paid by EV owners on Mumbai-Pune Expressway, Samruddhi Mahamarg - ThePrint",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUHoxYk1uSEN2TGo1SFpyUThIa0JaVEVBa2J3UHB4M3BJOEdaNENBSkRIaWF0N2RjSlJkZ1FxVWc3TGtqbm1mWGNmcEF5Ql9FZ2ZjSGh3RXhDQkJGR3I0Y2lBM1ZYcTdIZVRSTmxnLVJkVEllbGFZa2dyX2lQblNqMjRCb0RpMUY3clBtNWIxZU5ldUJ4Y2VyWXhwdWlFTHlmRzNHQlNpN0xpRDd2aWFBbVRZZkZtTVYzT1HSAb8BQVVfeXFMTVl0UlE5dUpzVHNhd1BMVWtTQ1V4SHdWcHgwMUhaQlJCaUJQdkh1N253Y1RCQWhnLU9SM2kxSFpSRDNQandxN29Fd3FvVm91aFozVXJ6dVhoRFVfVjBNMmh4VmtLaFNHZVBfMFVhY0JoVUJVWklNU1lvdV9oZHBTZUJOQlZ6TU5LVmlEZE1Ea2NfR0x2Wnd0T1BDclRFTnBkS3V6WGJCMVRQaWdPSVpGRjNXY1pmVEF3ckNKZ2hhTGc?oc=5",
+          "time": "5h ago",
+          "body": "MSRDC to refund toll paid by EV owners on Mumbai-Pune Expressway, Samruddhi Mahamarg  ThePrint",
+          "category": "finance",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "MSRDC to refund toll paid by EV owners on Mumbai-Pune Expressway, Samruddhi Mahamarg ThePrint"
+            ],
+            "tldr": "MSRDC to refund toll paid by EV owners on Mumbai-Pune Expressway, Samruddhi Maha"
+          }
+        },
+        {
+          "id": "mumbai-politics-9-1796732263470",
+          "title": "Cortex Datacenters Signs ₹60,000 Crore MoU for AI Data Centres in Maharashtra - IT Voice Media",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQMFBMc0VvZFVrYjB2SlB2NEtWMmpEb0w4cVZ6SGh3M2JqQ0tmcTVmbUNnTWdJRXl4eWo5R3JQVGhtaFlOYkRPN0tsVWpfa2gtbUJxQVpfLUJ0NjEtOXQ0MTQzZkV6SUNyNC1IcUJvMDhSYXd0MjZhYzF1TXNHdFk5d2NxUElENUdIQnBDbTlWRlZFNnFheEwtWHVvRWxjUGZNTE1FQ0tjdTFfZWlvcnVQOU9RaUVUNjh1VlhCVlFFSGpvekVDbnUzQ2xBMkVjRWJTZUVHYzFHZ3BFQzlOeTZzamo4VkplSmw3Y1VmSFVwdVNfZw?oc=5",
+          "time": "4h ago",
+          "body": "Cortex Datacenters Signs ₹60,000 Crore MoU for AI Data Centres in Maharashtra  IT Voice Media",
+          "category": "finance",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Cortex Datacenters Signs ₹60,000 Crore MoU for AI Data Centres in Maharashtra IT Voice Media"
+            ],
+            "tldr": "Cortex Datacenters Signs ₹60,000 Crore MoU for AI Data Centres in Maharashtra IT"
+          }
+        },
+        {
+          "id": "mumbai-politics-7-1796732263362",
+          "title": "Mumbai Mayor Ritu Tawde Orders Cancellation of Rs 2.89 Crore Tender After Bungalow Named ‘By Mistake’ - Mumbai Mirror",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObWlGMkRnMmFWOXZoWmhaeGRYd3Z0RkFzUkR0NEF1d19fWXQ3cUtDcGhIUTVRS2RYUlVnYV90MkY3R3N6R3hpMGdYdkFYemE1blZpY0Mtdi1tQVJRWHcyRnhRWXZ5SzVPYkJBRkNhSlhUbzI1cm5jWXhwRm5BOER3R3QxUQ?oc=5",
+          "time": "13h ago",
+          "body": "Mumbai Mayor Ritu Tawde Orders Cancellation of Rs 2.89 Crore Tender After Bungalow Named ‘By Mistake’  Mumbai Mirror",
+          "category": "finance",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Mumbai Mayor Ritu Tawde Orders Cancellation of Rs 2.89 Crore Tender After Bungalow Named ‘By Mistake’ Mumbai Mirror"
+            ],
+            "tldr": "Mumbai Mayor Ritu Tawde Orders Cancellation of Rs 2.89 Crore Tender After Bungal"
+          }
+        },
+        {
+          "id": "mumbai-finance-0-1796732263440",
+          "title": "Why is the Stock Market Up Today? Fall in Oil Prices and FII Buying Among Others are Driving Today’s Market Rally - Kotak Neo",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSFhuSkJiQ1p6aHRjNlNGeERnd1dVTlB1S1V3YTE1aDFLdjl0VHBSVkRneGdaVzUtVjZzSzRIVVB0OXhsVlFhbDY5dW54cTdjRTk2SlhJbUhYcDZtcDFobzNXZGl1S3FUMlFzZ2RmRmZKZjNhajRrUkdIV0ViNnI0Nw?oc=5",
+          "time": "1h ago",
+          "body": "Why is the Stock Market Up Today? Fall in Oil Prices and FII Buying Among Others are Driving Today’s Market Rally  Kotak Neo",
+          "category": "finance",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Why is the Stock Market Up Today?",
+              "Fall in Oil Prices and FII Buying Among Others are Driving Today’s Market Rally Kotak Neo"
+            ],
+            "tldr": "Why is the Stock Market Up Today?"
+          }
+        },
+        {
+          "id": "mumbai-finance-1-1796732263440",
+          "title": "Sensex drops 71 points on profit taking in banking, pharma shares ahead of U.S. Fed decision - The Hindu",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQZExPSktTamJVdlFjeWRDRFdVVGtTU29STUZzRC1aTVpOZU9BN3hRaVQ3VU8tdFFjQmt5ZXkzMUo0b2ROQzk1ZW91ZGRnWHVwQkNYNFBaVUNvVWY2bTNsenVHVzVuWHhfbmVvWF9RaWY5ZG9nWXgtanRrY0pxaTZ5UXVhdFZoYTh2c0JtLXRhbnBrbm5YYnVmZk8xdWk5aGdoRDVXT0lVdXVqUF9rZjNrVkN6ZVRLRkNDOGVWak05dDFSS0JjSGRtdHFWT3RKR3ZvX2QyTmUwM2NHa1YxY1ZaQ0ZZbGxBUdIB7AFBVV95cUxNd2hady12RlphWnpWRWFwWmg0bThaM3dvWWw3RHhoWnY1YURaakNBNFRmQS0zSy1MXzhkeWdXU3RDUjVNZnBGdGNxamRXRmh5aDA0ZFA4X2xVdVZpN2lXbWpKdGFOQ1VfRWtIeWxNckpfU0NrM1ByN3JIX3BxVEpRd1dxbXJqZUQ3NkdwUTh3T1preHlldjQ1Q2FrX0RGaEFULXNFOFBpSHVuUUhNX2RGTnNMU0NZbzNxWmNqaV9MU3BzMjNsa2tmOWV5SmhoVk94SUJNWW1NMXdDUC04ajJ2TlZZa0VIdENKaWs2eg?oc=5",
+          "time": "1h ago",
+          "body": "Sensex drops 71 points on profit taking in banking, pharma shares ahead of U.S. Fed decision  The Hindu",
+          "category": "finance",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Sensex drops 71 points on profit taking in banking, pharma shares ahead of U.S.",
+              "Fed decision The Hindu"
+            ],
+            "tldr": "Sensex drops 71 points on profit taking in banking, pharma shares ahead of U.S."
+          }
+        },
+        {
+          "id": "mumbai-finance-2-1796732263440",
+          "title": "Stock Market Today: Sensex, Nifty Trade Higher - HDFC Sky",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPQVViMUNEeS1ST0RtdmFvdlJjUHNLNjZOMkxhaFVhamdOckZfbmdmV3BfTjRKZHg4dm1rYVhwdWtiVFk2Zlh6eG9XR3NTbHdwN3Y3cFRsWEQ5RGR2UEh0eHRnekU3Wjg3RW16czRGTVQtVHFwYXVYN3pHcDNQdlJQSVhHTFZNMWtyeG9kV09FalQ5YlROU2lUbVZROWp2SjNQcjAzSEdNV0tPbm41WU10cV9zZmx4ejlHMDkxeEVacktXT3h6SzQ0aW5xS1liMVp2UUVKS0wzTVZfaDhaMVloSGhOd1RBYXJDc0JFZ2EyTG8?oc=5",
+          "time": "7h ago",
+          "body": "Stock Market Today: Sensex, Nifty Trade Higher  HDFC Sky",
+          "category": "finance",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Stock Market Today: Sensex, Nifty Trade Higher  HDFC Sky"
+            ],
+            "tldr": "Stock Market Today: Sensex, Nifty Trade Higher  HDFC Sky"
+          }
+        },
+        {
+          "id": "mumbai-finance-3-1796732263440",
+          "title": "Sensex, Nifty Rise 3rd Day on Asian Cues, Lower Crude Oil - Rediff MoneyWiz",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQUtsNHFXa0NWN0ZBQVN6WEdVS2g1cGU0Z3djSUhxX1hqWHBWWjBOcTN1UEdMLWdkejV0NjU3ZTJRWUpmOVZJRzhnR01PcDJNUG9DYjdlTWQybnBPRk9QQ09iU3IzcThWblBhSkk0R3RRb0RUNDVBSlEtY0JKNFVPTXBIaEhrc1BUeGViSVptRDg4UjFTNXZQdFpKVzFTVEtlTEpDMGpCbVJkWlnSAbABQVVfeXFMUGR1UVhfN0FGVXJsWjhnUU5aWHJaNUoxc01MM1FTTmFJa1ZkbWFSQmxOd29pNXkwUmVfcE5rTUhSMlpVY2pvel9Nb1l4Q0VrckpCSXhsVjFwWW90NmtSYUh6S3oyMUc3b0RpNV8yOEtwVTl5YUxPbk94TXdETEYyUkR6UFhaWjMtTC0zd0dTb2ZCVjFfZlB6Q0JEZ3lTaGJRd3BWRzhNeE56ZldjYzBBems?oc=5",
+          "time": "7h ago",
+          "body": "Sensex, Nifty Rise 3rd Day on Asian Cues, Lower Crude Oil  Rediff MoneyWiz",
+          "category": "finance",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Sensex, Nifty Rise 3rd Day on Asian Cues, Lower Crude Oil Rediff MoneyWiz"
+            ],
+            "tldr": "Sensex, Nifty Rise 3rd Day on Asian Cues, Lower Crude Oil Rediff MoneyWiz"
+          }
+        },
+        {
+          "id": "mumbai-finance-4-1796732263440",
+          "title": "BSE Share Price - Live NSE: BSE Stock Price & Chart - Upstox",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1pTnN6TVlhQ29TZ05VSFcxRWpEeUY5TWpBNUhXTm1OYldOWGZqOUNlOWdpSDhJMFdISmdPQjcyV1FIalhzdHRYSzhMZGpVZDlGb3RjSVJPRDg3Tnhadm5r?oc=5",
+          "time": "16h ago",
+          "body": "BSE Share Price - Live NSE: BSE Stock Price & Chart  Upstox",
+          "category": "finance",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "BSE Share Price - Live NSE: BSE Stock Price & Chart  Upstox"
+            ],
+            "tldr": "BSE Share Price - Live NSE: BSE Stock Price & Chart  Upstox"
+          }
+        }
+      ],
+      "technology": [
+        {
+          "id": "mumbai-politics-10-1796732263470",
+          "title": "State seeks to ram through AAI plan - Mumbai Mirror",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZzdaS0FwaU4wR0x5bm9RY1N6cFBvN2VROENGdktiV3BiN3R4dzM5VnRPSGp5TzFScnpNLUhtckVqZUlVWWNLXzNZRFROVzRueVA1QzZpckt3Z1hZM2ltbkQ0VmlZRjdaQVJHTkpfX3dzVmxGdjJ4SG5McnEyeV93RTNfXzFSUQ?oc=5",
+          "time": "19h ago",
+          "body": "State seeks to ram through AAI plan  Mumbai Mirror",
+          "category": "technology",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "State seeks to ram through AAI plan  Mumbai Mirror"
+            ],
+            "tldr": "State seeks to ram through AAI plan  Mumbai Mirror"
+          }
+        },
+        {
+          "id": "mumbai-politics-8-1796732263362",
+          "title": "Actress suicide: Boyfriend held for ‘abetment’ - Mumbai Mirror",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYW11WlQwYUpxVkVYZ1R0ZTdLNnFFUEs5OTRmZXI2OEttRE1yZmUwUUxId2RLSzB1ZktybHdKOGNDYmVpaVlNNHdxbnRMaTR0TGtuYVZQWGNFa21CaW1DQVRyQWRuRUpyaGg2dzMweVRsU2xnTi1aTm1Id2phdDhCZmprQnRVOUpRZm5DWXUyQQ?oc=5",
+          "time": "13h ago",
+          "body": "Actress suicide: Boyfriend held for ‘abetment’  Mumbai Mirror",
+          "category": "technology",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Actress suicide: Boyfriend held for ‘abetment’ Mumbai Mirror"
+            ],
+            "tldr": "Actress suicide: Boyfriend held for ‘abetment’ Mumbai Mirror"
+          }
+        },
+        {
+          "id": "mumbai-politics-9-1796732263362",
+          "title": "The rot in Shatabdi Hospital goes beyond ward boy performing ECGs - Mumbai Mirror",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPN0kxZE5ITHBtbEplMnNZSGFsdnNWLUdGZFJlRE40emJKX0VXbkc4TURWYjB1Z2xOQy1ZczVETGFsWWdyUHFHLVU4S1lhU3g2U2lqVXZ6X0ZUbVJlbHVKektRdFRKeFYwMkR6OExVUEM0RlY1NS1BQkRrdGV6YkhjeHRHNXR5ZlN3SDhiRnY0MHlHMVAxcFkxaFlNVWZKUGJOWm1LQ1M0WkhUbFN3?oc=5",
+          "time": "14h ago",
+          "body": "The rot in Shatabdi Hospital goes beyond ward boy performing ECGs  Mumbai Mirror",
+          "category": "technology",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "The rot in Shatabdi Hospital goes beyond ward boy performing ECGs Mumbai Mirror"
+            ],
+            "tldr": "The rot in Shatabdi Hospital goes beyond ward boy performing ECGs Mumbai Mirror"
+          }
+        },
+        {
+          "id": "mumbai-politics-10-1796732263362",
+          "title": "Teen held for posting abuse content - Mumbai Mirror",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPS21NcUpqOGVwUmxuRmd3aHowLUxJQ1ZrbEEyMkl3SkVqLTZQNGpDT200V0NueTdCdTFhSE9heGpMVVJfNjVrVm5EM3ZQSHJJdTVoenZXeDB6QUZEeGRycXNYZ1d0b0VVWmxYX2I3NDMzNEQ5dXpSeVZ3YnZzV3duLVZfTWo?oc=5",
+          "time": "14h ago",
+          "body": "Teen held for posting abuse content  Mumbai Mirror",
+          "category": "technology",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Teen held for posting abuse content  Mumbai Mirror"
+            ],
+            "tldr": "Teen held for posting abuse content  Mumbai Mirror"
+          }
+        },
+        {
+          "id": "mumbai-politics-11-1796732263362",
+          "title": "construction at standstill - Mumbai Mirror",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE94VzRGWk5TbHpKQmhXeHBQMUNqWGJSVV9NVjdRVVM3bkpJRklCY0M1aGQydUpJZHVJdnBDQmYzNTY3QlVXMGwtX0hiV0Rhem5xbjRiMmNyMTh4cFRzTmsxSGVCQzNUZjZTS21Na0V4eXREX1Z2bzg4Vw?oc=5",
+          "time": "13h ago",
+          "body": "construction at standstill  Mumbai Mirror",
+          "category": "technology",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "construction at standstill  Mumbai Mirror"
+            ],
+            "tldr": "construction at standstill  Mumbai Mirror"
+          }
+        },
+        {
+          "id": "mumbai-technology-1-1796732264789",
+          "title": "EXENI Highlights Enterprise AI and Human-AI Collaboration at Bharat AI Innovation 2026 - TheWire.in",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYVdJTW52S1VBWDczYVBsQjNNWDR4UXBPSDlUUGRYMW9JY0lwYzFKMndrM294RlQyMTRRUkRMRUVTNHMwZFB2WDZXMlp3NzBxYmdpdEVBWE4tU0t1cmtxSmJOQWhzUFJ1cHFQMGk1eEFMQlIzQjB4ZnN0d3RBbExiSGE1ZnBtR3pyZUJucmQxWnVkQmNhVk90RV85QmdMTEMyQ2dETm1xVDFuamY5NUFvemNsQ3lFLWxQSC1SSEpBMWNlak3SAcgBQVVfeXFMT1BsVU9pY01ZelZrOFVVcjZLT2daZS1fZXY4WUhxcFI2RUJUTXM3SjgzSm5tbVlQQ1dlOThUTzBnaHVyckJRRmpHM19KSGpqYUJfaEFGazRCUEhQWVNneFA0bGtoVEd5YlRjemI5UUpnblpJUlZzOXVnZmg4dlN5VWVIQ0h4Tm1QSzF2MnNvZ1p6ZzE5VmF4TDExa0ZlZXFSOEdQbFlnM19zdXVWSUxHVkRFUmFzTzY1dFljNXBUM2VLUEliUXVjVTE?oc=5",
+          "time": "1h ago",
+          "body": "EXENI Highlights Enterprise AI and Human-AI Collaboration at Bharat AI Innovation 2026  TheWire.in",
+          "category": "technology",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "EXENI Highlights Enterprise AI and Human-AI Collaboration at Bharat AI Innovation 2026 TheWire.in"
+            ],
+            "tldr": "EXENI Highlights Enterprise AI and Human-AI Collaboration at Bharat AI Innovatio"
+          }
+        },
+        {
+          "id": "mumbai-technology-3-1796732264789",
+          "title": "Knya Appoints Nishit Salian as Its First Head of Technology to Strengthen Omnichannel Growth - https://hrtoday.in/",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQczBHaG5VMUstTHBrM2R4emJuSEdJMlE5ZEdHc1N5SGMzbjd2UTEwUkFnNUVWRXR6VWxBTE12ajRyWksyTllwRUhlbXFTS25vWk9Rc1JyZDRQWjVyMXBIcWIzVkFGZ3BFYU1ZalhfU1JxOXNWZ19LRVlGVXBPTTFZdXl6Z0J1SWZ4azlieEJXMTRhRmdrcl9kVHlRWm9HZmt0YzJuS3Q5WXRwcXZsNG1aV0Jn?oc=5",
+          "time": "4h ago",
+          "body": "Knya Appoints Nishit Salian as Its First Head of Technology to Strengthen Omnichannel Growth  https://hrtoday.in/",
+          "category": "technology",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Knya Appoints Nishit Salian as Its First Head of Technology to Strengthen Omnichannel Growth https://hrtoday.in/"
+            ],
+            "tldr": "Knya Appoints Nishit Salian as Its First Head of Technology to Strengthen Omnich"
+          }
+        },
+        {
+          "id": "mumbai-technology-4-1796732264789",
+          "title": "AI is like digital nuclear weapon, CIA chief warns China is catching up fast to US - India Today",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbDJpNHdFZkY2WjhmVzRya1NRV1daZUw0N2NNTF9rckhGRnpUTnVzRnAzRXk4bDkySkh2bjQzQldxTEJweFN2VDAwaUhBNHM0Z085MDBIR3l4dFQxR2dyMEJOaTJiRGEyMVYwbzF3bTRWeTN5eVpPMmhMUDdBWHcyZTNQUmtwOTNNcmZjTWV4Qkk0dEd0ZG41Q3lmcnBHaHBWdnZUbjRHN2Fmd1FRQThNUm5BX1RCTGtqR0dvODY3clJWS2gwWjNRYmNoRy1MYl9JU0tfWnFn0gHWAUFVX3lxTE9sMmk0d0VmRjZaOGZXNHJrU1FXV1plTDQ3Y01MX2tySEZGelROdXNGcDNFeThsOTJKSHZuNDNCV3FMQnB4U3ZUMDBpSEE0czRnTzkwMEhHeXh0VDFHZ3IwQk5pMmJEYTIxVjBvMXdtNFZ5M3l5Wk8yaExQN0FYdzJlM1BSa3A5M01yZmNNZXhCSTR0R3RkbjVDeWZycEdocFZ2dlRuNEc3YWZ3UVFBOE1SbkFfVEJMa2pHR284NjdyUlZLaDBaM1FiY2hHLUxiX0lTS19acWc?oc=5",
+          "time": "8h ago",
+          "body": "AI is like digital nuclear weapon, CIA chief warns China is catching up fast to US  India Today",
+          "category": "technology",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "AI is like digital nuclear weapon, CIA chief warns China is catching up fast to US India Today"
+            ],
+            "tldr": "AI is like digital nuclear weapon, CIA chief warns China is catching up fast to "
+          }
+        }
+      ],
+      "sports": [
+        {
+          "id": "mumbai-sports-2-1796732264783",
+          "title": "Auction Tracker WPL 2027: All Teams & Purse Details - Cricbuzz",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9uU1RLZ2g4VnFzSVZoSUd5UFNCeWlONG4yRFpPSXJRU1RzNW8zWjVMaW9JSERMMUNDdEViMkxfU193Tm9JQUNEbHJEM2xEbG1NYUZ2X2pxNW5SV0xYZ00xeFRiU29CeE9nU21rX0hETQ?oc=5",
+          "time": "3h ago",
+          "body": "Auction Tracker WPL 2027: All Teams & Purse Details  Cricbuzz",
+          "category": "sports",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Auction Tracker WPL 2027: All Teams & Purse Details Cricbuzz"
+            ],
+            "tldr": "Auction Tracker WPL 2027: All Teams & Purse Details Cricbuzz"
+          }
+        },
+        {
+          "id": "mumbai-sports-3-1796732264783",
+          "title": "Quinton de Kock Auction Price & Team - IPL 2026 - Cricbuzz",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5NUDVZUlFKaTZWVmRMbHVwYjNuRjREVWlkZXdlT2FBM2FlZTFYNE84X2ZtVnpVdHM1Vi1MYks5MFhZQlZjLXRrdU9pMXB4Q0ZWazgxRWpxZEJhY1pLWk5TSFl3V0RrLV9nd2M5VkRfdTY0UjdPQVpVSA?oc=5",
+          "time": "2h ago",
+          "body": "Quinton de Kock Auction Price & Team - IPL 2026  Cricbuzz",
+          "category": "sports",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Quinton de Kock Auction Price & Team - IPL 2026  Cricbuzz"
+            ],
+            "tldr": "Quinton de Kock Auction Price & Team - IPL 2026  Cricbuzz"
+          }
+        },
+        {
+          "id": "mumbai-sports-4-1796732264783",
+          "title": "Auction Tracker IPL 2026: All Teams & Purse Details - Cricbuzz",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBkc1dpeUZ0ODB1elozXzlUVGhncUFlUmFramhvOXVWV2FRSVlrOVBWM0FEUVA2bmdMUFNGbC11MU9OS2RxNklqYXRhOTNRc19DdnVLdGxIbzZTTGFkbHBxbTBNSVQ2eGpuNmY2RVJyWQ?oc=5",
+          "time": "5h ago",
+          "body": "Auction Tracker IPL 2026: All Teams & Purse Details  Cricbuzz",
+          "category": "sports",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Auction Tracker IPL 2026: All Teams & Purse Details Cricbuzz"
+            ],
+            "tldr": "Auction Tracker IPL 2026: All Teams & Purse Details Cricbuzz"
+          }
+        },
+        {
+          "id": "mumbai-sports-5-1796732264783",
+          "title": "Hardik Pandya Auction Price & Team - IPL 2026 - Cricbuzz",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ISWJ4dTVQT2N5QlJGSE0yX0hDb3Iwa2t5bjZHbFF6WVFlbWJEQlM2dnZuYW5NTDZCQndnLVVRRm9tSmhpSHVISW9ISTg1c1BhWmNGN3dMSlpyTk1PbEQ4aThrenVhMElzLWNENk0zdU1ISjZyN1ctXw?oc=5",
+          "time": "6h ago",
+          "body": "Hardik Pandya Auction Price & Team - IPL 2026  Cricbuzz",
+          "category": "sports",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Hardik Pandya Auction Price & Team - IPL 2026  Cricbuzz"
+            ],
+            "tldr": "Hardik Pandya Auction Price & Team - IPL 2026  Cricbuzz"
+          }
+        },
+        {
+          "id": "mumbai-sports-6-1796732264783",
+          "title": "Raj Bawa Auction Price & Team - IPL 2026 - Cricbuzz",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9MbC1WTEQza3ZEWkFBeGFwdEZwS1NqMWpJVlZIU0thdXltRG82b3NCMmtRMXdKTHlpN2xlaHhXU2xmbFlLY05mNzZIY3dCdkhDaE5JU1RVSVo5QkRvbkxXVXJhbEQtYlItcDlEVWlNVWpndDNuNnRRNWNn?oc=5",
+          "time": "6h ago",
+          "body": "Raj Bawa Auction Price & Team - IPL 2026  Cricbuzz",
+          "category": "sports",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Raj Bawa Auction Price & Team - IPL 2026  Cricbuzz"
+            ],
+            "tldr": "Raj Bawa Auction Price & Team - IPL 2026  Cricbuzz"
+          }
+        },
+        {
+          "id": "mumbai-sports-7-1796732264783",
+          "title": "Ryan Rickelton Auction Price & Team - IPL 2026 - Cricbuzz",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE10TWEyelNCTGQwc2QtZWpIbFJPQVkzODNVY2pxdENNdGktNGdTdXhSNjlEalJOZFk4bEo5aGVETEE5WEpNNDJMbktIeXFheW9fcmRKYlFzcHQtaXBfY2JOLS1aT2NPYTJVQVRPc05BZkl4VjVQN1VJUmNn?oc=5",
+          "time": "3h ago",
+          "body": "Ryan Rickelton Auction Price & Team - IPL 2026  Cricbuzz",
+          "category": "sports",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Ryan Rickelton Auction Price & Team - IPL 2026  Cricbuzz"
+            ],
+            "tldr": "Ryan Rickelton Auction Price & Team - IPL 2026  Cricbuzz"
+          }
+        },
+        {
+          "id": "mumbai-sports-9-1796732264783",
+          "title": "Let’s see what happens: Jaiswal responds to rumours of joining new IPL franchise - The Indian Express",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYV80WkNXb2JUbFVpM1p2TlhMRWI5elYwcWxGTWdwVFBPRVpCSjF5SGhJZEtJNnJYMlN6Q3VBOGRTLVhTczhwcGh2QmVLNEJET0kwOHV1ZUdUUlNRR1BXUzhueXk5RTZNT0VGaDVfZDRfZ3MwcFhGRC1mbTFBYlQ1dWpzNjlQbDJ4bDJuWDBXVE52cmNmT2d4Rm5UaC05Nk1LXzFUN3h2X3lyQ01CbVA00gG2AUFVX3lxTE9QN3B2ZlBoS3FnN2w0azdjbWtvZTByenhhbEcxcFZBNXNHeThvdzhsSHk4STRGaXQtRkNGTEtuNk4xQ2JULXZCWHN0ZTJTYXViQlA3R016VkR6SEpwUTA4akdCalFqNjRUWG5pbUVGN0RyUl90dFhzQnRRYUVfMExfcEFTYVd0VkNZVXgzMmN5ckxabDU1bmZUd2hFam94NHJ5QmxpNzhhVURIM3FQOERiOEhIS0RB?oc=5",
+          "time": "Just now",
+          "body": "Let’s see what happens: Jaiswal responds to rumours of joining new IPL franchise  The Indian Express",
+          "category": "sports",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Let’s see what happens: Jaiswal responds to rumours of joining new IPL franchise The Indian Express"
+            ],
+            "tldr": "Let’s see what happens: Jaiswal responds to rumours of joining new IPL franchise"
+          }
+        },
+        {
+          "id": "mumbai-sports-10-1796732264783",
+          "title": "'I'm also waiting': Yashasvi Jaiswal breaks silence on Rajasthan Royals future amid trade rumours - The Times of India",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPR1lob0stVGxjWVZIRUlUeDlLNWdKTHllUVdHeFl1YnZkdnpHd1lxNzBDX1ZzVDFyRE9GOHMyNUQwS09kUnBISUU1OWZtSE1oOFVnMUZuVE1ZRTBzcXR2eEVjdGpkZWw0N19zVWxjU0xWZlRaWGhzWTg0dEVGbXQ4U0ZGTXRwVEVCb2tFRk55VjhsdEdQV3U5d0pwM2JpcG5zZURKY1hrSFZnMXM1V2Y1cHl4aGFZLXVQdkh0b3dhYjdIVDRMY184OUVKS1hNc0syV3RmdW1YNkNLN0pzUWlHSnpUYXFqOUZJbGx1YTBpcjEtc1R2b1hUS3d4Yk5QeWF6UGFRemlzZkxaZW1HdC11c9IBlgJBVV95cUxNN1ZPb29UMTNnTFMwd2RkTUZaUnN0MXhiTmtCTGFiNExKVHdzZjN4aW1qaW1YRENlTXZWUFBBVUlhN3J2b1hYNUhaajB1SmlhdWFHMFM1NVRabUpXMGhfX29jRzJGTG5rMDd6eXpWTHJDQlJodkNYakYyaXFRWnpGb29feFlDWDZJNjBMb05fbG5MYzlZUkh6bk5UVE1VeUdnT2hkQU1ybE93dW85T3p3cERKUGRPNzJwRGkxT1RNdjA5Y0tXNXNscWVsb2duRk1MeU43RlY5NmVJUkxTbU04VmdwekJkbG5hbWRiRUZoSnhXY29IMk9qSTZnSDA4UFhxdDlEQURhMEVNeHBScmxCMTNadVJyQQ?oc=5",
+          "time": "Just now",
+          "body": "'I'm also waiting': Yashasvi Jaiswal breaks silence on Rajasthan Royals future amid trade rumours  The Times of India",
+          "category": "sports",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "'I'm also waiting': Yashasvi Jaiswal breaks silence on Rajasthan Royals future amid trade rumours The Times of India"
+            ],
+            "tldr": "'I'm also waiting': Yashasvi Jaiswal breaks silence on Rajasthan Royals future a"
+          }
+        }
+      ],
+      "city": [
+        {
+          "id": "mumbai-city-0-1796732266010",
+          "title": "Mumbai’s infrastructure push to drive housing growth, say developers, root for green urban upgrades - The Times of India",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQVVV4c1FKdG5oQnlOc0ctWXZNU3dXaVNRcW9yMlV3R213RG1Ua1N2S2UyNnpWME1YQ2pJTHJYU3JsTlZIQzRVMXQyZUFYQmZTTWJ4cGhmV3I4ODF6eThobVpkaEdDenNQUGdqTGNqUm5zNDgyX1BQODVkZTZES1JrelloWU92MFg1UkhTdmZtSndHdDd0VnZjb1FZNU9lN2MxZTl2NmpQMDFkMzYxcjFKVHdWM1poR0NzV2lxUVgxLTh5RTN6amEwOV9FaEFPMGVSeU5JZHJQZ3B0MHNKVGRUVXZRWlZ6c2VXQ0puOU5kdVo2N29BTUNsa2V1bXY0enfSAYQCQVVfeXFMT3lGQUNOS3FLQVpkZ2RoVENPRkg2U2Z1ZlBHWHZ5NzFsbnJIOGZDdXpZNTkyZmMzSThDR1RMSm1ZSEJaS1N6a0xSODlfMFZQMmxaaWFHLVBuWUtLVWptVWdpRmIyLTQ1TlJ5X2JHcVFwdnJIQ2VvWDZSNFl6aUdIbFdaYlBwcEV4QUc1bzNOWjg2TVJheVpPZ2F2VnNxemYtTTlRZklHaHAzTkRWM29LYUdhcHVfTF84eEc4X3U5LVlJOHFpOFRYQkRia0k4elg2ckVUa1RHSE16b1FPWlE4V21QUHVRZGxUMWpNYlZhbm8wN1ZvdnFyVFZZdkFwQVUwOG5MOUI?oc=5",
+          "time": "17h ago",
+          "body": "Mumbai’s infrastructure push to drive housing growth, say developers, root for green urban upgrades  The Times of India",
+          "category": "city",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Mumbai’s infrastructure push to drive housing growth, say developers, root for green urban upgrades The Times of India"
+            ],
+            "tldr": "Mumbai’s infrastructure push to drive housing growth, say developers, root for g"
+          }
+        },
+        {
+          "id": "mumbai-city-1-1796732266011",
+          "title": "Bhandup, Kanjurmarg Residents Struggle With Traffic Congestion And Poor Pedestrian Access Amid Nearly 8 Years - Free Press Journal",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOWmVMTEE0WkRiLXNCdmktdEtqMkNFN1g0UnJXaG1YaEwtZ05aa3ByUDlRNmIzQkg1bGZ6MDYtUzQ3MDFITXRhWWtsWm56dVdwd1AwcTBaclV0MjBGTEFKUXpBUFptSnRkbUdNN3I2Sk05ajUtaWVtclBGamhZdUpESGFlbWhlXzA1TlN1T1FFUTE0a0YyRnZlZHA0dTlRaVpYZUhVOVV2X2ZpTzBGU1piODhYcVM3d3dOV2hFU1VKb3FmRHpfdEpTOWUxcng1ekR6ZmZZT3FaQWxZVWZiYkJZci1LV0drYUotSjhONGZKa09hcTFmSHFaYzlUYmdNcERKRnpCSjlVRdIBjAJBVV95cUxQRXJuSUZFVzk1Z2xPVmdPaTZocExiQ1Z5MG5JLXRUd1BZOUN4b3cydDkzdGItQ1VlUUxoUkQ5eFA4NlpUV3hVMWZTOUp1bVdHZjhNdWJmMDVzN2RkT0dPWU03YjZtZm9jeGNPYzdVRHA2akxvdHVTZjRTcTRnRzFCUlFjOFZ1Y1d6cDRzZ2hDUm5FeUMyNnY0dlRMV01tRnVrYTBsT0MwWUJyZ3hmSkhBYmlOSkdVTVZHbVR0aVQxa2xibVJvM1RETHJhRzRvUVJlMjhUTUN0aU96UkpSUE1JUjRNTW5jSUpRVmozVkt0aFdzZnpDZWt6aU53eFZ4Z3llbFppc1o2czJNSVdX?oc=5",
+          "time": "16h ago",
+          "body": "Bhandup, Kanjurmarg Residents Struggle With Traffic Congestion And Poor Pedestrian Access Amid Nearly 8 Years  Free Press Journal",
+          "category": "city",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Bhandup, Kanjurmarg Residents Struggle With Traffic Congestion And Poor Pedestrian Access Amid Nearly 8 Years Free Press Journal"
+            ],
+            "tldr": "Bhandup, Kanjurmarg Residents Struggle With Traffic Congestion And Poor Pedestri"
+          }
+        },
+        {
+          "id": "mumbai-general-1-1796732266210",
+          "title": "'I expected to miss the money more': Indian returns home after 7 years in Bay Area, says life in US came with constant visa anxiety",
+          "source": "Times of India",
+          "sourceUrl": "",
+          "time": "1d ago",
+          "body": "'I expected to miss the money more': Indian returns home after 7 years in Bay Area, says life in US came with constant visa anxiety. [object Object]",
+          "category": "city",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "'I expected to miss the money more': Indian returns home after 7 years in Bay Area, says life in US came with constant visa anxiety. [object Object]"
+            ],
+            "tldr": "'I expected to miss the money more': Indian returns home after 7 years in Bay Ar"
+          }
+        },
+        {
+          "id": "mumbai-general-2-1796732266210",
+          "title": "In 2021, Indian-origin businessman Amit Patel was shot dead in Georgia. Five years later, FBI raises the reward to $25,000 for any information leading to arrest of two suspects who remain unidentified to date",
+          "source": "Times of India",
+          "sourceUrl": "",
+          "time": "1d ago",
+          "body": "In 2021, Indian-origin businessman Amit Patel was shot dead in Georgia. Five years later, FBI raises the reward to $25,000 for any information leading to arrest of two suspects who remain unidentified to date. [object Object]",
+          "category": "city",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "In 2021, Indian-origin businessman Amit Patel was shot dead in Georgia.",
+              "Five years later, FBI raises the reward to $25,000 for any information leading to arrest of two suspects who remain unidentified to date. [object Object]"
+            ],
+            "tldr": "In 2021, Indian-origin businessman Amit Patel was shot dead in Georgia."
+          }
+        },
+        {
+          "id": "mumbai-general-3-1796732266211",
+          "title": "30-year-old Indian man in Tennessee still missing after abandoned car found; No update on Hari Karasani, Sreeja Reddy Koya",
+          "source": "Times of India",
+          "sourceUrl": "",
+          "time": "1d ago",
+          "body": "30-year-old Indian man in Tennessee still missing after abandoned car found; No update on Hari Karasani, Sreeja Reddy Koya. [object Object]",
+          "category": "city",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "30-year-old Indian man in Tennessee still missing after abandoned car found; No update on Hari Karasani, Sreeja Reddy Koya. [object Object]"
+            ],
+            "tldr": "30-year-old Indian man in Tennessee still missing after abandoned car found; No "
+          }
+        },
+        {
+          "id": "mumbai-general-4-1796732266211",
+          "title": "Amsterdam or India? H-1B Redditor with $1.5M in savings says company in US gave two options to relocate. Social media users warn about weather, loneliness, language",
+          "source": "Times of India",
+          "sourceUrl": "",
+          "time": "2d ago",
+          "body": "Amsterdam or India? H-1B Redditor with $1.5M in savings says company in US gave two options to relocate. Social media users warn about weather, loneliness, language. [object Object]",
+          "category": "city",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "H-1B Redditor with $1.5M in savings says company in US gave two options to relocate.",
+              "Social media users warn about weather, loneliness, language. [object Object]"
+            ],
+            "tldr": "H-1B Redditor with $1.5M in savings says company in US gave two options to reloc"
+          }
+        },
+        {
+          "id": "mumbai-general-7-1796732266211",
+          "title": "Body representing Indian doctors in UK launches legal proceedings against UK govt",
+          "source": "Times of India",
+          "sourceUrl": "",
+          "time": "3d ago",
+          "body": "BAPIO Foundation has initiated legal proceedings against UK health authorities regarding new training regulations. These regulations prioritize British citizens and those with indefinite leave to remain for medical specialty training. The new rules reportedly disadvantage international medical graduates and ethnic minority doctors working in the NHS. BAPIO argues that NHS experience should be valued equally to citizenship status in training applications.",
+          "category": "city",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "BAPIO Foundation has initiated legal proceedings against UK health authorities regarding new training regulations.",
+              "The new rules reportedly disadvantage international medical graduates and ethnic minority doctors working in the NHS.",
+              "BAPIO argues that NHS experience should be valued equally to citizenship status in training applications."
+            ],
+            "tldr": "BAPIO Foundation has initiated legal proceedings against UK health authorities regarding new…"
+          }
+        },
+        {
+          "id": "mumbai-general-8-1796732266211",
+          "title": "Indian-origin man charged with murder of Uber driver Mohamed Yusuf in US released on $1.6 million bail",
+          "source": "Times of India",
+          "sourceUrl": "",
+          "time": "3d ago",
+          "body": "Indian-origin man charged with murder of Uber driver Mohamed Yusuf in US released on $1.6 million bail. [object Object]",
+          "category": "city",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Indian-origin man charged with murder of Uber driver Mohamed Yusuf in US released on $1.6 million bail. [object Object]"
+            ],
+            "tldr": "Indian-origin man charged with murder of Uber driver Mohamed Yusuf in US release"
+          }
+        }
+      ]
+    },
+    "aurangabad": {
+      "city": [
+        {
+          "id": "aurangabad-city-0-1796732267549",
+          "title": "Silver Rate Today in Aurangabad (08 Dec 2026) - Kotak Neo",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5jS1Z3VGhsdEcwSW4tQWIwanc2clp0SkZIRjB3NV9xSGRDS2FCVmhraXVhbk1nUXc3VDNydW51Q3ZQeDBVRTZ5OWdiU1NMeERpTkpFaXBoSEo3SXdKUEpOZ0ZuaU9OMzZ3WTFxZ2JUOWo5MmdvRTdtWGxn?oc=5",
+          "time": "4h ago",
+          "body": "Silver Rate Today in Aurangabad (08 Dec 2026)  Kotak Neo",
+          "category": "city",
+          "city": "aurangabad",
+          "summary": {
+            "bullets": [
+              "Silver Rate Today in Aurangabad (08 Dec 2026)  Kotak Neo"
+            ],
+            "tldr": "Silver Rate Today in Aurangabad (08 Dec 2026)  Kotak Neo"
+          }
+        },
+        {
+          "id": "aurangabad-city-1-1796732267549",
+          "title": "Maharashtra woman kills nephew by stabbing him 30 times in 69 seconds as two uncles watch; one films atta - The Times of India",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxObFprZXFucVF4b3RKaHVrV3MxbUl0YzB1ZGk0cEpGSUk5aURBb2VPMG9OaWRCMlVWeGJlRThLMnI3cmpiWWI5TDlYQ19WSXRVckRCN2RNemppRjZPM0FRSWNhQ0pRSy1ZOWNvazBWRWpLdm5udW9uMGRFVHRET1VuNG9NY2JFdC1Gdl9OLWFpdUoyZGZNcHNabW03QlA0YXZhWHplUVdCZUJ5Q05NaXlyMExPbnpobVFPOTIyUDBoUEQzOHNLSXdOV2FaTTZ4dTZEVEFjUEN3MmdlRERfZWQxUGhDVC1XcHFETEpfempWVTBJQVhISzQ2bHlEbjNCdU5sbUljeFl5eFFYenZudEZRZTBtd1hOcXFUUGFVTmlWV05aZXJBVk9jNldpVWdMZW1lS0dndHkyUFpnN0HSAcACQVVfeXFMTm1aYkxDRWdEN0R1djlvc3lxMlp5Z211bnY5aGRrLTkyeVl4c1dHNklDbDU5Mm53M1BFeXNYc19lQkRNYTc0ZzA2dVUzWGFRdVFOZWxaNW9MMWxDaENuNlBMNGxmdE9LV1JDdmlhZElmY2pGTjhUWXlQLVdlM3Zsdmp3RjZQUkZtNEdIeWJSVzB0U0hsNVcwVWwwOVM3ZzhtdkNrVEk2Q2I5NkxpME1KZERhNWNkZkxmdUM2ZWV3M05xYlE3cGxsQUtnUnpYQUM3LURHUDR4ZTZGUmFpdjhLU2k2RW5NVlJnbjVlZ242N2dqWklUeGhBdVJIQ2lYMHB0dGt5NEt4dVhkMkh1OGVzcDVfQjJGbDlIekFHNjFHTUxNQm5pSmM3WXYxYzBROE5nTGFqNlBOM0VfT0RiQ1ItOFE?oc=5",
+          "time": "9h ago",
+          "body": "Maharashtra woman kills nephew by stabbing him 30 times in 69 seconds as two uncles watch; one films atta  The Times of India",
+          "category": "city",
+          "city": "aurangabad",
+          "summary": {
+            "bullets": [
+              "Maharashtra woman kills nephew by stabbing him 30 times in 69 seconds as two uncles watch; one films atta The Times of India"
+            ],
+            "tldr": "Maharashtra woman kills nephew by stabbing him 30 times in 69 seconds as two unc"
+          }
+        },
+        {
+          "id": "aurangabad-city-2-1796732267550",
+          "title": "Peaceful Protests Across Maharashtra Mark 34th Anniversary of Babri Masjid Demolition - Clarion India",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQU1prUTZUcmg2SlZSU2FnelFwZVROQ2YyRkFmX1ZhVG1yaUpEWXA5d0Z2c3RJbWZuV3FMR1IwMERqUWtiWk5Ldk1mRnRSeXFvOUFiXzlMYTFvdjRZMS0tLTBxaWp4MTZhNmdzSTdvV252b19rYTN5aGs4QkpCX1lXWUxFak5nUkNBTmpxWVlqRERBOHBLVzIteVd0RXN3alVZd0U3U1hzYlJKZWpzNGJRQg?oc=5",
+          "time": "3h ago",
+          "body": "Peaceful Protests Across Maharashtra Mark 34th Anniversary of Babri Masjid Demolition  Clarion India",
+          "category": "city",
+          "city": "aurangabad",
+          "summary": {
+            "bullets": [
+              "Peaceful Protests Across Maharashtra Mark 34th Anniversary of Babri Masjid Demolition Clarion India"
+            ],
+            "tldr": "Peaceful Protests Across Maharashtra Mark 34th Anniversary of Babri Masjid Demol"
+          }
+        },
+        {
+          "id": "aurangabad-city-3-1796732267550",
+          "title": "Missing E-Way Bill Could Not Justify Seizure of January 2018 Consignment: Allahabad HC - TaxGuru",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZU93N2xUdlZaM1BsalBwMnFoZHRpVnhUTjRxUWFDcTBWLWg3OEV2YV9IdEZreUxQMmZRV1N3UmZtT0pldWtUdUNXOG5iN2d4Q0szQk0tc3Y1QnBvUnhNbHoyVFJ0aUxqUDNpV0d1U0ZhNjZqVnZ2SEdrY1RSVTQ3czk1U2ViNHBFWlV4MU8xYi1nQkc0UXd6NEpNeGZzWkNDWDVGZ0xrM2hDSFVQZGNlVENobVdfeE0?oc=5",
+          "time": "17h ago",
+          "body": "Missing E-Way Bill Could Not Justify Seizure of January 2018 Consignment: Allahabad HC  TaxGuru",
+          "category": "finance",
+          "city": "aurangabad",
+          "summary": {
+            "bullets": [
+              "Missing E-Way Bill Could Not Justify Seizure of January 2018 Consignment: Allahabad HC TaxGuru"
+            ],
+            "tldr": "Missing E-Way Bill Could Not Justify Seizure of January 2018 Consignment: Allaha"
+          }
+        },
+        {
+          "id": "aurangabad-city-4-1796732267550",
+          "title": "​HC flags ‘communication gap’ between civic body, contractor over 45,000 water connections - The Times of India",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOdWpPaDh0RC1zRDNIQ3JRdXRVRWZKUkZVQ0I2YnMwLVB6TjVaREpoeDV0SnZyazROUzh2NURvYnhDekRuMGxTdklDZmV6OE9zbHBaV0hXczZZUWdKdmpNWEQ1WTNIZEFEMzI4WnBJRTNJVHBxczJGY2hqUjI2UHc2X2VDZjFWbDYyNW1HYVZwY0J3VkZwcnlCVTVmOGRHTnRRbkRfdnRPUHRncVdlbGtsRUxKTzJJMGNteVpHS2Y3c2w5ZUJqZnFVOVpQNnNfTGs0WDFmOGNEQmlkNDRTUkJ6ZnBZTEdHT1REeURuS2ZacUxCN0p4akHSAfsBQVVfeXFMTXhsTnRXWDNpX3VuekZpOUpwdk4yOE9TMTZtdDZ4UER0cG1RNzJockNWQzNEblVNeG9zTjFOaG05cE1LZXFzODQ0NDZ0dEtKSlM5YjFBU2hzVU1BTWVyUE1nSEtrMTFoZDJrMkR4VFBRSWxjMTdmVFRxdl9xdXYxZDk0d3Y2dl9JTTAzc3RubVFZR1hZY2QxWXdtaGR0clRGbG9ZRDU1azR2NmpUT2NlMERkY3NsR2lFaWxTZXkxOWFucTVNMnNDekN5QUtqbWkzZjhsbVNWczRMZ1MxMjZHb19xVVBQR2h2ZmZ5VlJkQ0VBY2J5Q3pYMTBZdkk?oc=5",
+          "time": "7h ago",
+          "body": "​HC flags ‘communication gap’ between civic body, contractor over 45,000 water connections  The Times of India",
+          "category": "city",
+          "city": "aurangabad",
+          "summary": {
+            "bullets": [
+              "​HC flags ‘communication gap’ between civic body, contractor over 45,000 water connections The Times of India"
+            ],
+            "tldr": "​HC flags ‘communication gap’ between civic body, contractor over 45,000 water c"
+          }
+        },
+        {
+          "id": "aurangabad-city-5-1796732267550",
+          "title": "High Court of Bombay Quashes Notification and Order for Non-Compliance with Section 4 of Maharashtra Land Revenue Code, 1966 — Failure to Publish Notification in Official Gazette and Afford Hearing Before Resumption of Land Allotted to Backward Clas - Lawtext",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE92QklsQmRjQXVWYUJiTHdHTlpUQW9jV0RtTlNJQVRMaWt3TG5La1N3YzQzZi1LbThiMmNCU2lPYlR5NmtzS0UzVHdtNkF3MWhWVkNCczdqZXRoYlVkY1pRQ0hIUTNHUQ?oc=5",
+          "time": "15h ago",
+          "body": "High Court of Bombay Quashes Notification and Order for Non-Compliance with Section 4 of Maharashtra Land Revenue Code, 1966 — Failure to Publish Notification in Official Gazette and Afford Hearing Before Resumption of Land Allotted to Backward Clas  Lawtext",
+          "category": "finance",
+          "city": "aurangabad",
+          "summary": {
+            "bullets": [
+              "High Court of Bombay Quashes Notification and Order for Non-Compliance with Section 4 of Maharashtra Land Revenue Code, 1966 — Failure to Publish Notification in Official Gazette and Afford Hearing Before Resumption of Land Allotted to Backward Clas Lawtext"
+            ],
+            "tldr": "High Court of Bombay Quashes Notification and Order for Non-Compliance with Sect"
+          }
+        },
+        {
+          "id": "aurangabad-city-6-1796732267550",
+          "title": "HC upholds MCOCA charges against Karad in Massajog sarpanch murder case - The Times of India",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPdlI4ZmpJN1FSY0E4NTlTeEtibGVZQ2VKbmlLdzZsRFl5eWN1blRwLXlmXzdwbmZyYXQzYXFnb2RTYmFOQy1IckFwY3RXb3lsY0xfMHB6aUdfYjR4WEpoNHFudU4yOVJBRll3azY4a2FtWGFtLVNsTUh0M2RCTVdNblF3ajF3NDNobnpKa1pUVUJwVzdkRVI5dDBxS1JJMXRtWnBUNnN6My1jd1BKTGNGcUFwWHR1VXd2YnNKQzEtM3RuZm1INnRteHZtN0toWUFFQkQ1VlRHX1ZxVVhJb252LW83YThmby1G0gHoAUFVX3lxTE92Ujhmakk3UVJjQTg1OVN4S2JsZVlDZUpuaUt3NmxEWXl5Y3VuVHAteWZfN3BuZnJhdDNhcWdvZFNiYU5DLUhyQXBjdFdveWxjTF8wcHppR19iNHhYSmg0cW51TjI5UkFGWXdrNjhrYW1YYW0tU2xNSHQzZEJNV01uUXdqMXc0M2huekprWlRVQnBXN2RFUjl0MHFLUkkxdG1acFQ2c3ozLWN3UEpMY0ZxQXBYdHVVd3Zic0pDMS0zdG5mbUg2dG14dm03S2hZQUVCRDVWVEdfVnFVWElvbnYtbzdhOGZvLUY?oc=5",
+          "time": "15h ago",
+          "body": "HC upholds MCOCA charges against Karad in Massajog sarpanch murder case  The Times of India",
+          "category": "city",
+          "city": "aurangabad",
+          "summary": {
+            "bullets": [
+              "HC upholds MCOCA charges against Karad in Massajog sarpanch murder case The Times of India"
+            ],
+            "tldr": "HC upholds MCOCA charges against Karad in Massajog sarpanch murder case The Time"
+          }
+        },
+        {
+          "id": "aurangabad-city-7-1796732267550",
+          "title": "Wockhardt share price: Why the stock fell over 4% on December 8 - Upstox",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOemkwQnBKelE1aTlZR0d6X2JpdHFvd0VoNmM3SUtpNUk5U3JKRjZSV1UwMldSZnlnYmk5OEpZS1NJMURPanlOQXZPbC14NmU5am92c2pPWVdqTXAtY2s1cUkteHEyQm56UkVVcHN3VEVEcmZlNzVpSU8wLW9ITGtuc01nNjdjUk94S21OazFaZ0daYXBVMjR0SFNWYnRYMGlYelpMbEJRYTVwQURVcXdJckZIUV9VckdVVEQtbw?oc=5",
+          "time": "5h ago",
+          "body": "Wockhardt share price: Why the stock fell over 4% on December 8  Upstox",
+          "category": "finance",
+          "city": "aurangabad",
+          "summary": {
+            "bullets": [
+              "Wockhardt share price: Why the stock fell over 4% on December 8 Upstox"
+            ],
+            "tldr": "Wockhardt share price: Why the stock fell over 4% on December 8 Upstox"
+          }
+        }
+      ]
+    }
+  }
+}
