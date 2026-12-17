@@ -1,0 +1,800 @@
+{
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T07:42:16.126Z",
+  "cities": {
+    "mumbai": {
+      "politics": [
+        {
+          "id": "mumbai-politics-1-1797493330628",
+          "title": "Nagpur protest: Rohit Pawar slams govt's Rs 56,000 crore package during Vidhan Bhavan protest - The Economic Times",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNM1ZPS1hqVnZ0Sk1rUEkyalR3SjhQbmJOVFVBZ1JMQUZZSk5maDRHNE5qNzVSNXZVMXp0cU0xN2JvZFdtN3FTdVpsSFBGdjR2WGRFei1OTzVtZkN5NG90cWZKNF82ZGwzU2dWdEk1UjFUTkNpeHNFdHRuSkJIQm5fMFk5M25OaFZpUnJDNlVDSUpELVgxdjFZVW9GUExfNU9ESDM4cU1UTW9iSGVzYjB3U2JhMDYzd1ZBWEJMMUdYTGNxdFRoOWNoMkdfNlZJTWtGY2JwMkNVVFY3Vl83VUNWN19rRzFReVRZX292SlhERzFfSDVIU01hb3gyMTVmdXl2Yy1NbC02ZVhJd9IBjwJBVV95cUxNTy1jVXNpREo3Q3FFR0I0bmhqQ19aTWlROU91X1g4bUV1Wm5BUHhna3lLdXdCQ2dBN2hkdVJBUnc1cDM2YVVBWEpXNnN4UHJYOUxBSDlPOEZnOTYzQ05oMkFkWVhwNHJ2UlUxZVh6dXM4MlVNRmNRSmRfblVYRVpUOTJrOWR3R1BSdU1JWFV1NkRIOGtVRkRSTk5CVnptVFRJd1Z3V3lZS210bk8ydkhEQTlvOFI1N1JEWUJTTXRLb1N0Vk1sWURWMUNiYlB6dmVUV1ZkSjJuNVZZbWFuZVJDa0pqRWE0WllTdWM3MHVIWGxlX0NWekR5MXppZEhoM3JoMkxMMjhMSUVTTUVBVktj?oc=5",
+          "time": "3h ago",
+          "body": "Nagpur protest: Rohit Pawar slams govt's Rs 56,000 crore package during Vidhan Bhavan protest  The Economic Times",
+          "category": "politics",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Nagpur protest: Rohit Pawar slams govt's Rs 56,000 crore package during Vidhan Bhavan protest The Economic Times"
+            ],
+            "tldr": "Nagpur protest: Rohit Pawar slams govt's Rs 56,000 crore package during Vidhan B"
+          }
+        },
+        {
+          "id": "mumbai-politics-2-1797493330628",
+          "title": "\"Complete failure of government\": Congress' Prithviraj Chavan, AIMIM's Waris Pathan and more condemn Ektaa Kapoor firing incident - ANI News",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQOEk0MXg4MmhIUXBNWGNyZUEzbXBCVEhVVzJDaTJsVXliMmZ1SmJXdkRkQ0drLW9VTFVKS184azlMOUhsblFacTc1cnZHeVJ4N3NZZHRaaElaakZ5S01XLUlodVdpZmR0eW13MFVNWU5xbjlZREhGTldYdXpvOEh1RFVpQnh2SlV2Wl9yN3hnWUhXQ09rcVVHblBsOXMtQm9fSnFMdkpXQ1BIeHRCRmF3VnNweUZ3dlVIa0FEWmFFNFJJVm9TeDNsNG1aMHpVNFB3Zk1FVnJFWW5Nb2dFc0ZHLWlGUDNiSG1xUEl1SjVIOHc1VUdWcE1ZTWdjemhYbEw3SGdmWlhxM0h5YnRVTzVLM2Rpa0t3ZUs1?oc=5",
+          "time": "15h ago",
+          "body": "\"Complete failure of government\": Congress' Prithviraj Chavan, AIMIM's Waris Pathan and more condemn Ektaa Kapoor firing incident  ANI News",
+          "category": "politics",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "\"Complete failure of government\": Congress' Prithviraj Chavan, AIMIM's Waris Pathan and more condemn Ektaa Kapoor firing incident ANI News"
+            ],
+            "tldr": "\"Complete failure of government\": Congress' Prithviraj Chavan, AIMIM's Waris Pat"
+          }
+        },
+        {
+          "id": "mumbai-politics-4-1797493330629",
+          "title": "Maharashtra farmers wait over 100 years for return of their lands, but Sule’s relative gets 1200 acres on lease - The Indian Express",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNaGw0Q25JYXY3OFVxS2tRZHlzd09fekdVM3pMT0NMNjNWM0phYnh4eHlUTVRMMGN4NGl6aU9uTlpxTGJ6RHg3TEtMaGdpT2VuNkNLMkFoUW1LMVZMT2pKdXhMOUg5TGo5RTBqRXJ6bGswdm10MDZmT0toWVRsWmlNLW1DTnUybUc2emg4OG96a1RzUjhMb3h3cVpoMXRITm9HbmZTNWY2LWZIdHpvOHgzU21VeWpZSWtrcDBDa1NqTjhabHPSAcoBQVVfeXFMTlN6OHVfSTFjc04xWWUwRXBJMm1TNlJ4SHhaeVZwVTNpMkJVVXFPV3E1S2QzR0ZWOFFoX1lubDBoMzRNY3ozVmNHeElTQS10Qmptek5ORnN5a3FUWHBGREFQd21jOFNnTVdSc3d4aElvb2FZVHdxQXFOd3ZfQ3ItTDJYZWJWb1VpQzU3TnNMUzhJQ0FVTVZLaUJ6QzVlbWVIbUoxZEhaajlkX2wtVVFLdGg1UnRmQTgxYURxck1rNVFCNWNIQWV2VWZWUQ?oc=5",
+          "time": "1h ago",
+          "body": "Maharashtra farmers wait over 100 years for return of their lands, but Sule’s relative gets 1200 acres on lease  The Indian Express",
+          "category": "politics",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Maharashtra farmers wait over 100 years for return of their lands, but Sule’s relative gets 1200 acres on lease The Indian Express"
+            ],
+            "tldr": "Maharashtra farmers wait over 100 years for return of their lands, but Sule’s re"
+          }
+        },
+        {
+          "id": "mumbai-politics-5-1797493330629",
+          "title": "Balaji Telefilms firing: Oppn corners Maharashtra govt over law and order; Assembly adjourned twice - ThePrint",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZzhSOVpYVnl5U19aNHBzRHlPNnp5N0ZGUUg1XzA0cF9LTE5Wc3lIcDRZM0lVM1lHVS1wX2Q5THB4alI5R3Z1MmRtTzEzZ1ZydHgtZE1HOGFYdUtyN1NFLVR6S1p1TXcwUGtRRWUxTVNxaGNyZzZ2UDllMDNlaDlId3RuMmU0NVgtNUtOUnhLclJBLV9sNEhSelVWYmVFcUM0MzJDUlYwTy1renktb0xsczhqSGppU0F4RGNiSEpIWU5ZQ3c2QWxCQWVScnrSAdIBQVVfeXFMTm1xaENPMG5tRzk3Tk1tVDlsRzVSYVhCR3VRR2VYbUpaYmlMSzktY3pkUDJDREhreUpia003WXBVeno3VGhER2gxTlljRm5iNFJhWko4VFhlN3Zxc1lKTzJlaG02ZXlKbzlqSkhHMGI4eXhwT2F1STVQdGd2XzBLelA5ZndzNHNDYUVQZTljQlZDelh3MnRTYno4eGtORkloWGxzN0hSSGhGN0ctSy1Xc0ZMXzdIQUZFMXdoZE9md2h6dEJpdTMwZEljMGs0Si1OcFN3?oc=5",
+          "time": "23h ago",
+          "body": "Balaji Telefilms firing: Oppn corners Maharashtra govt over law and order; Assembly adjourned twice  ThePrint",
+          "category": "politics",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Balaji Telefilms firing: Oppn corners Maharashtra govt over law and order; Assembly adjourned twice ThePrint"
+            ],
+            "tldr": "Balaji Telefilms firing: Oppn corners Maharashtra govt over law and order; Assem"
+          }
+        },
+        {
+          "id": "mumbai-politics-6-1797493330629",
+          "title": "IN PHOTOS: Balasaheb Thackeray’s pic torn during Shinde Sena protest, sparks political row - Mid-Day",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNTHU3NWpMTFlWQ0c2Vlk2M2lPZUhiZGxIbHUyTkxSUjN6UVkwbzZtakRTYVBlRFY1Z0J6dE9SRXUyTk9zOVM1a2NROG4zdVdoX29QSGdoZldZVEN0djljeXZ0MzlhOXEyZWNCeTBxY0J4M21JTFVBazFiWUMxczBqZEhCaWx2T3ZhVlZ5WV80SXNiWlBUODNSbHZUWHhQZFRib0tadGpkb1RnY2RfVUFmbWk1SzIyQmZvQnpOT3B5akNUY2VQWDZET2kyZWZIZlJEZGVDYWxXdElsM3VaZDNNaE93Rzc1cHpXOEl5bWtfWV91TnVKZVR3WjRlVkZvM3BubHc?oc=5",
+          "time": "20h ago",
+          "body": "IN PHOTOS: Balasaheb Thackeray’s pic torn during Shinde Sena protest, sparks political row  Mid-Day",
+          "category": "politics",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "IN PHOTOS: Balasaheb Thackeray’s pic torn during Shinde Sena protest, sparks political row Mid-Day"
+            ],
+            "tldr": "IN PHOTOS: Balasaheb Thackeray’s pic torn during Shinde Sena protest, sparks pol"
+          }
+        },
+        {
+          "id": "mumbai-politics-7-1797493330629",
+          "title": "Abhijeet Dipke questioned by Mumbai police over Oct 2 protest; slams Fadnavis govt on farmers' issues - Deccan Herald",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOSXBtdGJKcmVxc3R1MlRHZjlYQUhRck1OdUN6UkpCUXJTbUkxaG1vRTFPemNBdktjT09rdWVZeW9kY29fWEJWUzV2d3JsR2NiWDI4XzRRblo1VzZUU3VqcGx6RVhLakJTdjlmamU2bDUyLXVzenBqckJudl93dG5BVzdWMHRRcTVOdWppTEFvN0JvMGZ6b1Bzb3pRRno4VVB3MmR5OE9iUGZ4d2hVSk5JX1lUaWZXS1FlUHI3UUNGWG5xcFNjRGx1TlRoTXZ3STZMT2MyR2h4MjJtRWFCOWFIVzg4ZFRJbEhGdnc?oc=5",
+          "time": "22h ago",
+          "body": "Abhijeet Dipke questioned by Mumbai police over Oct 2 protest; slams Fadnavis govt on farmers' issues  Deccan Herald",
+          "category": "politics",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Abhijeet Dipke questioned by Mumbai police over Oct 2 protest; slams Fadnavis govt on farmers' issues Deccan Herald"
+            ],
+            "tldr": "Abhijeet Dipke questioned by Mumbai police over Oct 2 protest; slams Fadnavis go"
+          }
+        },
+        {
+          "id": "mumbai-politics-8-1797493330629",
+          "title": "'Help Farmers, Not Trouble Dissenters': CJP Founder Abhijeet Dipke Questions Maharashtra Government - The Logical Indian",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0zYWw2RkppZ0RHWG1EQ0NLU3NxZ2lIM0hOSldxY3pzUFV4ODA4ZF9OTl9TN1p6TXV2MkNkNWtJQkx1aVFwNWIxTlJDaC1kT1Rtd2p2VUVYSGZaY1NWOFBUcWRKbkJTbzBDMUZjQTl3?oc=5",
+          "time": "18h ago",
+          "body": "'Help Farmers, Not Trouble Dissenters': CJP Founder Abhijeet Dipke Questions Maharashtra Government  The Logical Indian",
+          "category": "politics",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "'Help Farmers, Not Trouble Dissenters': CJP Founder Abhijeet Dipke Questions Maharashtra Government The Logical Indian"
+            ],
+            "tldr": "'Help Farmers, Not Trouble Dissenters': CJP Founder Abhijeet Dipke Questions Mah"
+          }
+        },
+        {
+          "id": "mumbai-politics-9-1797493330629",
+          "title": "\"Use administration to help farmers, not trouble dissenters\": CJP's Abhijeet Dipke - ANI News",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeGFmTGdBMm84cF9XNUN0VEJ4eGVLcnRQQ0k1OHAySUpucUFwc2xyZGV6aGhWMmU3Tkd4elM4QjE5UUdBX2I5U3ZpdnQ0M2w1N01fSkJGdzhBbWJwNGtXUFdZZFplU2JkZ0tHSGVUc0s5RjZLOE9tTE5LODFQNGRiOXZhWVpmY0JHOTVOVm5iZDcyc3dwNW44eUk4YnNkMnB2VWJwQkg1MWNDTHNxLWdRRUJ1Y0lYcEVleDN5cTVEY01QaVlpZXEtVk1Kd3ZXN21oQXQ5UTYtYVNFZw?oc=5",
+          "time": "23h ago",
+          "body": "\"Use administration to help farmers, not trouble dissenters\": CJP's Abhijeet Dipke  ANI News",
+          "category": "politics",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "\"Use administration to help farmers, not trouble dissenters\": CJP's Abhijeet Dipke ANI News"
+            ],
+            "tldr": "\"Use administration to help farmers, not trouble dissenters\": CJP's Abhijeet Dip"
+          }
+        }
+      ],
+      "finance": [
+        {
+          "id": "mumbai-politics-3-1797493330629",
+          "title": "Taking a bike taxi in Mumbai? Your ride may continue to run on petrol for another year as Maharashtra wei - The Times of India",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMilgNBVV95cUxQcmkxNHpWU3VWRHdhdkRrUDVzYXhUek9WdEtxcEpWZURIYVI1MVFEblY4a181eUU1WWlrZEQzSjFHREFsUVlWSzV1eGhobnplR1FIbWxkLW1TT3hhN3ZacC1hUUwyMC1BZ194LVRtd2VPLUNIYlRrZllqeS0xYWFiNkFrakdwWXQzdkdlZXhORmN1V1BlY1hPZzd0SURvZU11VG9fZEVPamgtMy16TEgyVDVUY0JfNUZod0djdmhGWnpLZmlsYU82YXdHbGFadEJ0QU5KcHYweDZjbFZHTzBXb2VSUVlMRnd2VkNaQ3Ntczg5M2ktXzRnZWpmVjJIa21YS3pZNHl6cVU2SXdmNi1vbzhITmFyYlI0Z0dYd21VMzRJdVVmOTVYMUdyMzhieElaYWtldDdXMzB6bkxiUGJoX2szTlBNX21Tdmt6SVNhVVJ1MGVqaVlLbWVyNndjQnlhQlU2Ry1sa3MtQW5GSEt3UW5LR0JSY1hOeDZaczg2dmd6R2NIRnpjZUxodjM5dnBROURBdUxB0gGbA0FVX3lxTE1lSGIweWVpcVY1WGNyVExUeDJpMmJ5UF9fc19vTUZBbFM0YlNyWkkwZTNFZVhxaGpjZVdoNVpkaS1EVlpGSWhRUWZ6RTZMSmxYZ2ZhMTFtUVV1UWpaSlFkOWhXdjJIb0h5cWdacG1XN0hRSl9XOVBVVElmVWpEUWxBY0hzNlBZOFVQRUhEcW14dlpNTUtBeUFhVlFiMUVSNnJ2dXRJc2pQNFA1Yi1TcFR2MU1MTFl4NUhCY0hya3pkUGpGdG1CaWhQeFpyZERFNXJSMENFM1Y5ekxQQjdxcFJLNDB5dkc3OFROTVlILWZhOFFNS1FTVzVzdzM5YTYtbk1TTE5kV2xvU3dLR2hWRG80WkdkVUJNU0IyYkJFOE10UG9SclNJOU1kSDVHeWtSRVdCbldSRGhwTmRqelZuVzdwVEk1UkE3Ukp5UTN1cm1ubE10TC1xQ25tWWtSNzA5RW9RTENtVHFUNzJSOTlkYlNsYzZjTDBhd1BpZXhGQnlSX2tWUVF6d0s0Z1VSVDVtZ2lrWkZldkdUV3N4TQ?oc=5",
+          "time": "4h ago",
+          "body": "Taking a bike taxi in Mumbai? Your ride may continue to run on petrol for another year as Maharashtra wei  The Times of India",
+          "category": "finance",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Taking a bike taxi in Mumbai?",
+              "Your ride may continue to run on petrol for another year as Maharashtra wei The Times of India"
+            ],
+            "tldr": "Taking a bike taxi in Mumbai?"
+          }
+        },
+        {
+          "id": "mumbai-finance-0-1797493330542",
+          "title": "Social Worth Technologies’ Shares List at a 2% Discount on the BSE After 2.79x Subscription During Bidding - Kotak Neo",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOYmtrUzRBLWJtMkRBd0lfZ0JsWDJUSXZ5UVp5VDh1T3hIWkhoZlk2SnU5MFpzMng1bHZGUHBVX2EyaEc3NEtwNUZ3VUhCMndfczYzYXFYMTNheVBXWmtacWRNd1ExOHZwUmFkekx4cWhHa1ZLUVZyMGZmTGZTNEg0OWRqMExBM1hHTFBTNkIyZ1RWOVU1THhISlg2a1dyMDVFc0dlam9hYTNxMzlVN3lsV1UxY05wR1J5R0lNUmFCeHVSQ1g5TDVtOTlYd3hXOHB5OE1KVUlGSFlMQVV3cU9MS3Nycw?oc=5",
+          "time": "2h ago",
+          "body": "Social Worth Technologies’ Shares List at a 2% Discount on the BSE After 2.79x Subscription During Bidding  Kotak Neo",
+          "category": "finance",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Social Worth Technologies’ Shares List at a 2% Discount on the BSE After 2.79x Subscription During Bidding Kotak Neo"
+            ],
+            "tldr": "Social Worth Technologies’ Shares List at a 2% Discount on the BSE After 2.79x S"
+          }
+        },
+        {
+          "id": "mumbai-finance-1-1797493330542",
+          "title": "Stock markets fall in early trade amid rising crude oil prices - The New Indian Express",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPOTNYZnFkM2t4WlFMMGtydzFwVUFzQ0dlaXZZcUI3MTRTY05SZEhPcWFOeS1PUDJUNXFVc05FZkpTZ0Znd0VvNDB3LXV5WWpaUi1XbjlaLWw1b0xDRHY5bUNJWDFyMFZ2THJXVjdjSVZDdFMyUUY1OHI5aXhqRkZlVkFjQkotSEtRTXd2dDE1U0RyLTJjZUdaU2ZpcS0xQnpjTnc2cTFqVE9aYXdaOEJpUWJiT0Y1VTTSAcQBQVVfeXFMTjdudExDakRiTjltanhOYzh3anFlVXFRSXdDTjB5azBHcGNKQlo1U1hkT1p1ejg5NDYtcERWajduVTRlTFRoWkRULXBKWDJuTFNjODJqLWZxYXhhN2FsYjFHand2T2lQN0hzd3M4cWZHeEx3VG4xYjdVV1l0bkRfSWhEMUV0bXVUNFBRVXlSeWJhd3YzSWhBaFpBcUxkYUhReHBoQzBTTFREZWZTc2MySS1tLTlEOG04cWRHSWl5R2pXOEdmTw?oc=5",
+          "time": "3h ago",
+          "body": "Stock markets fall in early trade amid rising crude oil prices  The New Indian Express",
+          "category": "finance",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Stock markets fall in early trade amid rising crude oil prices The New Indian Express"
+            ],
+            "tldr": "Stock markets fall in early trade amid rising crude oil prices The New Indian Ex"
+          }
+        },
+        {
+          "id": "mumbai-finance-2-1797493330542",
+          "title": "Sensex Falls 380 Points, Nifty Below 25,600 as Oil Rises - HDFC Sky",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOS3pmTURnY1BEOG9rQjEyYlIwcm5zTnBMOWFkRFFFTE9SdVVLdzV0djlXZ1lOR1NWc3hsaEc1aTRWSWRaNWRJeGk2RmJfNGktdEo3cnYyMlBfdVcwcXpGTThzNEFEeEo2aUI2bldBU1hyV01BbnVUZ2hLVERIS0NLR3IwQWhwMDRUYndpb1hadkxQUkpEelkwdXp0ZHhBalFrSlpCV0ppeDFlcDNzMC14RnFBNFFPbmNyZlV2NGJWRnRXQXh6VFNvM0NhbU16OEs0OHJRc0p0YVo?oc=5",
+          "time": "2h ago",
+          "body": "Sensex Falls 380 Points, Nifty Below 25,600 as Oil Rises  HDFC Sky",
+          "category": "finance",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Sensex Falls 380 Points, Nifty Below 25,600 as Oil Rises HDFC Sky"
+            ],
+            "tldr": "Sensex Falls 380 Points, Nifty Below 25,600 as Oil Rises HDFC Sky"
+          }
+        },
+        {
+          "id": "mumbai-finance-3-1797493330542",
+          "title": "Stock Market Bloodbath Today: BSE Sensex Tanks 923 Pts, Nifty Falls Below 25,700 in Massive Sell-Off - APAC Media",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNd1ZqTjRRZFVfNFBNYlpBcHFIT3U1MVIteFl6WDdxbnNtallJSXRJLTA4SWptQnJTY3prczlHVk14bFpBR2ZFcmFXMUpIY0NlZzZOeUFJaG9pSWdwQkVaQjdoUzU5enp0VTg2VXpQLXZ2R2dVVF95c1d3OEdxWElTZDhIazVxcFJ1MDZERm5fRzR3Vl9TVUNYTA?oc=5",
+          "time": "8h ago",
+          "body": "Stock Market Bloodbath Today: BSE Sensex Tanks 923 Pts, Nifty Falls Below 25,700 in Massive Sell-Off  APAC Media",
+          "category": "finance",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Stock Market Bloodbath Today: BSE Sensex Tanks 923 Pts, Nifty Falls Below 25,700 in Massive Sell-Off APAC Media"
+            ],
+            "tldr": "Stock Market Bloodbath Today: BSE Sensex Tanks 923 Pts, Nifty Falls Below 25,700"
+          }
+        },
+        {
+          "id": "mumbai-finance-4-1797493330542",
+          "title": "Sensex Nifty open in red, all-time high trade deficit in Nov dampen market sentiments - bfsi.economictimes.indiatimes.com",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQVTdjUEROYVhPZUtJcjNMdjRIakVKLWJkUm04TjlibkVpZXdKNlF0X1pndnNTd2JSTkszYVJlX3l1cVhmdnBNUGktRFNha3F0LTIwaS1VLTNFSHNKMjRBcE1OMHNDT2tiWWVkdXBiOHk4R2FIWGJYcXRtUmZtQWxWdXBTUmlSUFFKZ2pwQkVxVEp3QlpmakZvdFViQUVyYnJXVkNITVRVVWhqVm04WHhtZjBDZ2xFbXB4OTQ1RHh2ZVdaVlZXN2NnZEpQZzJLSXcwS0QyRjMydXDSAd4BQVVfeXFMTTFyMXZ4em5xZzhQeExkS0ljWXQ1cGpKTm5qS0JERWQ2STNpeXJsNkRzck54Qi1qZUx5WURQUVRHM1ZMbFp3VldYUXloQ2kxMS1qVFBoaHgzLU45d0FPd1I3VXBDT3JSQjBwdDlwZGVxd0xMQW15dWpQX0EzYk5iSlVhNndVa2FQS1BjSVBoemRySXRTbXhORDJkZ3FhOXRZSlNZd21Kbm5GVWh1aGdNNDJtQllsQXFZVlhCb05icUVnNlIyajc1cGphWkxOaDVqcGtxdEJlSDg2a1pZb1Zn?oc=5",
+          "time": "9h ago",
+          "body": "Sensex Nifty open in red, all-time high trade deficit in Nov dampen market sentiments  bfsi.economictimes.indiatimes.com",
+          "category": "finance",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Sensex Nifty open in red, all-time high trade deficit in Nov dampen market sentiments bfsi.economictimes.indiatimes.com"
+            ],
+            "tldr": "Sensex Nifty open in red, all-time high trade deficit in Nov dampen market senti"
+          }
+        },
+        {
+          "id": "mumbai-finance-5-1797493330542",
+          "title": "Stock Markets Fall Amid Rising Crude Oil Prices, Fed Hike Fears - Rediff MoneyWiz",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWVdLWW1kbnBqRncxY182eDNLeWxfbnVrUFBXalVRX0RYdjlkRXNrS3ZuVFNXdVlfNGFtMThmcXFlMW5jYkJ6N2hUellaTFFodzM0bmNzaGxUWG9Nc1F2bFljZ3V1WjJ0RVduSnhhd0JzajdUWUh5VlliQ1BER2lqRHB6N3VFN1l1N0gwcUJmQ3g1UVczRjVRazBnNDhWWHNZSXdrWmJBZ3JidHduN09yUHZoTXTSAboBQVVfeXFMTUFGQmE3U3VDSmx6ZG9qZ3FNSElKbE9tUlJpU2Q3SHdENmk3Z2lyaklCQTliUzR2NE1kUG5QYWphUDJLbnZiZ3dWQ01oTkQyel9YWm1QLVE5S0FoTkFiNUtyYllnQ3ZjNGRtMS1uMzJSQlMyLUdPT1BoaFJUa1JBZmk3NDdteXdRajBIY0tvYkRCWlFLYzVmal9YNUk1d3FLcmtLYmlmTjZzQmV4MVVkRnJxLV9jUVRBWWFR?oc=5",
+          "time": "3h ago",
+          "body": "Stock Markets Fall Amid Rising Crude Oil Prices, Fed Hike Fears  Rediff MoneyWiz",
+          "category": "finance",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Stock Markets Fall Amid Rising Crude Oil Prices, Fed Hike Fears Rediff MoneyWiz"
+            ],
+            "tldr": "Stock Markets Fall Amid Rising Crude Oil Prices, Fed Hike Fears Rediff MoneyWiz"
+          }
+        },
+        {
+          "id": "mumbai-finance-6-1797493330542",
+          "title": "Lalbaba Engineering Shares List at over 25% Premium on Stock Exchanges After IPO Saw Strong Investor Demand - Kotak Neo",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPZTU0NUdLODZCWFVNZEFUYnRZX0E3eDVQVTRnUUloSlNCNXFtbGRqcXdNNkJ2Q2ZMdU1NeGR4ZmxoSHF6Y1dWVkVUVXlCQm95TVN4VndCYUNXUWMxN3Q5cjJTR3lvbTV1WlpfT2VTTlpKZFdwaWlMeV8xbTU5bmNxUDV1TFJNd2FEQjJET2RMU3l1bk5sMTdBb00xTThkNXVRN3VOTU9IY0hjMnVFTUI3Vk5nMHFraFdmem4yOTFTT1BmLVgxb3JwYWFzTmxfM1F0VHBiWDlGQ2M0WDZ3MFgxV1FKalk?oc=5",
+          "time": "2h ago",
+          "body": "Lalbaba Engineering Shares List at over 25% Premium on Stock Exchanges After IPO Saw Strong Investor Demand  Kotak Neo",
+          "category": "finance",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Lalbaba Engineering Shares List at over 25% Premium on Stock Exchanges After IPO Saw Strong Investor Demand Kotak Neo"
+            ],
+            "tldr": "Lalbaba Engineering Shares List at over 25% Premium on Stock Exchanges After IPO"
+          }
+        }
+      ],
+      "technology": [
+        {
+          "id": "mumbai-politics-0-1797493330628",
+          "title": "Cong sends Jitendra Singh to Maha amid rift with NCP (SP) | Mumbai news - Hindustan Times",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNX2hpSUpkMndKOFJYZ0k0dHFsRnlSclk1N0J3MUgwdkZ4bzhMWUxNamFnYTRIU3NyME9YZ2JuUFZkZHB4NUdKaTg5TWhhbzhtSGJsUkRtSmIycFVsMFVyRWd6MXBvTmJyV1QxS25GQ2hNbTJSZ25rZ0Y4Y2h3SjdIc19TaWNLRXhNZDdybWFxcWY1X1p6bDhGazVMVHdTUFlZZ3hja1hnRkNrU2RkckdkdkwtS2NCOWp4Q3J0Y3FlTkVoT0R20gHKAUFVX3lxTE9Ud3FxbHdpLU5lS3pjU0d1RjRBLWx5eUgyLUJyenNtcmlLb29uOENJdk13VHNPZFp2dGFvajFxVzBDZmo0blg4WVQzQWxpckhodWRDRFEycXQxb3k4UURNbUlCb1pVZWFuaktLYXhwejZuNFVaOTJuSVhSWW81eU0yeDVSaDBSTU8zY1g4WlN5aVhDRW1vZDYtSDN0MC1LYWltZmJkS2xFNDQxSGV2V282YWxib08xZlVJOUJtV1hhbWlhZ0d1ZUJwV1E?oc=5",
+          "time": "5h ago",
+          "body": "Cong sends Jitendra Singh to Maha amid rift with NCP (SP) | Mumbai news  Hindustan Times",
+          "category": "technology",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Cong sends Jitendra Singh to Maha amid rift with NCP (SP) | Mumbai news Hindustan Times"
+            ],
+            "tldr": "Cong sends Jitendra Singh to Maha amid rift with NCP (SP) | Mumbai news Hindusta"
+          }
+        },
+        {
+          "id": "mumbai-politics-11-1797493330629",
+          "title": "A Mumbai homebuyer may no longer need to chase multiple property documents if Maharashtra's new bill beco - The Times of India",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMijwNBVV95cUxOTDVjSjQ0TUcxSlhYVjRMTzdJb3VfLWtvVkdNZWZqcC1KenUyTTlMOGpFZ0dYQ1M2YzVESkYyakVxUmtkaE54R2FuRGd6NHpnY0tEOEdxdlUyaFQzZUl6OW5wbTZpZmYwOEVLbHNlTG90QjBpMUJoVndNOHJFT191NzBqdlRpa0pMSEpONEFpR1FzTGl6X1lEaDFxSVZuNVRDQzFCNk9YS3RQMlVxUG5TRHBUSDVRdDFmcHNTT0dCeld3VFJQTEdGcjRkV1liN2ZWZGVaMlVYLVFFOG1TTkU0NEN3RVhaNlhGOTVoTFBQb0lia1F5SG5vdktYWk5JVGJGVUhzU2FjUnZfUkhfS3liR0ZGQUJweTQ4dlAwSVhfX1RHQV9nS05USTl3ZFFQS1BhVi1sRUw2WUZ0YzR2N25VMzBaNE1lZEotTzZZNy1LWkg5bWhGb280U0JJTmdHQlk0bm1hZnlXR2piRDNfMFJfQk9ldTF6QVBRcU9paTMwRjRadEtBRGlpN2prQXFHZFHSAZQDQVVfeXFMUENhRmNDTlVQTjROYUZLQzUyaW1iOWEtamVqaDhuV3hrdHR6d19kTEZ2cDNnOW9vNXNMdUhIX2V3Q1ZhWkJmSVFQdnFCbk1aU3pIVDJqcncwUE1VbUMxRnlZTVBoYm5CVWh3WWxkcDlXNU1QMzBqSTljX2hlZDdBeTluLXQ2MHNmSHR2ZmloYkxqYU1UZEd4QkRHTjNZMUlQQjc3U1dDVVBuTjhTZWNIOWIwUEdsRzhRcHVpczJ5SGM2UmxiR0h1QkVxZF9UMFNZRFp0Q3lyZkxlNGlHalM3cGxpeXNyazhnajJiMVRyMVh2RTJwSmpTVE11LTV6cnhKQ2g0TmdGYmJUTll3d2hwVWppUXZpaElJOFNFR3BTTDRzREVoTHVZYjkyS3lBbjBoLTd4b0x4NHFBaGM3ak9CekhUSU90UDJ4N3R2M2tBNVJGNnZDZnF6YnNNQlFvb3NrYl9QSHFIaktWQkFDUV8wVXYxNVA3YmNnRDNlcWxjUG05djZXMFZMSXcwZXJWaVJGS2xTMms?oc=5",
+          "time": "10h ago",
+          "body": "A Mumbai homebuyer may no longer need to chase multiple property documents if Maharashtra's new bill beco  The Times of India",
+          "category": "technology",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "A Mumbai homebuyer may no longer need to chase multiple property documents if Maharashtra's new bill beco The Times of India"
+            ],
+            "tldr": "A Mumbai homebuyer may no longer need to chase multiple property documents if Ma"
+          }
+        },
+        {
+          "id": "mumbai-technology-1-1797493331932",
+          "title": "Digital India BHASHINI Division and Maharashtra's Nanaji Deshmukh Krishi Sanjivani Project Sign MoU to Enable Multilingual, Voice-First Agricultural Advisory Services - Press Information Bureau",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE00Smd1eHJ5WnBNSkV0OG1Pc2FXTlY5LW4tRDJ6UDRvcDEwZ2JfaXA1eEdhV1hkUHNYRlRnb05uT2FpYnFlUUtPeHgzNEI2QkdvNmIxUVNfYVRBcVNJbzRmajIyaEhSYmZoUklscllZQlZhZU9LVjctb0xzVG0?oc=5",
+          "time": "14h ago",
+          "body": "Digital India BHASHINI Division and Maharashtra's Nanaji Deshmukh Krishi Sanjivani Project Sign MoU to Enable Multilingual, Voice-First Agricultural Advisory Services  Press Information Bureau",
+          "category": "technology",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Digital India BHASHINI Division and Maharashtra's Nanaji Deshmukh Krishi Sanjivani Project Sign MoU to Enable Multilingual, Voice-First Agricultural Advisory Services Press Information Bureau"
+            ],
+            "tldr": "Digital India BHASHINI Division and Maharashtra's Nanaji Deshmukh Krishi Sanjiva"
+          }
+        },
+        {
+          "id": "mumbai-technology-2-1797493331932",
+          "title": "Scaling AI for India: Turning Innovation into Population-Scale Impact - Elets eGov",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQWxYTjJxZFVjenMtaGZMUXp6NGRqM1RqV1lrWUNaVE5Makl0Y2tNclE5UXdkUmxER3B2bDJWUUZ2Z2V6eklWdFRGcGNIQlZIc19TWG1zNlowZ0tQb29EUmZBci1sSDB3V1N3ZVVMaU1XNmlqYTB6eUUxSmZZdW85VmdKN29qa01WaHd1aWhVTzlVcWV1dnpSdDdscUp3OW4ta1Z5WlllUzU2dw?oc=5",
+          "time": "2h ago",
+          "body": "Scaling AI for India: Turning Innovation into Population-Scale Impact  Elets eGov",
+          "category": "technology",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Scaling AI for India: Turning Innovation into Population-Scale Impact Elets eGov"
+            ],
+            "tldr": "Scaling AI for India: Turning Innovation into Population-Scale Impact Elets eGov"
+          }
+        },
+        {
+          "id": "mumbai-technology-4-1797493331932",
+          "title": "ICRA Analytics recognised across three Chartis Research global assessments - ANI News",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNHVKSG9zUVY5VWp1SndvYlpKMktacEhTdUJTQWpUVmNiNzNXQ29CN1RMcFpVZTZSR3lmOVVFUXpnTXVQdHZMa3dZOU1aTkRyTkpMVTVfd1FyN1JuMURzWjA5WEYyY01aeEduanNJSTRHTEExSDBYYl9sRXl1ZE5lSGhKWDYwSlY2QklydGdKRGpFekhzUDQyc1NhYWFUQVRzVXlRZVRFNWpYVkx3UHVwNVE4MXU5M3QzWHI5LUdYYm8wcGZ4?oc=5",
+          "time": "2h ago",
+          "body": "ICRA Analytics recognised across three Chartis Research global assessments  ANI News",
+          "category": "technology",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "ICRA Analytics recognised across three Chartis Research global assessments ANI News"
+            ],
+            "tldr": "ICRA Analytics recognised across three Chartis Research global assessments ANI N"
+          }
+        },
+        {
+          "id": "mumbai-technology-7-1797493331933",
+          "title": "Data Centres: Uses, Impact & Careers - Youth Incorporated Magazine",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZGhvc3ZxV3RBcWR3QlZQMmtrRVE1LTJlbHpZcVh0NUY0dWJpVmg0bVIzZTRDNkktbzlYNVA1UVdpcUVMTzFuVXpEUG1fSk5JMi1SUzZqZlUzV2xOTHlUSWI0X1NNc25vTXAxV3ZmX3Jod1FhenRpWDRuVG5PbjJsSHZPVUUwckN0YWVqMzR3Xy1RYm8?oc=5",
+          "time": "22h ago",
+          "body": "Data Centres: Uses, Impact & Careers  Youth Incorporated Magazine",
+          "category": "technology",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Data Centres: Uses, Impact & Careers Youth Incorporated Magazine"
+            ],
+            "tldr": "Data Centres: Uses, Impact & Careers Youth Incorporated Magazine"
+          }
+        },
+        {
+          "id": "mumbai-technology-8-1797493331933",
+          "title": "Mukhyamantri Sugam Transport Service Scheme: Reimagining How Madhya Pradesh Moves - Elets eGov",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOc3RicUpvX1N2RVFqMVdwcGhDME9wZHJLSVBYRWhBSUdhbmVMVzVCUnNQME5idDFIbWNvSzhYQXdqVjdyTk5JRWVpRldHWnF4YlNkRTZFUWU5a0QydXRjTGRJcFJoNnNWOXB1T0c4Q0s5U1VUS1ppLWFpSGVDZEFFY1ZEb2RReVZPeXZRSkp0cHNRZm53YmNYQnMzR29PWTVHM2Z2SFJpRERKNEo1em5nT3Y3M21nVUh1cUE?oc=5",
+          "time": "2h ago",
+          "body": "Mukhyamantri Sugam Transport Service Scheme: Reimagining How Madhya Pradesh Moves  Elets eGov",
+          "category": "technology",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Mukhyamantri Sugam Transport Service Scheme: Reimagining How Madhya Pradesh Moves Elets eGov"
+            ],
+            "tldr": "Mukhyamantri Sugam Transport Service Scheme: Reimagining How Madhya Pradesh Move"
+          }
+        },
+        {
+          "id": "mumbai-technology-9-1797493331933",
+          "title": "Darwinbox Powers Tata Chemicals' New Global HR Platform, myWOW - ANI News",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdjl4WmVqRzlfWXhaS281QWt2bW1UODVqVXdBQmE3M0pIVG9oOXRqVWtSZDVibklWM0lwS0p0YnBCdmNuWEs5QnlZM3RpQVBsbjJhN01tWnpCUlhVb3NTaDlxMENGOS14R3dmR3ZMUUlqQkM5aDJkNmotc1ZVQzh6MmQtYUpxdU1iZ09EcWc0NEplVnJsajlhNC01eFIzQU90NGsyTmVsbGZmcVhVQWQyMW5B?oc=5",
+          "time": "21h ago",
+          "body": "Darwinbox Powers Tata Chemicals' New Global HR Platform, myWOW  ANI News",
+          "category": "technology",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Darwinbox Powers Tata Chemicals' New Global HR Platform, myWOW ANI News"
+            ],
+            "tldr": "Darwinbox Powers Tata Chemicals' New Global HR Platform, myWOW ANI News"
+          }
+        }
+      ],
+      "sports": [
+        {
+          "id": "mumbai-technology-10-1797493331933",
+          "title": "Women's safety beyond Mumbai; Maharashtra plans to expand Nirbhaya squads and track their vehicles with A - The Times of India",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxNNDFyVFVlb0ZpdUxmMk42Zm53UVNCbEd5UzhhSUhwNmhxZ0h5ekV0ZllGNEpOZkI5QjE0aGxwSnFQQnk0SXFhdmpXSXh0T081WW5GZjE4YmtSX2dIMzVVMkt5NTEzSTVRSHRjTjlTdUFmdzk5Z3VWNWxwdThfRUFGV05SNDMtUndxTUUxYTNZLWgzUFA0Z0M5UW9QanVRLXFZTlJJUXNISENmeDM5TjVubEh2Y3F5eE1vaDU2WTNKc00xSWZfSG5nWmE4bTE4cWthMjVDVDQwcThOZ1JNY21tUFl4emRfT0thNzNPNGVZWjg3NUUwNndjX1IzbnFUVjBNY2dHT3Bid3dXZ2NyRWl3bnQzRDBLMjhUWVJLSEZLeVpseG50T3hybWNNS2dIY2hndnNuUm1hWDhXa1RBTmlMVWdMZ1p3c0xQOEtjNFlHTUZ5RXZVcVZOMHdqNG42Wk5WUEpfeFNUZ1p2TndL0gHsAkFVX3lxTE00MXJUVWVvRml1TGYyTjZmbndRU0JsR3lTOGFJSHA2aHFnSHl6RXRmWUY0Sk5mQjlCMTRobHBKcVBCeTRJcWF2aldJeHRPTzVZbkZmMThia1JfZ0gzNVUyS3k1MTNJNVFIdGNOOVN1QWZ3OTlndVY1bHB1OF9FQUZXTlI0My1Sd3FNRTFhM1ktaDNQUDRnQzlRb1BqdVEtcVlOUklRc0hIQ2Z4MzlONW5sSHZjcXl4TW9oNTZZM0pzTTFJZl9IbmdaYThtMThxa2EyNUNUNDBxOE5nUk1jbW1QWXh6ZF9PS2E3M080ZVlaODc1RTA2d2NfUjNucVRWME1jZ0dPcGJ3d1dnY3JFaXdudDNEMEsyOFRZUktIRkt5Wmx4bnRPeHJtY01LZ0hjaGd2c25SbWFYOFdrVEFOaUxVZ0xnWndzTFA4S2M0WUdNRnlFdlVxVk4wd2o0bjZaTlZQSl94U1RnWnZOd0s?oc=5",
+          "time": "22h ago",
+          "body": "Women's safety beyond Mumbai; Maharashtra plans to expand Nirbhaya squads and track their vehicles with A  The Times of India",
+          "category": "sports",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Women's safety beyond Mumbai; Maharashtra plans to expand Nirbhaya squads and track their vehicles with A The Times of India"
+            ],
+            "tldr": "Women's safety beyond Mumbai; Maharashtra plans to expand Nirbhaya squads and tr"
+          }
+        },
+        {
+          "id": "mumbai-sports-4-1797493332042",
+          "title": "IPL 2027 player list - full squads of each team - Olympics",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB2OE1fVUhyVWFJZDcwM2ZRN2xOekVCclIzbHkyS28tbEx2V3FSWnlKRzUxMEQzbklsc1NBVmhYQ0FLdG1TbHVTSV9SZ1htMUowWTczTDFranRHR0VnWkUzU3JGOG44b1pkUlVTclozamtseGZiYWFVRFR6dDcwUQ?oc=5",
+          "time": "17h ago",
+          "body": "IPL 2027 player list - full squads of each team  Olympics",
+          "category": "sports",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "IPL 2027 player list - full squads of each team  Olympics"
+            ],
+            "tldr": "IPL 2027 player list - full squads of each team  Olympics"
+          }
+        },
+        {
+          "id": "mumbai-sports-5-1797493332042",
+          "title": "Six years of tracking, 15 overs in Mumbai: How MI made Pathirana the costliest IPL player - India Today",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMVBJclpVT0JKb01DaGxITEVmWUt6TGtrS29zWU9mMmNfcl9WVFNwZi0wekJQSGs0Rkkxb3ZsbmktX1JEUlh5d0VFNGhKVmFNWExIZ2MwOU9oX1lNSF9oQ3UyaFBqV0xpSFZSUlNyR2gxNUFxbG5Ub05ubDN5MmlNMUFjSXJIUkwtbzlSOWhDZERUTEZVd3lDcG93ZThUblBsdFJPZ0MtZWxkSnEwS21ONldrNHlTcU5XNXJkS0x3TVljcnpheWY4TdIBzgFBVV95cUxNbExUWEpFZm5KYnA3V3BDZThXdkdiREFyYWRlX0ZZci03U0hWUDZoM2R0SC04cFd0Zy1QeW5OTnJ6LVRzbzZ5WlJFR0dSNHpyM1VZQWhweWNTcWhLMDBzSG5PdmRDajRWcXFUZEZxNkpsV05reTA0a0hTNlJDNWIybnpYcmg1R1hNczFOVmZ1dEhMcDA3a2d6OEt2cmQ2UHg3N0o0U05tYVJPcjk1NHZ5ai15ZWd3X25KUWZEUWFkNlk1aEt3WU9QbXBLRm9sQQ?oc=5",
+          "time": "8h ago",
+          "body": "Six years of tracking, 15 overs in Mumbai: How MI made Pathirana the costliest IPL player  India Today",
+          "category": "sports",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Six years of tracking, 15 overs in Mumbai: How MI made Pathirana the costliest IPL player India Today"
+            ],
+            "tldr": "Six years of tracking, 15 overs in Mumbai: How MI made Pathirana the costliest I"
+          }
+        },
+        {
+          "id": "mumbai-sports-10-1797493332042",
+          "title": "MI Players List for IPL 2027: Check Full Squad, Matheesha Pathirana’s Price and Remaining Purse - Jagran Josh",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPM2NMRnliS2JOTEpVZXBLUDNfY254Q0hRTjE0U0Zmd2RTTjdLU0NMNllxYUhKY19XNGRZVmNqT3hyT3ZaMlFMbnRvYVdqa0dXS1kxUVd2Rk9xLUpLTnBxVDRlT2Zkck5VcUtDU2VDdVBvUXNCckpCX3pwS25fYTNlbnVJVUtGcEl0MnNuM3NwNUkxU2o5UHM3UE5hWlFGOGEtU2pjWUMxeU5BVXpYRTcwRjhZWHJXTWNZUE1pZUVjSW9TRnNKY3ZDT2Y2Ni00UFFOZFNocEJKemNiVTA4RGhMdWhZdFfSAesBQVVfeXFMTXRnSXZ1VkJ2UHN0WTZUV3RhU1JBSllNa3pIUUZlN2g4dkIycUx0MHhNREJGMjVJNWs0QW1BdkNMQ25DOGNDbVBMN185UVdUbTVFc0plTXFKTVRlV3oyZmRwOHVIcEY4MFVNWE9INlhTTEcyTDBvcTdMb21ST2RzOHF5S3FJV0laUEw1eHIzY1VoRU96VzVqV0RvQmlMN29fMDJIVDI5ZHI1QzRjWWRCMGt4bFZBeVMzX3owamdyX2hHU1JMVUtKZGUzV2wxZkdTY2YxMXFRcmsza2xoU2Q3MjFQXzZBaUxzM1dlZw?oc=5",
+          "time": "2h ago",
+          "body": "MI Players List for IPL 2027: Check Full Squad, Matheesha Pathirana’s Price and Remaining Purse  Jagran Josh",
+          "category": "sports",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "MI Players List for IPL 2027: Check Full Squad, Matheesha Pathirana’s Price and Remaining Purse Jagran Josh"
+            ],
+            "tldr": "MI Players List for IPL 2027: Check Full Squad, Matheesha Pathirana’s Price and "
+          }
+        },
+        {
+          "id": "mumbai-sports-11-1797493332042",
+          "title": "15 overs in camp, age factor and looking ahead: How MI made Pathirana the costliest player in the IPL - The New Indian Express",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQNnltcGU5QzcxN0ZYR2VybW9ObGdTdk1wOW5TQUdJUDhyMHV5WU9OOFRRMWdDRVE0Zk1OeUhUNVphZTBZWmFBMFRVcXVIRGJIOWpVUGtETXpfZEYyNEY0eGlVTWpCaUpjSklmYkZWTG81ajVhSUZqUDIxbFY1OVZ5R3lLR3Y5Qy1nTlFDWWpiTnVBb0hXMVZpUzdEUk0wVkk1d2dGSG9LQnFhbUdQR0toSFltUDJ2eURQVWFLaVFJQS11OERkVUdhUm4zWXlEMzd2angxTUhWWWRhaGVROG9kd3hNT2RxTUdSYXVWMjJwb9IB_AFBVV95cUxQV3E2aWMtX3lHZVotYUhyOEp3VWlxWjR6RDRfeFlDMzFGT0NXSTRxc2FLbUxfZllHMUhpRDdaMG8zRVMtTE1EUzhQeFhwU3lEOFNrelptYlRub2IzQVU0TUx3RkhHVFBsOXMzdnd2cmNCV3Y0LW1rcmtjRWU1R1FlbDhycEJtR3lXczNTSl9ucUtaMDRjN0pKdG5Zalo1N3lyeFU2cTN6ejdqVnlFMmpNWC1HNnJaUlBLTkNDUm8telBxZlBGU2VlQ2x3VU9XS3hvVWtHd0dIdUxKT2cyQmQ1N2pLQnlZbUVyYWZZUWhpdUk3VFozTk84a3VTT2M?oc=5",
+          "time": "13h ago",
+          "body": "15 overs in camp, age factor and looking ahead: How MI made Pathirana the costliest player in the IPL  The New Indian Express",
+          "category": "sports",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "15 overs in camp, age factor and looking ahead: How MI made Pathirana the costliest player in the IPL The New Indian Express"
+            ],
+            "tldr": "15 overs in camp, age factor and looking ahead: How MI made Pathirana the costli"
+          }
+        },
+        {
+          "id": "mumbai-sports-3-1797493334486",
+          "title": "Caught hiding a mobile phone, Sindarov's second Shevchenko issues public apology",
+          "source": "TOI Sports",
+          "sourceUrl": "",
+          "time": "1h ago",
+          "body": "Kirill Shevchenko, who assisted Javokhir Sindarov during his World Championship campaign against Gukesh, has issued a public apology ahead of his chess comeback. Suspended until October 2026 after concealing a mobile phone during a 2024 tournament, the Romanian Grandmaster cited psychological pressure and personal difficulties while accepting responsibility. He also thanked Sindarov for trusting him during a difficult period.",
+          "category": "sports",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Kirill Shevchenko, who assisted Javokhir Sindarov during his World Championship campaign against Gukesh, has issued a public apology ahead of his chess comeback.",
+              "Suspended until October 2026 after concealing a mobile phone during a 2024 tournament, the Romanian Grandmaster cited psychological pressure and personal difficulties while accepting responsibility.",
+              "He also thanked Sindarov for trusting him during a difficult period."
+            ],
+            "tldr": "Kirill Shevchenko, who assisted Javokhir Sindarov during his World Championship "
+          }
+        },
+        {
+          "id": "mumbai-sports-4-1797493334486",
+          "title": "Australia vs New Zealand 2nd Test, Day 1 Live Score",
+          "source": "TOI Sports",
+          "sourceUrl": "",
+          "time": "6h ago",
+          "body": "Australia vs New Zealand 2nd Test, Day 1 Live Score. [object Object]",
+          "category": "sports",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Australia vs New Zealand 2nd Test, Day 1 Live Score. [object Object]"
+            ],
+            "tldr": "Australia vs New Zealand 2nd Test, Day 1 Live Score. [object Object]"
+          }
+        },
+        {
+          "id": "mumbai-sports-5-1797493334486",
+          "title": "'Enjoying since I lost my captaincy': Rohit after his 179-run knock vs Lanka",
+          "source": "TOI Sports",
+          "sourceUrl": "",
+          "time": "4h ago",
+          "body": "Rohit Sharma expressed happiness after smashing 179 off 122 balls against Sri Lanka in the second ODI, helping India secure a 96-run victory and level the series 1-1. The former captain said he is enjoying his cricket, focusing on team success rather than records, and improving his attacking game. He also revealed he is in a good place in life.",
+          "category": "sports",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Rohit Sharma expressed happiness after smashing 179 off 122 balls against Sri Lanka in the second ODI, helping India secure a 96-run victory and level the series 1-1.",
+              "The former captain said he is enjoying his cricket, focusing on team success rather than records, and improving his attacking game.",
+              "He also revealed he is in a good place in life."
+            ],
+            "tldr": "Rohit Sharma expressed happiness after smashing 179 off 122 balls against Sri La"
+          }
+        }
+      ],
+      "city": [
+        {
+          "id": "mumbai-city-2-1797493333239",
+          "title": "Riders face dangerous mix of bumpy roads, infra works & streetlight woes in Bhopal - The Times of India",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPTUVLTm1ZRFc1UUk3bDJKUDFZNXFWU3ZzZzNKQlRzRkhQY2FkdVNsLWhOS3dfeFE4dWRCNllyMTNXcUdJbUZLbjgxZGlCUEQ5R2JPS2dxT2hFTzBaT2loQndjTzY5Ul9DN3JHU3hmaVFPellKRklWLUpmMzFKN3lCN1BYU0x4Mkc4Z2JvN3pVVlprRC1WcGs5WWdxd1Y3TDFtNnZqWm84NF9kM3hDTnNYQTdYZU5udVpBNWNZOXVmekp0dlg3QkZpWl9WTGpZbVRYdmlMczQ0TWpxZW13ZFF2WXpadWdaTEZ3WWczVkt30gHuAUFVX3lxTE9NRUtObVlEVzVRSTdsMkpQMVk1cVZTdnNnM0pCVHNGSFBjYWR1U2wtaE5Ld194UTh1ZEI2WXIxM1dxR0ltRktuODFkaUJQRDlHYk9LZ3FPaEVPMFpPaWhCd2NPNjlSX0M3ckdTeGZpUU96WUpGSVYtSmYzMUo3eUI3UFhTTHgyRzhnYm83elVWWmtELVZwazlZZ3F3VjdMMW02dmpabzg0X2QzeENOc1hBN1hlTm51WkE1Y1k5dWZ6SnR2WDdCRmlaX1ZMalltVFh2aUxzNDRNanFlbXdkUXZZelp1Z1pMRndZZzNWS3c?oc=5",
+          "time": "7h ago",
+          "body": "Riders face dangerous mix of bumpy roads, infra works & streetlight woes in Bhopal  The Times of India",
+          "category": "city",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Riders face dangerous mix of bumpy roads, infra works & streetlight woes in Bhopal The Times of India"
+            ],
+            "tldr": "Riders face dangerous mix of bumpy roads, infra works & streetlight woes in Bhop"
+          }
+        },
+        {
+          "id": "mumbai-general-0-1797493333135",
+          "title": "Body of Indian man Harish Voggu found in Tennessee lake weeks after his car was discovered abandoned; autopsy ordered",
+          "source": "Times of India",
+          "sourceUrl": "",
+          "time": "1d ago",
+          "body": "Body of Indian man Harish Voggu found in Tennessee lake weeks after his car was discovered abandoned; autopsy ordered. [object Object]",
+          "category": "city",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Body of Indian man Harish Voggu found in Tennessee lake weeks after his car was discovered abandoned; autopsy ordered. [object Object]"
+            ],
+            "tldr": "Body of Indian man Harish Voggu found in Tennessee lake weeks after his car was "
+          }
+        },
+        {
+          "id": "mumbai-general-1-1797493333135",
+          "title": "‘Life feels like hell’: 25-year-old Indian returns from Canada after 7 years, struggles to adjust to Delhi; says he's hell-bent to leave again",
+          "source": "Times of India",
+          "sourceUrl": "",
+          "time": "2d ago",
+          "body": "‘Life feels like hell’: 25-year-old Indian returns from Canada after 7 years, struggles to adjust to Delhi; says he's hell-bent to leave again. [object Object]",
+          "category": "city",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "‘Life feels like hell’: 25-year-old Indian returns from Canada after 7 years, struggles to adjust to Delhi; says he's hell-bent to leave again. [object Object]"
+            ],
+            "tldr": "‘Life feels like hell’: 25-year-old Indian returns from Canada after 7 years, st"
+          }
+        },
+        {
+          "id": "mumbai-general-3-1797493333135",
+          "title": "Indian-born Nithya Raman sworn in as LA mayor, first South Asian woman to lead City Hall",
+          "source": "Times of India",
+          "sourceUrl": "",
+          "time": "2d ago",
+          "body": "Indian-born Nithya Raman sworn in as LA mayor, first South Asian woman to lead City Hall. [object Object]",
+          "category": "city",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Indian-born Nithya Raman sworn in as LA mayor, first South Asian woman to lead City Hall. [object Object]"
+            ],
+            "tldr": "Indian-born Nithya Raman sworn in as LA mayor, first South Asian woman to lead C"
+          }
+        },
+        {
+          "id": "mumbai-general-5-1797493333136",
+          "title": "Indian man says he lost his job in Canada while on vacation in India, has been a Canadian citizen for the past 10 years: Should I just stay in India?",
+          "source": "Times of India",
+          "sourceUrl": "",
+          "time": "4d ago",
+          "body": "Indian man says he lost his job in Canada while on vacation in India, has been a Canadian citizen for the past 10 years: Should I just stay in India?. [object Object]",
+          "category": "city",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Indian man says he lost his job in Canada while on vacation in India, has been a Canadian citizen for the past 10 years: Should I just stay in India?. [object Object]"
+            ],
+            "tldr": "Indian man says he lost his job in Canada while on vacation in India, has been a"
+          }
+        },
+        {
+          "id": "mumbai-general-6-1797493333136",
+          "title": "Indian-origin woman loses US deportation battle after staying illegally for 20 years",
+          "source": "Times of India",
+          "sourceUrl": "",
+          "time": "5d ago",
+          "body": "An Indian-origin woman who overstayed her US visa for nearly 20 years has lost her deportation appeal. She argued that returning to India would affect her American daughter's health, education and safety. However, a federal appeals court upheld the decision, finding that the evidence did not establish the level of hardship required to cancel her removal.",
+          "category": "city",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "An Indian-origin woman who overstayed her US visa for nearly 20 years has lost her deportation appeal.",
+              "She argued that returning to India would affect her American daughter's health, education and safety.",
+              "However, a federal appeals court upheld the decision, finding that the evidence did not establish the level of hardship required to cancel her removal."
+            ],
+            "tldr": "An Indian-origin woman who overstayed her US visa for nearly 20 years has lost h"
+          }
+        },
+        {
+          "id": "mumbai-general-7-1797493333136",
+          "title": "Indian-origin London woman wins appeal after UK court rejects husband's secret India divorce",
+          "source": "Times of India",
+          "sourceUrl": "",
+          "time": "4d ago",
+          "body": "The Court of Appeal declined to recognise an Indian divorce decree granted without the wife's participation, allowing her divorce and financial remedy proceedings in England to continue. She said she learned of her husband's case in 2023, after English proceedings had begun. Judges said notification efforts and his conduct mattered to recognition and fairness. The ruling did not cancel the decree or decide her financial claims or separate challenge.",
+          "category": "city",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "The Court of Appeal declined to recognise an Indian divorce decree granted without the wife's participation, allowing her divorce and financial remedy proceedings in England to continue.",
+              "Judges said notification efforts and his conduct mattered to recognition and fairness.",
+              "The ruling did not cancel the decree or decide her financial claims or separate challenge."
+            ],
+            "tldr": "The Court of Appeal declined to recognise an Indian divorce decree granted…"
+          }
+        },
+        {
+          "id": "mumbai-general-8-1797493333136",
+          "title": "Indian-origin former Delta pilot sentenced to 60 years to life plus 96 years for sexually abusing girlfriend’s daughter in California. In 2025, he was arrested dramatically from the cockpit",
+          "source": "Times of India",
+          "sourceUrl": "",
+          "time": "5d ago",
+          "body": "Indian-origin former Delta pilot sentenced to 60 years to life plus 96 years for sexually abusing girlfriend’s daughter in California. In 2025, he was arrested dramatically from the cockpit. [object Object]",
+          "category": "city",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Indian-origin former Delta pilot sentenced to 60 years to life plus 96 years for sexually abusing girlfriend’s daughter in California.",
+              "In 2025, he was arrested dramatically from the cockpit. [object Object]"
+            ],
+            "tldr": "Indian-origin former Delta pilot sentenced to 60 years to life plus 96 years for"
+          }
+        }
+      ]
+    },
+    "aurangabad": {
+      "city": [
+        {
+          "id": "aurangabad-city-0-1797493334704",
+          "title": "Can AURIC Turn Aurangabad Into Maharashtra’s Next Industrial Growth Engine? - Realty Plus Magazine",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOWRuSzJkZ3BTeFlvWk9PNkZrNGRxUUpydXRaS18tZG9BTDNIcDVCMDM5U2tXN3lpSmZHazVmWFNfTG8tWWdsVFR1OWFpT3JJOC1mYmdRNWRicVZNZVFLNkVjcnlXNVp2M2lEcGJWaFNtQ1lYemNqcDNoRGhZZUFvalU2RmpVWVhUenNrckFnX1dEU3A2MlloR0FtTklRUlBMRVBKU3Z4X0dCRGFiZlNENENUZU1EbDhQc1JPMklvRXh5SmM?oc=5",
+          "time": "3h ago",
+          "body": "Can AURIC Turn Aurangabad Into Maharashtra’s Next Industrial Growth Engine?  Realty Plus Magazine",
+          "category": "city",
+          "city": "aurangabad",
+          "summary": {
+            "bullets": [
+              "Can AURIC Turn Aurangabad Into Maharashtra’s Next Industrial Growth Engine?"
+            ],
+            "tldr": "Can AURIC Turn Aurangabad Into Maharashtra’s Next Industrial Growth Engine?"
+          }
+        },
+        {
+          "id": "aurangabad-city-1-1797493334704",
+          "title": "Gold Rate Today In Maharashtra Cities, December 17: Check 18K, 22K And 24K Prices In Mumbai, Kolhapur, Thane, Nashik, Chhatrapati Sambhajinagar And More - NDTV Profit",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPWENRMTFzeWZoZ0xnM1V1SEpwSnFWTDhiVDdVUUhyM0tZSWVpRmdrQVlidW5Lc3hjSXVWRFZBc3V5dHFGZTVlOFc4cXRvbmR6TVlweHhHa2ZxWllTZXFlandaLU1ORGJLSVBrQUVVejZ5dlZGOUNwM21WZ3ZmMjliN3ZaQlVPV0tBcS14dElIQXBiZXpnajFReU9vVWdHb0hhcDdjWWRhZGYwWnpoRHNCLThVdDltUWFMQjYxd192Znc3N0N1NWdSRU1BWjJoNDEyYkJ0Z3l3ZmJvQUtKbWhsUXFnaDhndWVQNVpMU3ZXWFhLaVlPZDdSMGtENHBweUdBd0ZUNXEyanIzRVc1NUdlNlkwUERKeHVE0gGgAkFVX3lxTFBOWUlFVktXYWdZUGdod0VldkZtMUZtcmQ3V2gySF8zTHBqN3Z0NksyV1pObG1vVE9CNS1OVjRlX3dlRWpRVURHOFRKUUZUS2tHWDVQcGgwU0xjQm5QU3FIV1A3X1ZYQUZaZlItaUJYQ1dXbWRxNkJ0VDk0YlYwSE95b1dVLUp2ZW9jZDd0dTc2bHZuVXdEanlqTjJjVVNldmVBdUJIXzU2VjgyUmNkWGNINmFGZWYzaENJUWwxYnN2VTF4dmFUOHpmc2lIY1AzeHo1TXlLeEF2NGlHUE5MU3NuSlo2TU5FdjBkMGNrRDhuaVFaUS1JTjBYWExFc1BJMFg0NGF2LVBjY1djdjYyVkNSODV1X044UEE2RjJBdk9yeA?oc=5",
+          "time": "5h ago",
+          "body": "Gold Rate Today In Maharashtra Cities, December 17: Check 18K, 22K And 24K Prices In Mumbai, Kolhapur, Thane, Nashik, Chhatrapati Sambhajinagar And More  NDTV Profit",
+          "category": "finance",
+          "city": "aurangabad",
+          "summary": {
+            "bullets": [
+              "Gold Rate Today In Maharashtra Cities, December 17: Check 18K, 22K And 24K Prices In Mumbai, Kolhapur, Thane, Nashik, Chhatrapati Sambhajinagar And More NDTV Profit"
+            ],
+            "tldr": "Gold Rate Today In Maharashtra Cities, December 17: Check 18K, 22K And 24K Price"
+          }
+        },
+        {
+          "id": "aurangabad-city-2-1797493334704",
+          "title": "Bone dry: Smaller monsoon deficit masks greater drought vulnerability - Down To Earth",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOFlfME14ckEyVkY2NXgxQTRHNGRpdFE4bmpHdGFBOUd1ZDl3S3lLN2l5ckh3dm5UVnE2d29URzNtYW9RNklYLTFBM1BlcU80U1JTVXhkVWhvNm5YVkZDSXp5dnRiX3R3enFjaEVGenFneTc1OG1Bc0hhNWh5WkZZbTB5UW90Q0lPN0E4QjFQYTZGY1hzMzZJeUVYZGRseERlcWFiU1pWY1BoZk5CbmtfSGpBa2FQR2Nw0gHGAUFVX3lxTFAzdVpTM3BVRFJ4RWx5b1hnY1A2NHhOR2NrblBwQXZlNUxfbjhxY1R5X3VESTNQZnl1cTFlQ0JjeFdJU0F2dWYyYUphMDhOd2YzaXRDS2QtZUhyM3ZRZDhINE9KVG01UlFtbkhGZW1OMkM4OER6cXFvbXpCenlfQlNNNHRFVTdZbDA3VUhQb2EzMmlXT3BoaV90cTUzUlVPZ2hTV0lKMVRjZGhZNkRXMTNlblJWanF0a2d2a205ZEJZSkh3MlpsQQ?oc=5",
+          "time": "21h ago",
+          "body": "Bone dry: Smaller monsoon deficit masks greater drought vulnerability  Down To Earth",
+          "category": "city",
+          "city": "aurangabad",
+          "summary": {
+            "bullets": [
+              "Bone dry: Smaller monsoon deficit masks greater drought vulnerability Down To Earth"
+            ],
+            "tldr": "Bone dry: Smaller monsoon deficit masks greater drought vulnerability Down To Ea"
+          }
+        },
+        {
+          "id": "aurangabad-city-3-1797493334704",
+          "title": "Preeti shines at 10th Elite Women's National Boxing Championships in Maharashtra; LA 2028 Olympic qualification pathway in focus - Public TV English",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOS1lETGdRbWpTXzF4WmV0Q05VNzlnaUo5OVctanQyc0d4TmpRcmZDNXhMUnhUbWpIeGkwRUhBUl9Ud2pFRGZ1US04enZnVHdYd3pIbnIzcll4VVh0SkdOQXlVS20zTmEydS1qT0dYT2lnWlJ0MFQ5ZjZzaVNGZGZlRDdxd3BSeFJmalVXRXNGYzJHamVQTFlvcjh3LTBGREhuY0kxckZoVEY1elc5akQyVjVscnQ5azI4V0pnOWRvaHdqQUtKSTF1R1Z5R0NmV0wtQzBIV2J5VjQ4X2pLS2ZxMzUyWG5pdEotbE80?oc=5",
+          "time": "20h ago",
+          "body": "Preeti shines at 10th Elite Women's National Boxing Championships in Maharashtra; LA 2028 Olympic qualification pathway in focus  Public TV English",
+          "category": "sports",
+          "city": "aurangabad",
+          "summary": {
+            "bullets": [
+              "Preeti shines at 10th Elite Women's National Boxing Championships in Maharashtra; LA 2028 Olympic qualification pathway in focus Public TV English"
+            ],
+            "tldr": "Preeti shines at 10th Elite Women's National Boxing Championships in Maharashtra"
+          }
+        },
+        {
+          "id": "aurangabad-city-4-1797493334704",
+          "title": "75 feet under, nowhere to go: The desperate hunt for water in drought-stricken Maharashtra - Livemint",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbElDWllfMUhpNXlLMUdzZF9MN0pNY2ZtT25YS09QTlJhc3ZKOURlZDZLcmRNeFZHZ1NWUDhEWEpuTWxnSUNmRzVwVk9VaFNTRkJjRDlGYVJpbHNqTTEyX3hRcjd6aVhscWJqRnBmNzBmZ3FsUk1IMlpSV0ZYYl9oQklyYmtCWElrNFJuN09zZ9IBlAFBVV95cUxOSXpCOU9xYVlyOThkRVU3eWhnZ3RfUkFLNlBIejZkOGNDVmtEbVY2RGxBRkV0dWZrZEtLYXlXWkhXay1mNXFYVGpjRFhCRWJwdjNTSjhDeWFpd3o0Tk10d3lkcUtmUTg2WS14X3oyR0ZWendGczZNSEFabGM5bVVKckhQc1FTc19pVi1waE8ySVJxUVB3?oc=5",
+          "time": "20h ago",
+          "body": "75 feet under, nowhere to go: The desperate hunt for water in drought-stricken Maharashtra  Livemint",
+          "category": "city",
+          "city": "aurangabad",
+          "summary": {
+            "bullets": [
+              "75 feet under, nowhere to go: The desperate hunt for water in drought-stricken Maharashtra Livemint"
+            ],
+            "tldr": "75 feet under, nowhere to go: The desperate hunt for water in drought-stricken M"
+          }
+        },
+        {
+          "id": "aurangabad-city-5-1797493334704",
+          "title": "Health university to pursue basic facilities for resident doctors - Lokmat Times",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSGIxX28xaG1aTTM4b3ZsWU04aGx6R1ZXMVBuVmNrbHNYbThkdFRyankyU3VGVHlVdERfMlVpUXFaQVJMZ3kzNHlndkEtd1hsRlJlU0dYVjJMbk02Rl8yd0otcWRTNWR2NElHRExvaGhUcG80QURIbVJ1aUM0emdWZlNOSzBTY0ltcDRRYmlnVFdzX2ZkYUlpQWdvWmpGVXRpZEx0LTRDVy13cGJfRzlv0gG0AUFVX3lxTE5IYlh4dU84LTZTTXZuSE94dDVBZlpqQzJVT1h1YjF0VzFKRENNRy0wQVYwbVVMd1dNc0tVWGNLT0dTZl90NGlHNW9NTU94QnJhY3hnTmQ1Z1l0OWhqMFA4NzdJNW9jZmRKN3owLUYxUGlDT3dGX2tkWlZCSmNWSnQ2WkNlbVEyd2dtUkduWUJBOVZ6OEVFVHRLVHJncDlJQnpLM18temo1NWJHS01lSzlvNDlQcA?oc=5",
+          "time": "14h ago",
+          "body": "Health university to pursue basic facilities for resident doctors  Lokmat Times",
+          "category": "city",
+          "city": "aurangabad",
+          "summary": {
+            "bullets": [
+              "Health university to pursue basic facilities for resident doctors Lokmat Times"
+            ],
+            "tldr": "Health university to pursue basic facilities for resident doctors Lokmat Times"
+          }
+        },
+        {
+          "id": "aurangabad-city-7-1797493334704",
+          "title": "Chhatrapati Sambhajinagar: CSMC Faces Bias Allegations After Demolishing 30 Shop Sheds But Leaving Society - Free Press Journal",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxONnJXUXZ4MU80Yy03M05valpLY2N4dzJwY0pXUmp3amlmYTNVaEdaWlI2WHhuNVZ6bVJrenB6WWhEeldKYjg2NEZ3MnNFaXpIeFRRSTVOOG1EbTgwY2hKSHp6Zktqalp1T1FfanE1WEdKTTRzM25IU3Z2TFBucHN0T1dudnRyOHpFVHNYTWE1YjlSUmZRczZvd01kQ0JWZDg3OEcybEl2Y0VXVlJySjEyTEtibkNYelFjZFJ6ZDRHS2hOc3Z0ZU43R3FTelFrZzRHcmFZeksxQWNYUVc2T0hZdW9DYlRLd1JvUWZ4YmNn0gHzAUFVX3lxTFBhcUJfTVBoSEpPUElzUG5Oek5pbnZhY0hNVXpPUGpqVjRDS1A3dDJNdndyalRCUHM3Ykd5Y2tCOGZQMEx0aGRuWkk0RDRHY1prSHNxTHdrY2RxOXVrQmtYNzdsODNJSzFiWkRVaERJRFNvM293ZTBZenNsMzRMZ2lnamVnNGFwdElrc0FnOGtuUHJCYi1MbzViVWJIVF9MYk03c213Y1BpX2tid2ZUdzBtV193MUZQcktaaXpHSlBCQzBudC13WHI2UlowTEpkWEdQT2lLS1IyUmpvOExVR1d1MmRiX0pYX2d0VzJhNkNEVC1INA?oc=5",
+          "time": "21h ago",
+          "body": "Chhatrapati Sambhajinagar: CSMC Faces Bias Allegations After Demolishing 30 Shop Sheds But Leaving Society  Free Press Journal",
+          "category": "city",
+          "city": "aurangabad",
+          "summary": {
+            "bullets": [
+              "Chhatrapati Sambhajinagar: CSMC Faces Bias Allegations After Demolishing 30 Shop Sheds But Leaving Society Free Press Journal"
+            ],
+            "tldr": "Chhatrapati Sambhajinagar: CSMC Faces Bias Allegations After Demolishing 30 Shop"
+          }
+        },
+        {
+          "id": "aurangabad-city-8-1797493334704",
+          "title": "S Jaya Sree vs Jagruti Bpth (Women's) — Preview, Elite Women National Boxing Championship - IndiaSportsHub",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBrVGdCUmZlSEppUWxHX3dZQ21QUXdaUzlZVzNxRzFNMDV4M2hKZkFjWGtkRXJEbkRLazdyOHpGZ0V0cEt2ZElPYjdlYm1aNHRKZDBnOTA4NW4zMEZXbWJZOEZXdmF1TTJXcVotRWFYOA?oc=5",
+          "time": "15h ago",
+          "body": "S Jaya Sree vs Jagruti Bpth (Women's) — Preview, Elite Women National Boxing Championship  IndiaSportsHub",
+          "category": "sports",
+          "city": "aurangabad",
+          "summary": {
+            "bullets": [
+              "S Jaya Sree vs Jagruti Bpth (Women's) — Preview, Elite Women National Boxing Championship IndiaSportsHub"
+            ],
+            "tldr": "S Jaya Sree vs Jagruti Bpth (Women's) — Preview, Elite Women National Boxing Cha"
+          }
+        }
+      ]
+    }
+  }
+}
