@@ -1,0 +1,800 @@
+{
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-19T06:51:57.625Z",
+  "cities": {
+    "mumbai": {
+      "politics": [
+        {
+          "id": "mumbai-politics-0-1797663111622",
+          "title": "Maharashtra Beyond The Billboards: A Doctor’s Death And The Crisis Of Governance - Afternoon Voice",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOX1lxWVZwVkRDSExHV2lWZTBhMk45d0xjczN1UlJzR05IWU11V29FWDJYSGc2b1hNM19wUUN3NnA5S2FRMXBORWpTam1GdEtBOG5peXhwOU43cmtIckluUG9qV1R2bGIyNHhHRjBXVjB1dzlCRnc4WDIwRkdQLWFZVG96a3k5Y2pHbXpJTmNwN245a3JtTnR2V1RRdmpRNk1XUmowRzZBMVhrOV9nU3poVUtORlbSAboBQVVfeXFMT2NMakxoUXdWZU9MNTlnbHI2TTItMzVBUWxVTjVLVzZJWDlCU291d09LZGdxR0g0Rks0NTFVTEk2NHZWLU1WNHRmNDBVdVhDMkF1Y0xnZWpqXzRLUEwtRXJDcHctdG15TGxESXRiMlRad01kNm1PWlV5OHJhV0ttVldXUGlJSFVWUmF0amd0X2g4d2pHdnJDWWxMT1FoeXdkVzBfWnpUeERMeGNQbEtSNGlOWGlTbzc4NXp3?oc=5",
+          "time": "2h ago",
+          "body": "Maharashtra Beyond The Billboards: A Doctor’s Death And The Crisis Of Governance  Afternoon Voice",
+          "category": "politics",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Maharashtra Beyond The Billboards: A Doctor’s Death And The Crisis Of Governance Afternoon Voice"
+            ],
+            "tldr": "Maharashtra Beyond The Billboards: A Doctor’s Death And The Crisis Of Governance"
+          }
+        },
+        {
+          "id": "mumbai-politics-1-1797663111623",
+          "title": "Maharashtra government formation: Sena MP Sanjay Raut meets Governor Koshyari, urged him to invite BJP to stake claim - Mumbai Mirror",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOWUt1RkpJaEQzSDVpaFVJbTVxeWIzdFNBeVp6TFVtNTYxV3hySUd3elMzdDFrMEZmWVVfUjNjckk1YnMzMnNlVWI1dWZ3eDJUb2NqRXhkUjMwdVMwbFdnbmNvd3ZEVWlub1d6ckpUWlFnbzEyT0xHLUdhUDFvMFhaMVVkeHFVMUpxbDl0dmhWZGhnZXpveTFsSjdBWFM1UVlzWDIxcXlJSVVtM09XbTVYc1VzdTNtVTRnUXMzUGdkdTZoYU1kMnc1R2tpM1R1R1pTQnVCNU9DbjR4V1huWHYxQmEweVQ4a2JEcFdZYUJjaw?oc=5",
+          "time": "12h ago",
+          "body": "Maharashtra government formation: Sena MP Sanjay Raut meets Governor Koshyari, urged him to invite BJP to stake claim  Mumbai Mirror",
+          "category": "politics",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Maharashtra government formation: Sena MP Sanjay Raut meets Governor Koshyari, urged him to invite BJP to stake claim Mumbai Mirror"
+            ],
+            "tldr": "Maharashtra government formation: Sena MP Sanjay Raut meets Governor Koshyari, u"
+          }
+        },
+        {
+          "id": "mumbai-politics-2-1797663111623",
+          "title": "\"Govt set to remain in this country for 30 years\": Amit Shah affirms people will elect BJP for next three decades - ANI News",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOVXJ5X3Z1S05RMjBZZExBaWdfa2F2d1B3UmZnaGYtd2J5czloUm11RkRieXZwTk15dGdnWWNwSFhKNW9JeHpCTEZyWnIxTVJTbk03QmJFRnhVc2I3WDNrQm5vMWJBWC1abHJJY0VtYlRfQXhXZG0zNndwN1JJV0lCSHE5WjFrTE1IenJxRjczR3p4eXlTUmlqOWM1NUdZRzNWYU5iQ0NpUDJwY2ptYkZzX0JjQ2dPSTAwSWktdExVaER0VHlqVmlLMDROYTJwQ3pKZmxTQW5Cc3Y4dFp5eVdQRnJueTZvcWV5MlNSYTZjZmNiaHM0bHNXMkIyWEQwZGly?oc=5",
+          "time": "14h ago",
+          "body": "\"Govt set to remain in this country for 30 years\": Amit Shah affirms people will elect BJP for next three decades  ANI News",
+          "category": "politics",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "\"Govt set to remain in this country for 30 years\": Amit Shah affirms people will elect BJP for next three decades ANI News"
+            ],
+            "tldr": "\"Govt set to remain in this country for 30 years\": Amit Shah affirms people will"
+          }
+        },
+        {
+          "id": "mumbai-politics-3-1797663111623",
+          "title": "Maharashtra govt to discuss land acquisition around Mumbai's Mahakali Caves - Mid-Day",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQNkpfYk4yMnhuNFY2T01IZThZQXRzOXVuU011eDVaS1hDTzFtUnZPM09TcFlYc0YxSGFBcGJRdktrSzFXWi1ZQ1VYdzE1R2pxeTNVVERMb05HNXo0bVAwN0hpSk9RQXY5SmpWZmJmaTBUWkxLWkgyb2MzMUxFazdOLUszY0RFVDVrY1V2UzRlM3AwQUFZY2E4TVQtUFpFQ1Y2ZnVET05pUFFmMWpQbUNlakFEcGkwZHVjS3hrdlFUbHJMMURxS1RhYjlfZTFXbHRqR29rWm5UZ3pPVU1qVDBiQTFKcEFnOE5tbGpVS3lSeEM0UQ?oc=5",
+          "time": "4h ago",
+          "body": "Maharashtra govt to discuss land acquisition around Mumbai's Mahakali Caves  Mid-Day",
+          "category": "politics",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Maharashtra govt to discuss land acquisition around Mumbai's Mahakali Caves Mid-Day"
+            ],
+            "tldr": "Maharashtra govt to discuss land acquisition around Mumbai's Mahakali Caves Mid-"
+          }
+        },
+        {
+          "id": "mumbai-politics-4-1797663111623",
+          "title": "Union Home Minister and Minister of Cooperation Shri Amit Shah addresses the ‘World Hindu Congress – 2026’ in Mumbai, Maharashtra - Press Information Bureau",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ia2NXTkptSEtRSTVLQWd5Smd3cWEwRUllMER5S0I5cTRrMl9GbUtVYXVrQlYyRmM1TWhWUUkydl9NdENURnRSYlJSZ1VEZUVHLXh1VGxpY3NRcGMyQ0FVWElfWEQweUlsS3hj?oc=5",
+          "time": "13h ago",
+          "body": "Union Home Minister and Minister of Cooperation Shri Amit Shah addresses the ‘World Hindu Congress – 2026’ in Mumbai, Maharashtra  Press Information Bureau",
+          "category": "politics",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Union Home Minister and Minister of Cooperation Shri Amit Shah addresses the ‘World Hindu Congress – 2026’ in Mumbai, Maharashtra Press Information Bureau"
+            ],
+            "tldr": "Union Home Minister and Minister of Cooperation Shri Amit Shah addresses the ‘Wo"
+          }
+        },
+        {
+          "id": "mumbai-politics-5-1797663111623",
+          "title": "Amit Shah meets Sharad Pawar at Silver Oak in Mumbai, fueling realignment speculation - The New Indian Express",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNOWJnRE1xU1g4bGE5bTJlZlpJdTFFYWxleF9QX3VMTFBaZFpES0Z3UWRldlVjQzdRYVp6ckV0MVZaVzVRTmFWOVFyZHY2cmdtbDg3VzB3LVZtSmI3bEEtWHl0TFFVdTZNRnhsbGhDRTRMSl9hYmdMTmpUSFlRZndZeGt4VGJjSnNubS01MkFNN2pPcXV6YUR5dmplWlhobWEtSVhRcDV4RmV3VzRidU43VWhkV191dnhjeFpUOUd0MnlFUmlRSE51UGppUEd4Zl9IVUdyUm5FYzFhUFIwWVpBQVJB0gHvAUFVX3lxTE56TWE2b2xBSkN6anQtQml3SzBKa3hyUldRWkJOQWFST0Jra2RfLUxtdFdCMDdzcjA5Ykxxa2ctbGtEaVRaenFkTzVGbG52N3dNaXc2STBFamxVZ3plSFR4V0NKaXQxdVo5Ty02akV3cVVWXzJRTmFodHlJX3l5RkdFVDQyblRqZ2pkUW4wMW5aaWoxd3JNUHdVbjZadk1qa0w3LThkb1FGeE12ZXRQVS1VYk5QMUttQ194VVQzLThGeDJSbjQ1OTJ0STFqaTlmQ0hrSk93N1FXZWZhNVlNY1Q2clpVLW9Dc01QeEhJZlI0?oc=5",
+          "time": "17h ago",
+          "body": "Amit Shah meets Sharad Pawar at Silver Oak in Mumbai, fueling realignment speculation  The New Indian Express",
+          "category": "politics",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Amit Shah meets Sharad Pawar at Silver Oak in Mumbai, fueling realignment speculation The New Indian Express"
+            ],
+            "tldr": "Amit Shah meets Sharad Pawar at Silver Oak in Mumbai, fueling realignment specul"
+          }
+        },
+        {
+          "id": "mumbai-politics-6-1797663111623",
+          "title": "Maharashtra to convert 33% of government technical schools into women’s ITIs: Skill development minister | Mumbai news - Hindustan Times",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQTWJyekNZZkZHZjFxNkFwTXZkWnlsSVVpR1RSRXV1Z3dCWDRwQmcxR1FqckxKNzRFMUw0bElhZmRLTEVRMVI4dUczUXRkQTNicmpoYTNqcVN1bm1lUkNDdGRVRFNkWDhXSGVaODlzUHg2WmZRZFZROHYxVVFVNWRJRFpoY2REb0ZKZG8yTnR3RDBtQ01Xc1RtR3BYaEk2MFYyZ3JULVo1d2FQYjVpWXNzRlFvYU1pS1d2NktGcUtXZV92VV9uWnlpRk1JQ0x6T0I2cVJ4OVZrR1JBRWwzTGxMODJXS2RtcXNNYnhhNU5aQUxSRWlwQ1VDa0dURC11RG5ubkNF0gGIAkFVX3lxTE9sdV9YcnYxNnEzd1ZuWEk2eUN2S3pWQ0FUbzVrX3ZCNk16WnR4UWdZeDJ2MU45eXNJa0lJYnZDRVRwaWY3Y3FteEY0NzExZHU5ZnpnT0VqbzJhNlJ0RVJPRi1YRFBEMk9sSDN0c3lkRWlRLXhaUWFlRERJX3NSVVBkRUxBcmFfX3JyMk1wUUdaaGlILTU0OEUyN0lXM29DY2xnYlNHYVdCdE11MTlqenduWnlnMXV1UU5JSnBWdkRvdEVTWGFjZUNWNEtWbW9WTzBjcGF0c0lRX0ZMaVNOclZqUzVQX21mMmxOaTRNVnRkdWx4RUN6VzgxR2N2TzZqUXVFQkFsajRkbg?oc=5",
+          "time": "Just now",
+          "body": "Maharashtra to convert 33% of government technical schools into women’s ITIs: Skill development minister | Mumbai news  Hindustan Times",
+          "category": "politics",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Maharashtra to convert 33% of government technical schools into women’s ITIs: Skill development minister | Mumbai news Hindustan Times"
+            ],
+            "tldr": "Maharashtra to convert 33% of government technical schools into women’s ITIs: Sk"
+          }
+        },
+        {
+          "id": "mumbai-politics-7-1797663111623",
+          "title": "Is Sharad Pawar's NCP (SP) Heading For NDA? Amit Shah's Mumbai Visit Fuels Buzz - NDTV Profit",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTmdEM3RZbW9yQS1xeTFWUkdwa1ZjVmFJUk5ZWDBiazJRd0lLa29FZGdUanZMRHhZQWpLX2tqakVOeTdHY0U0dEktS1VBTHNlWnVnOEhIampOMXUxazFrX1lnSi1EVTlMaWc4aFlPclNTd1kyRGNiNDc3YVhWczhIVnEyakV2M2I3bVpJdWZPb2FEOGx1aThrb0Q2Y0l0bjNpVVVma2pwRDBJdDJWeHVaUDVYNXotM3M?oc=5",
+          "time": "15h ago",
+          "body": "Is Sharad Pawar's NCP (SP) Heading For NDA? Amit Shah's Mumbai Visit Fuels Buzz  NDTV Profit",
+          "category": "politics",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Is Sharad Pawar's NCP (SP) Heading For NDA?",
+              "Amit Shah's Mumbai Visit Fuels Buzz NDTV Profit"
+            ],
+            "tldr": "Is Sharad Pawar's NCP (SP) Heading For NDA?"
+          }
+        }
+      ],
+      "finance": [
+        {
+          "id": "mumbai-finance-0-1797663111601",
+          "title": "Stock Market Holiday Next Week – NSE, BSE to Remain Closed on December 25 for Christmas; Check MCX and US Market Schedule - Kotak Neo",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPS1h1eW8xOGI5ZEt6dmF3U0N2SnFTYmh0YzZZS0pheXlIVWRZZ1ZBT0hjTEhNbzZCY19GOEd1bl9oQ0Q5MlJ4bGpub2d0ODV2ZG9xUGgwUGJNamFXTXNpNkRMdmtwSHpFRTJFMHY2Q3gwaE9hQmI3SGVvV0liUnR5Q1NmNW44OEF4MmQ1NERkczRPWjRwWndKTzliSlNuVlBPY0hPNFhNaDAtREVMMF9ySWMwTV91SS1KbVZBYzdWeEtac0Y1a3dfWnVDYlBXaWJfWHNLcg?oc=5",
+          "time": "7h ago",
+          "body": "Stock Market Holiday Next Week – NSE, BSE to Remain Closed on December 25 for Christmas; Check MCX and US Market Schedule  Kotak Neo",
+          "category": "finance",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Stock Market Holiday Next Week – NSE, BSE to Remain Closed on December 25 for Christmas; Check MCX and US Market Schedule Kotak Neo"
+            ],
+            "tldr": "Stock Market Holiday Next Week – NSE, BSE to Remain Closed on December 25 for Ch"
+          }
+        },
+        {
+          "id": "mumbai-finance-1-1797663111601",
+          "title": "BSE shares log 9% gains after sharp hike in charges on options contracts - The New Indian Express",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPb2k3a3FBRUdsV2NhRDdGWXF5LWN1X21KUWdUTWZ1RUNzLVBwMUtRVWRGXzNiTXpiZm5KcVBmdVJKSjctU09fa1FzbUlIU0ExRWIwVkhkb0RJVklQT0h1WUQ3bHZOTGViY1FrQ2RSU0tuSmRMY2FpSFZDSEd4N2Q1UnB1ODJnWUlTTGVOTUFFWGFLUVRpWGRVb0lLWHgyMEUtUGVVdkhiUXdnbjM5VzVhQ1g3V0IwUXR0cE9CczFQMF9HblnSAdABQVVfeXFMT0JNOXBnR0sybVhvVFByOFVSaDVpd0hVaWtjaXRRRENiZTdpLUpLQ1FzRDhvbmlmR2kyMGw2V3c1Mm9pWFZfUk1Wb3ZoVGE1Nk8xTlBMMmNHV0gyOXMwbV9xNVBsUE1IcGxvZmJwU25XdmpobEpRc3A0R0JzNWJtY3NzQ1gtMkNPQWhVRHJqUUtsY1FzSmlVUWNfeVZ3bkp1ZWtOMDNoNko0bFRUeXFkRmFKaDkwUVNxYUN3cHl3MFUtb2RzV0tfVnY2UTJPS0cxTA?oc=5",
+          "time": "4h ago",
+          "body": "BSE shares log 9% gains after sharp hike in charges on options contracts  The New Indian Express",
+          "category": "finance",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "BSE shares log 9% gains after sharp hike in charges on options contracts The New Indian Express"
+            ],
+            "tldr": "BSE shares log 9% gains after sharp hike in charges on options contracts The New"
+          }
+        },
+        {
+          "id": "mumbai-finance-2-1797663111601",
+          "title": "Indian shares log weekly losses as higher crude, AI stock bounce-back temper sentiment - Reuters",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSGdjTGl6NDg3aG9qaGRzY0VRTkJnQkVpV3N6YkRocWFUT0MxM3I1LTBValBSSnJ2d1ppU05WdE9QcE4tckVTRi1vano3MWZTazN5NXZDS2RRS1Z6U20wRklLWTM5OGplNDNENmNkV3hyd0NyV1NSanZuYk02c2xQY3hOLVNIME95RWUtaDRpX0w4Rm45TUNTa25TZnZ6UXI5bGl1aVBzZklhX3Y5?oc=5",
+          "time": "20h ago",
+          "body": "Indian shares log weekly losses as higher crude, AI stock bounce-back temper sentiment  Reuters",
+          "category": "finance",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Indian shares log weekly losses as higher crude, AI stock bounce-back temper sentiment Reuters"
+            ],
+            "tldr": "Indian shares log weekly losses as higher crude, AI stock bounce-back temper sen"
+          }
+        },
+        {
+          "id": "mumbai-finance-3-1797663111601",
+          "title": "Stock markets edge higher on buying in PSU banks & healthcare stocks, FII inflows - Deccan Herald",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUGJwTFZMbnlDT3Y1N3VNbjZGOFdTZldLZmtibjlYeEU1b0lvN2xXc1EwaVBudlVNRmloa3FzTjgtOG9NcVBqX0I1UjFCS0dERkxGcW5EYnRmQ1NtQ0Y0cUdXT3FUNGh4aFRFdDVKWWtTaWlFRU9NVHVEUkRpMHZPejY0NFhmdmEzbmEyYktPS1JJZjZSakZMbHN4am5MY1ZBNkJ6LVdmUW5sc0xudmtzdXdSekZLZEVsRmdXRHJock9DMUxQQmtrVS1Kbno?oc=5",
+          "time": "19h ago",
+          "body": "Stock markets edge higher on buying in PSU banks & healthcare stocks, FII inflows  Deccan Herald",
+          "category": "finance",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Stock markets edge higher on buying in PSU banks & healthcare stocks, FII inflows Deccan Herald"
+            ],
+            "tldr": "Stock markets edge higher on buying in PSU banks & healthcare stocks, FII inflow"
+          }
+        },
+        {
+          "id": "mumbai-finance-4-1797663111601",
+          "title": "NSE vs BSE: Which exchange stock to buy after sharp rally, brokerage upgrades and fee changes? Experts decode, target - Livemint",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMikAJBVV95cUxONUFuODlTd0N2a1JFS3VQdWVLOXhNUUFxRVZmTVR5N2lhRlctYzFaYWx2T01RWnBmSEhKV3h4Tl8tSWZqWjYtTUFUdmpuanBtLXN0emZGNVdxSkxONmV5eHRLdzBSNU9BcjJhX0RWWVAxU2MxYlVBVEFkUkRwYThFYjdqSmdUd2RlaFpFLWFRdEo4REtEZl9oZmhHMHpPZ2ZTTUVjckRmNGVvMEdTMDVMYVZpR251UERDRlV1aDZKQndqb0FraU9hNVRpdXNxeGppdlNyM09tQmhZeUVMOXBvMGFpeC1ieDl2bUJ3QWhGVHMwa0hacnNwOHFIMC1jcU9wZEV5M2ZXU2VCeTc3TW1rRdIBlgJBVV95cUxQX05MOHp0cVJMQnE3QkIxMmJHYll2cHBTcWM1cl9OdVdLYWtvNzdmZkRZU0FUZ2V4eFBBODdXUjJNLVJPUDY1VldiVy1LandKN2l3SlNZcGRud2Y1MGVJVmhaS1REUU5DNF9SMDhoelg4NVB1RHc4Y09kN2otVElLRENGeUJkd3lQZ1hmdmRJQ3FUSmg1WnU0S1A5czZYVEotenZGd0NFVXJpNHh5Zk5KUTFYS3FGSEtuaEZCY0hQZ3FWa0wxY2ZoenllMkpuM2FQUzl2TFZEWmJQS295bEZEOEhwWXE2TzZsUkJ1bzRxc3dzZmFjeWlqQnBpMF9zZDY4MDRxUWJ6OFh1V1NTRWFxSDRZWmt4QQ?oc=5",
+          "time": "21h ago",
+          "body": "NSE vs BSE: Which exchange stock to buy after sharp rally, brokerage upgrades and fee changes? Experts decode, target  Livemint",
+          "category": "finance",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "NSE vs BSE: Which exchange stock to buy after sharp rally, brokerage upgrades and fee changes?",
+              "Experts decode, target Livemint"
+            ],
+            "tldr": "NSE vs BSE: Which exchange stock to buy after sharp rally, brokerage upgrades an"
+          }
+        },
+        {
+          "id": "mumbai-finance-5-1797663111601",
+          "title": "Sensex, Nifty Witness Sharp Closing Auction Volatility as Sensex Swings 780 Points on 18 December - Kotak Neo",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOd29JSGJxeWpLdWJtYVlYZWQ1a2VVdHBXWkN2UmVWZ0J5eDdoQUc4VGttOUwwejY5aGRJWnlHVF9UVUNmdFc5MThDQVBMb0tySndGNHZlc0JINmloT3JQNWYyMDdaWFUtODZDQVRTc2ktSV9RUzZVdWNTYzEwcWlCamxwZTZwcGtYOEJsMjZ0Wmh5TzFOQnNhbk1FbjJqRHpJck1ULUVkU3lfTE9HSEl4S2tEN0ZKZHF3OUlLZ0VXU0JneVNNc2xVX1kwSFFPRmd3NTZMNw?oc=5",
+          "time": "18h ago",
+          "body": "Sensex, Nifty Witness Sharp Closing Auction Volatility as Sensex Swings 780 Points on 18 December  Kotak Neo",
+          "category": "finance",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Sensex, Nifty Witness Sharp Closing Auction Volatility as Sensex Swings 780 Points on 18 December Kotak Neo"
+            ],
+            "tldr": "Sensex, Nifty Witness Sharp Closing Auction Volatility as Sensex Swings 780 Poin"
+          }
+        },
+        {
+          "id": "mumbai-finance-6-1797663111601",
+          "title": "Atomberg, OYO make stock market debut after contrasting IPO responses - Free Press Kashmir",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOFRiNTRHRERNWmM5MGtsdFFXYW1RMTkyM2pHS2xMVC1Bd0NmUHNkVjBiczEybXJLc2dtdWRIX3J3eTZOV0FfVVllOFZrMjJtN2JTcVFkYWZpYW1YUnVsaDZiUENBemNHemRybkV5X25HendlTms4S3FRc0liRU9IMEM5eDRWcmRDOHVKeWh5TXFpcFZhaS1MU0lhc2Z3TGt4U2VkR3BpZGw2U2NsRjdz0gG0AUFVX3lxTFBpdmg5QWJpS1pJUmY3S1VpQmtBemg4MmpkTTk0RHBmZlBhM28zR1o1WkdNNEVHNzlkODZLZVVTYTB3R2tubkE4N2VJTG5vRnBWNGI2aUwxSHpJWHRZWHFtcmRscXFzQWNKeGlXMjlhMHZXS3EzT25ON2Y5cTg1aUV1SnZwdjhWVkladEszQmpPa3YwMXFzdlRWNkhHRnZyZXFkVnduVTl2djl4clhBUS1WWU9rVQ?oc=5",
+          "time": "23h ago",
+          "body": "Atomberg, OYO make stock market debut after contrasting IPO responses  Free Press Kashmir",
+          "category": "finance",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Atomberg, OYO make stock market debut after contrasting IPO responses Free Press Kashmir"
+            ],
+            "tldr": "Atomberg, OYO make stock market debut after contrasting IPO responses Free Press"
+          }
+        },
+        {
+          "id": "mumbai-finance-7-1797663111601",
+          "title": "Supreet Chemicals Share Price Today, Supreet Chemicals Stock Price Live NSE/BSE Updates - The Economic Times",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdWFaZzlHRXk4akg2azExRWZrSmxkRDdfTDZjTzVDaEJxLUZYRml6MlR1Y2tycy1tVTZUd056UVQ4ckxGelY4N3E5NjdSVGVjMGRwalJLZzlZa0Jfa2FYVnFNUzFyeWhoOUNUV25WNF84YzJxR29FSktPSnBLWk4ySFdXRS0?oc=5",
+          "time": "4h ago",
+          "body": "Supreet Chemicals Share Price Today, Supreet Chemicals Stock Price Live NSE/BSE Updates  The Economic Times",
+          "category": "finance",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Supreet Chemicals Share Price Today, Supreet Chemicals Stock Price Live NSE/BSE Updates The Economic Times"
+            ],
+            "tldr": "Supreet Chemicals Share Price Today, Supreet Chemicals Stock Price Live NSE/BSE "
+          }
+        }
+      ],
+      "technology": [
+        {
+          "id": "mumbai-finance-9-1797663111601",
+          "title": "Johnsoncab Electric. Nine Monthly Results, Nine Monthly Earnings for Johnsoncab Electric. - The Economic Times",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQM0hIek5kZHZhZGRrejZBVjZSODZjenk2ZWp6c2hLLW9qNlkwSm1NQ010Y1NHR2tzanp3ZDc0MTNZYnRER1NYclIySlNMVEswQUNSYkp0d1dMZjJibmtEX0tIZzR0Mm5RMWZuMk9EOTY0bmJNRW9PSVZ2UUlNc0ZfZ1VwcWNodGVhV09HeVlHeUx1Zw?oc=5",
+          "time": "2h ago",
+          "body": "Johnsoncab Electric. Nine Monthly Results, Nine Monthly Earnings for Johnsoncab Electric.  The Economic Times",
+          "category": "technology",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Nine Monthly Results, Nine Monthly Earnings for Johnsoncab Electric."
+            ],
+            "tldr": "Nine Monthly Results, Nine Monthly Earnings for Johnsoncab Electric."
+          }
+        },
+        {
+          "id": "mumbai-technology-0-1797663112915",
+          "title": "TCS bags MHADA deal to build AI-powered Maharashtra rental housing portal - Mid-Day",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNTkJpMWRuc0tuR25CZng1X0MtSUlkaDdSMnlJdTN2endVME1qNFZiUTlEMGptOFB4aVEyaVdIdmJUbWtaVDhNUW9FUVZVc3lZcHR6T2VRZ3dGejVvdXBHTlNZUmxhMXR6ZDFFSWs1T2dWQnQwN01fdzRJTHpFMHh5dGhVSDZucUtNRHdKQWpWa3B2VTl1VzdQNWRIU0J1eVVOb3N3QURvVi1fQUJoMXkxRl83MEdSNnVMUkFVWnBkVmFFanhpYTVKbWVvamdzbkgyNERiSDd3?oc=5",
+          "time": "4h ago",
+          "body": "TCS bags MHADA deal to build AI-powered Maharashtra rental housing portal  Mid-Day",
+          "category": "technology",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "TCS bags MHADA deal to build AI-powered Maharashtra rental housing portal Mid-Day"
+            ],
+            "tldr": "TCS bags MHADA deal to build AI-powered Maharashtra rental housing portal Mid-Da"
+          }
+        },
+        {
+          "id": "mumbai-technology-1-1797663112915",
+          "title": "MHADA selects TCS to build Maharashtra’s digital rental housing portal - NYOOOZ",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcXpWd3IxQk90djI1SXJHemliR0E3ZmtqNDhTX2l5TncxeDZ6VkxSUUZORFBlTWN6S0ZlcnlncW5NWV9sNlZQMi1TR3FFLWxHckdHeHBxTTc5MV9Lc3JpckdZcEtjRTBDWDZsXzU3WHhDNnN5UXJQZ2JfaTZ2MkJ3eWlzN0FVYU5LSGNNU01ra21Ic0U?oc=5",
+          "time": "4h ago",
+          "body": "MHADA selects TCS to build Maharashtra’s digital rental housing portal  NYOOOZ",
+          "category": "technology",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "MHADA selects TCS to build Maharashtra’s digital rental housing portal NYOOOZ"
+            ],
+            "tldr": "MHADA selects TCS to build Maharashtra’s digital rental housing portal NYOOOZ"
+          }
+        },
+        {
+          "id": "mumbai-technology-2-1797663112915",
+          "title": "AIShield Appoints Dr Shivkumar Pandey as Chief Executive Officer - https://hrtoday.in/",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWTRvMDR2ckpHajlRUEhhakdJUmlqbjJEaEtoVHB1dE14Z3VlbmtIMFNFU0hXaDc3dUNGWnpqOFQyTnBjOW9RTk9rR2JNa1Jwb0V2ejhUZGpTSVhrY1c3cUYtNzBfVmFRbEVjMjE4MXdfQnhXR1VRaDNUS21oS1BSMkxqMHlWRVFXTlNfYg?oc=5",
+          "time": "10h ago",
+          "body": "AIShield Appoints Dr Shivkumar Pandey as Chief Executive Officer  https://hrtoday.in/",
+          "category": "technology",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "AIShield Appoints Dr Shivkumar Pandey as Chief Executive Officer https://hrtoday.in/"
+            ],
+            "tldr": "AIShield Appoints Dr Shivkumar Pandey as Chief Executive Officer https://hrtoday"
+          }
+        },
+        {
+          "id": "mumbai-technology-5-1797663112916",
+          "title": "TCS to Develop AI-Powered Rental Housing Platform for MHADA - Rediff Money",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONGptTzhMVzBEeDZkYnBlS1Z6WGhPNmVwdEFlRFhVQXBjTUUtU3VBXzJTeDl4SkN5eW82TkNmQ29vcTAxX0I5R3FwTzl2clVaNGliWlFkR0xURHFrRXEwaEV3a0t3Q0NCcU5EODJOSS0zd0tvWUE5c0xmLTZldWszaTljTnVIQ1d5V21lR21GQmdwQnp3aTNxcjkzS1B1TEYtSDkwMUVhUWtfSkRMcjl2X9IBtgFBVV95cUxQQUYyd0tWTHMtWXQyT3Y3Q0pOWVYyazR1azdzZlNxQi1COTFxaVpKOGI2Tk9vVHF5bUNGczVmYlhfQnBUR2NReXY5NG5ZYVR3UGVEM0VjWFNWMEJ0T1NVcWJ4WlVnWHpuUzRIZlBhcldlVnRINDA0YUZSZlNKODhablN4djNzYm1oSUtOMi12dEJEUHVLb1pldUU0T0xXRERiRzZhQ29vd0w0THJNR0J5OWthUDZ5dw?oc=5",
+          "time": "20h ago",
+          "body": "TCS to Develop AI-Powered Rental Housing Platform for MHADA  Rediff Money",
+          "category": "technology",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "TCS to Develop AI-Powered Rental Housing Platform for MHADA Rediff Money"
+            ],
+            "tldr": "TCS to Develop AI-Powered Rental Housing Platform for MHADA Rediff Money"
+          }
+        },
+        {
+          "id": "mumbai-technology-6-1797663112916",
+          "title": "IT Bombay-led BharatGen launches AI model to break language barriers in digital searches - The Times of India",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQR3N4X3NBeUcwUUJUV1RHYmVYQS05X2s3amZBbmJfejROa1UwNEtzWDdKZHZHSUJUNDB3RG5qWVJEV2FIWkx2UE1WckhDclh1cXZWNmV2MDZab3g0TU83WmRheEdnaHAtZlREaVpkWXE4Y21VQzNKMEtSRlQ1MDZaLUJQdGM5bXhfeDg5eV9DMk9WNHFOYjdzRUV1RlZVdGQ4cVVLN0x0RV93ZDE2a3U5R2lxVG1neHUySGRGNFZJd0NjdjRYSGFma2pBTFFMelIwQTB5Z1o2cEhhb3RhM0JiYklSYUpxR01GZHJ4SdIB8gFBVV95cUxOSXpTRVFDWlFNak51MGw5NnBsUG82QS1SWkowbl9QUDNJWlJCbDVwbk1heXBINTN3ZnJSYWloeHpCeHFBa2k3NTdoQTJzRkZ3QWp3S3pTRVJkbFRKVzBYTkdtOHZVaXVCTmNuOVhzZElPNlRUVVRVYWltN21nclJSYmZPNTlJRnZGZVhXcnBnNGtkZ29SMWZDN0VkV3RRZTVvVV9lbGVTREQ0UHRYRFZDQy1zQnlSNlp6UE1DTlVMYWlBQ2FqQ0gyYlVjVWpsWjJhV3FCMlYybi1lUkFlS0VzTEw1bk5VZno0WXVnS0JKWHJaUQ?oc=5",
+          "time": "16h ago",
+          "body": "IT Bombay-led BharatGen launches AI model to break language barriers in digital searches  The Times of India",
+          "category": "technology",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "IT Bombay-led BharatGen launches AI model to break language barriers in digital searches The Times of India"
+            ],
+            "tldr": "IT Bombay-led BharatGen launches AI model to break language barriers in digital "
+          }
+        },
+        {
+          "id": "mumbai-technology-7-1797663112916",
+          "title": "10 ways Amazon is supporting communities in Maharashtra - About Amazon India",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNnBwVExDT1d5ZWIwdmVZWEZDMWQxZ1VmbDFudXMxWmZnS2g5ZjNFOTZlQXZkeFM4NWF3WXVSaTNlS3JMbG9YX3BCQ3cyMDFMTE1YS2pWcmJyUmFPa2pvQ25rbXpfSktTMkpTOXowUkh1d1BvVXJHMG0wVHlDOXVtQU1JNmFLXzY4VkxSZDRaOUEwNFR1U0RrXzA3UDd1dw?oc=5",
+          "time": "20h ago",
+          "body": "10 ways Amazon is supporting communities in Maharashtra  About Amazon India",
+          "category": "technology",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "10 ways Amazon is supporting communities in Maharashtra About Amazon India"
+            ],
+            "tldr": "10 ways Amazon is supporting communities in Maharashtra About Amazon India"
+          }
+        },
+        {
+          "id": "mumbai-technology-9-1797663112916",
+          "title": "CBUAE participates in 21st Annual High-Level Meeting on Financial Stability and Regulatory and Supervisory Priorities in Rabat - https://www.indiagazette.com/",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOZHIzRUxuS1NocGhhSVlpQzJCclZQaF8xTmJ1R1A2bmh2SmVNS2h4bWFnZDBRdEYzQXFYM2J4dG0wYVhZeWh0cGhRR2QtZk43M2lwTFRxSXZpNzRwZm9LM0d3ZkZpa09LYUlRZDBhdi04SE5sMWJ4VUVLQnYwZHBiN25RM01hUnVsanE4Ynp4SW96X3h6UFVwQjF3TVQtbDJyQXFJWXd5dXNmTjRfNC1PYzFfcjF3ZlF4OTN4SzVOa3hVSG95cjhscUxkZ3FYT3BZVjZXRWhPTml2QnlrSkNJRjd1M29PRWE4VEU2LWtfNXgzZm9iRkx5NW5KWUtwMkE?oc=5",
+          "time": "23h ago",
+          "body": "CBUAE participates in 21st Annual High-Level Meeting on Financial Stability and Regulatory and Supervisory Priorities in Rabat  https://www.indiagazette.com/",
+          "category": "technology",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "CBUAE participates in 21st Annual High-Level Meeting on Financial Stability and Regulatory and Supervisory Priorities in Rabat https://www.indiagazette.com/"
+            ],
+            "tldr": "CBUAE participates in 21st Annual High-Level Meeting on Financial Stability and "
+          }
+        }
+      ],
+      "sports": [
+        {
+          "id": "mumbai-sports-5-1797663113040",
+          "title": "Auction Tracker IPL 2026: All Teams & Purse Details - Cricbuzz",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBkc1dpeUZ0ODB1elozXzlUVGhncUFlUmFramhvOXVWV2FRSVlrOVBWM0FEUVA2bmdMUFNGbC11MU9OS2RxNklqYXRhOTNRc19DdnVLdGxIbzZTTGFkbHBxbTBNSVQ2eGpuNmY2RVJyWQ?oc=5",
+          "time": "3h ago",
+          "body": "Auction Tracker IPL 2026: All Teams & Purse Details  Cricbuzz",
+          "category": "sports",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Auction Tracker IPL 2026: All Teams & Purse Details Cricbuzz"
+            ],
+            "tldr": "Auction Tracker IPL 2026: All Teams & Purse Details Cricbuzz"
+          }
+        },
+        {
+          "id": "mumbai-sports-11-1797663113041",
+          "title": "Breakdown of Matheesha Pathirana's IPL journey & salary from 2022 to 2027 - Khel Now",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE43MUlhZHNrSENvQ0NmMlFuOFhYUWQ3c0lyeXUyOE9uUV8xbFkzVk9VLW5FelpLNlptellhcUlHZkk4UzdLZU1na1Jmdy1vcnN1dFBsQkRNdkxCUlZGRURYdHFJUVRIWC10YUpMSHQxRzJOSmdSMEFoR242R2dDN0k?oc=5",
+          "time": "1h ago",
+          "body": "Breakdown of Matheesha Pathirana's IPL journey & salary from 2022 to 2027  Khel Now",
+          "category": "sports",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Breakdown of Matheesha Pathirana's IPL journey & salary from 2022 to 2027 Khel Now"
+            ],
+            "tldr": "Breakdown of Matheesha Pathirana's IPL journey & salary from 2022 to 2027 Khel N"
+          }
+        },
+        {
+          "id": "mumbai-sports-0-1797663115353",
+          "title": "IND vs SL Live: Rohit, Virat in focus as India face Sri Lanka in series decider",
+          "source": "TOI Sports",
+          "sourceUrl": "",
+          "time": "1h ago",
+          "body": "IND vs SL Live: Rohit, Virat in focus as India face Sri Lanka in series decider. [object Object]",
+          "category": "sports",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "IND vs SL Live: Rohit, Virat in focus as India face Sri Lanka in series decider. [object Object]"
+            ],
+            "tldr": "IND vs SL Live: Rohit, Virat in focus as India face Sri Lanka in series decider."
+          }
+        },
+        {
+          "id": "mumbai-sports-1-1797663115353",
+          "title": "Axar is 'not ahead', but for how long? The battle threatening Jadeja’s ODI future",
+          "source": "TOI Sports",
+          "sourceUrl": "",
+          "time": "20h ago",
+          "body": "Ravindra Jadeja’s place in India’s ODI side is no longer guaranteed, with Axar Patel emerging as a strong alternative ahead of the 2027 World Cup. While Jadeja’s experience and all-round value remain significant, his recent bowling returns and limited batting impact have raised questions over his future in India’s plans.",
+          "category": "sports",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Ravindra Jadeja’s place in India’s ODI side is no longer guaranteed, with Axar Patel emerging as a strong alternative ahead of the 2027 World Cup.",
+              "While Jadeja’s experience and all-round value remain significant, his recent bowling returns and limited batting impact have raised questions over his future in India’s plans."
+            ],
+            "tldr": "Ravindra Jadeja’s place in India’s ODI side is no longer guaranteed, with Axar P"
+          }
+        },
+        {
+          "id": "mumbai-sports-2-1797663115353",
+          "title": "‘IPL like a grandfather, has no competition’: Bhaji on why PSL cannot challenge IPL",
+          "source": "TOI Sports",
+          "sourceUrl": "",
+          "time": "6h ago",
+          "body": "Harbhajan Singh dismissed suggestions that the Pakistan Super League (PSL) poses a threat to the Indian Premier League (IPL), calling the Indian competition \"an ocean\" with no competition. The former India cricketer says the IPL does not depend on overseas stars, backs players' freedom to choose leagues but questions contractual breaches, and insists that the movement of a few players will not affect the IPL's stature or business.",
+          "category": "sports",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Harbhajan Singh dismissed suggestions that the Pakistan Super League (PSL) poses a threat to the Indian Premier League (IPL), calling the Indian competition \"an ocean\" with no competition.",
+              "The former India cricketer says the IPL does not depend on overseas stars, backs players' freedom to choose leagues but questions contractual breaches, and insists that the movement of a few players will not affect the IPL's stature or business."
+            ],
+            "tldr": "Harbhajan Singh dismissed suggestions that the Pakistan Super League (PSL) poses"
+          }
+        },
+        {
+          "id": "mumbai-sports-3-1797663115353",
+          "title": "Runs aplenty, answers scarce: India face big test in Sri Lanka series decider",
+          "source": "TOI Sports",
+          "sourceUrl": "",
+          "time": "3h ago",
+          "body": "The three-match series is locked at 1-1, setting up an intriguing decider. Sri Lanka won the opener at Visakhapatnam by six wickets after chasing down 341 with seven overs to spare, before India bounced back with a commanding 96-run victory in Bengaluru on Wednesday.",
+          "category": "sports",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "The three-match series is locked at 1-1, setting up an intriguing decider.",
+              "Sri Lanka won the opener at Visakhapatnam by six wickets after chasing down 341 with seven overs to spare, before India bounced back with a commanding 96-run victory in Bengaluru on Wednesday."
+            ],
+            "tldr": "The three-match series is locked at 1-1, setting up an intriguing decider."
+          }
+        },
+        {
+          "id": "mumbai-sports-4-1797663115353",
+          "title": "Vijay Hazare Trophy Live Score: Mumbai, Delhi, Karnataka in action",
+          "source": "TOI Sports",
+          "sourceUrl": "",
+          "time": "2h ago",
+          "body": "Vijay Hazare Trophy Live Score: Mumbai, Delhi, Karnataka in action. [object Object]",
+          "category": "sports",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Vijay Hazare Trophy Live Score: Mumbai, Delhi, Karnataka in action. [object Object]"
+            ],
+            "tldr": "Vijay Hazare Trophy Live Score: Mumbai, Delhi, Karnataka in action. [object Obje"
+          }
+        },
+        {
+          "id": "mumbai-sports-7-1797663115354",
+          "title": "'We are sportsmen, we have to build bridges': Wasim Akram on India-Pakistan hostility",
+          "source": "TOI Sports",
+          "sourceUrl": "",
+          "time": "4h ago",
+          "body": "Wasim Akram urged the next generation of India and Pakistan cricketers to show restrain when facing each other, but believes the responsibility lies with coaches and team managers. Reacting to the U-19 Asia Cup final controversy, the former Pakistan captain speaks about sporting respect, the changing equation between the neighbours and why he feels Indian cricket has moved ahead of Pakistan.",
+          "category": "sports",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Wasim Akram urged the next generation of India and Pakistan cricketers to show restrain when facing each other, but believes the responsibility lies with coaches and team managers.",
+              "Reacting to the U-19 Asia Cup final controversy, the former Pakistan captain speaks about sporting respect, the changing equation between the neighbours and why he feels Indian cricket has moved ahead of Pakistan."
+            ],
+            "tldr": "Wasim Akram urged the next generation of India and Pakistan cricketers to show r"
+          }
+        }
+      ],
+      "city": [
+        {
+          "id": "mumbai-general-1-1797663114215",
+          "title": "Indian H-1B worker alleges labour trafficking, $70,000 debt by US firm",
+          "source": "Times of India",
+          "sourceUrl": "",
+          "time": "20h ago",
+          "body": "Indian H-1B worker alleges labour trafficking, $70,000 debt by US firm. [object Object]",
+          "category": "city",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Indian H-1B worker alleges labour trafficking, $70,000 debt by US firm. [object Object]"
+            ],
+            "tldr": "Indian H-1B worker alleges labour trafficking, $70,000 debt by US firm. [object "
+          }
+        },
+        {
+          "id": "mumbai-general-2-1797663114215",
+          "title": "Swapnil Patel: Boyfriend of Indian influencer Urvashi Sakariya, 24, goes missing after her body is found in shallow grave in London park; family raises £7,000 to bring her home",
+          "source": "Times of India",
+          "sourceUrl": "",
+          "time": "1d ago",
+          "body": "Swapnil Patel: Boyfriend of Indian influencer Urvashi Sakariya, 24, goes missing after her body is found in shallow grave in London park; family raises £7,000 to bring her home. [object Object]",
+          "category": "city",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Swapnil Patel: Boyfriend of Indian influencer Urvashi Sakariya, 24, goes missing after her body is found in shallow grave in London park; family raises £7,000 to bring her home. [object Object]"
+            ],
+            "tldr": "Swapnil Patel: Boyfriend of Indian influencer Urvashi Sakariya, 24, goes missing"
+          }
+        },
+        {
+          "id": "mumbai-general-3-1797663114215",
+          "title": "Body of Indian man Harish Voggu found in Tennessee lake weeks after his car was discovered abandoned; autopsy ordered",
+          "source": "Times of India",
+          "sourceUrl": "",
+          "time": "3d ago",
+          "body": "Body of Indian man Harish Voggu found in Tennessee lake weeks after his car was discovered abandoned; autopsy ordered. [object Object]",
+          "category": "city",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Body of Indian man Harish Voggu found in Tennessee lake weeks after his car was discovered abandoned; autopsy ordered. [object Object]"
+            ],
+            "tldr": "Body of Indian man Harish Voggu found in Tennessee lake weeks after his car was "
+          }
+        },
+        {
+          "id": "mumbai-general-4-1797663114215",
+          "title": "‘Life feels like hell’: 25-year-old Indian returns from Canada after 7 years, struggles to adjust to Delhi; says he's hell-bent to leave again",
+          "source": "Times of India",
+          "sourceUrl": "",
+          "time": "4d ago",
+          "body": "‘Life feels like hell’: 25-year-old Indian returns from Canada after 7 years, struggles to adjust to Delhi; says he's hell-bent to leave again. [object Object]",
+          "category": "city",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "‘Life feels like hell’: 25-year-old Indian returns from Canada after 7 years, struggles to adjust to Delhi; says he's hell-bent to leave again. [object Object]"
+            ],
+            "tldr": "‘Life feels like hell’: 25-year-old Indian returns from Canada after 7 years, st"
+          }
+        },
+        {
+          "id": "mumbai-general-6-1797663114215",
+          "title": "Indian-born Nithya Raman sworn in as LA mayor, first South Asian woman to lead City Hall",
+          "source": "Times of India",
+          "sourceUrl": "",
+          "time": "4d ago",
+          "body": "Indian-born Nithya Raman sworn in as LA mayor, first South Asian woman to lead City Hall. [object Object]",
+          "category": "city",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Indian-born Nithya Raman sworn in as LA mayor, first South Asian woman to lead City Hall. [object Object]"
+            ],
+            "tldr": "Indian-born Nithya Raman sworn in as LA mayor, first South Asian woman to lead C"
+          }
+        },
+        {
+          "id": "mumbai-general-8-1797663114215",
+          "title": "Indian man says he lost his job in Canada while on vacation in India, has been a Canadian citizen for the past 10 years: Should I just stay in India?",
+          "source": "Times of India",
+          "sourceUrl": "",
+          "time": "6d ago",
+          "body": "Indian man says he lost his job in Canada while on vacation in India, has been a Canadian citizen for the past 10 years: Should I just stay in India?. [object Object]",
+          "category": "city",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "Indian man says he lost his job in Canada while on vacation in India, has been a Canadian citizen for the past 10 years: Should I just stay in India?. [object Object]"
+            ],
+            "tldr": "Indian man says he lost his job in Canada while on vacation in India, has been a"
+          }
+        },
+        {
+          "id": "mumbai-general-9-1797663114215",
+          "title": "Indian-origin woman loses US deportation battle after staying illegally for 20 years",
+          "source": "Times of India",
+          "sourceUrl": "",
+          "time": "7d ago",
+          "body": "An Indian-origin woman who overstayed her US visa for nearly 20 years has lost her deportation appeal. She argued that returning to India would affect her American daughter's health, education and safety. However, a federal appeals court upheld the decision, finding that the evidence did not establish the level of hardship required to cancel her removal.",
+          "category": "city",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "An Indian-origin woman who overstayed her US visa for nearly 20 years has lost her deportation appeal.",
+              "She argued that returning to India would affect her American daughter's health, education and safety.",
+              "However, a federal appeals court upheld the decision, finding that the evidence did not establish the level of hardship required to cancel her removal."
+            ],
+            "tldr": "An Indian-origin woman who overstayed her US visa for nearly 20 years has lost h"
+          }
+        },
+        {
+          "id": "mumbai-general-10-1797663114215",
+          "title": "Indian-origin London woman wins appeal after UK court rejects husband's secret India divorce",
+          "source": "Times of India",
+          "sourceUrl": "",
+          "time": "6d ago",
+          "body": "The Court of Appeal declined to recognise an Indian divorce decree granted without the wife's participation, allowing her divorce and financial remedy proceedings in England to continue. She said she learned of her husband's case in 2023, after English proceedings had begun. Judges said notification efforts and his conduct mattered to recognition and fairness. The ruling did not cancel the decree or decide her financial claims or separate challenge.",
+          "category": "city",
+          "city": "mumbai",
+          "summary": {
+            "bullets": [
+              "The Court of Appeal declined to recognise an Indian divorce decree granted without the wife's participation, allowing her divorce and financial remedy proceedings in England to continue.",
+              "Judges said notification efforts and his conduct mattered to recognition and fairness.",
+              "The ruling did not cancel the decree or decide her financial claims or separate challenge."
+            ],
+            "tldr": "The Court of Appeal declined to recognise an Indian divorce decree granted…"
+          }
+        }
+      ]
+    },
+    "aurangabad": {
+      "city": [
+        {
+          "id": "aurangabad-city-0-1797663115667",
+          "title": "Gold Rate Today In Maharashtra Cities: Check 18K, 22K, 24K Prices In Mumbai, Pune, Nagpur, Kolhapur & More - NDTV Profit",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOd2E2QXk1aXNPandkRmNWV1hFSjVHNVk3UTVTczZEZi1Ia2RKZUlCZXhLRlFYeURzNFFUMFpQTkk4ME0wU3ZEVm50Y1RPczNLNVRQNVptTGNfdElIblpnb3ZMWm5qcGY5RFoybXRLODRFOGt1THlxUGVSaWc2U0o4VjVaRENXb3RpM1hPV1ZCLVdxWDAwOWg4UXdEVDZuVGM2WkhGRzNpeERsN3p2T0ctNWh2X2tObDRhWndIVmVNRmJleXlGM1JVajQ4NTd6M0ZwMzNEQmJUZEhPODZWbzVNVWd0WEpFdS1TX2VrWUUzM2daQlFaY1dFU1B3cUpvZGd3OHMyTThHY3lZNWpwd0xXM2NjWDZqN2_SAZ8CQVVfeXFMTTNTcURFaF9jaHBuZHA5ai1Xdlo2UERhM0JVMHdIZUFKWjNmX2doS2cxZEs4NnNHTVVienhOVWJJRmdOX0xnelZxNXNNOUJsc1JsNi1yV2pvN25QMDZEdmtsMXl0eXlXUlF2c1MtVVAzSDZfT0pwSlRzcDJSS1o0cnJEMGVHZTRTcVc4Rk9jcE5oNUVMU2JQNThoVXkzb2tHQUh3U25nT29TTXh5ekFiZnBTdUNDa1poRVJDWmI3OGhHMU1GalN2Nkh6eDk5aVFNbndsV1hKOEVVbnFVdjdHTEJ3TXNvOEZqamZVaWNnV2dPa1NBR0txb1hnbDl0b2hBN3pqZ0xTWHZtWVlRR1dMbkZBNGswODRGZXp3MUV1SDQ?oc=5",
+          "time": "4h ago",
+          "body": "Gold Rate Today In Maharashtra Cities: Check 18K, 22K, 24K Prices In Mumbai, Pune, Nagpur, Kolhapur & More  NDTV Profit",
+          "category": "finance",
+          "city": "aurangabad",
+          "summary": {
+            "bullets": [
+              "Gold Rate Today In Maharashtra Cities: Check 18K, 22K, 24K Prices In Mumbai, Pune, Nagpur, Kolhapur & More NDTV Profit"
+            ],
+            "tldr": "Gold Rate Today In Maharashtra Cities: Check 18K, 22K, 24K Prices In Mumbai, Pun"
+          }
+        },
+        {
+          "id": "aurangabad-city-1-1797663115667",
+          "title": "Silver Rate Today in Aurangabad (19 Dec 2026) - Kotak Neo",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5jS1Z3VGhsdEcwSW4tQWIwanc2clp0SkZIRjB3NV9xSGRDS2FCVmhraXVhbk1nUXc3VDNydW51Q3ZQeDBVRTZ5OWdiU1NMeERpTkpFaXBoSEo3SXdKUEpOZ0ZuaU9OMzZ3WTFxZ2JUOWo5MmdvRTdtWGxn?oc=5",
+          "time": "9h ago",
+          "body": "Silver Rate Today in Aurangabad (19 Dec 2026)  Kotak Neo",
+          "category": "city",
+          "city": "aurangabad",
+          "summary": {
+            "bullets": [
+              "Silver Rate Today in Aurangabad (19 Dec 2026)  Kotak Neo"
+            ],
+            "tldr": "Silver Rate Today in Aurangabad (19 Dec 2026)  Kotak Neo"
+          }
+        },
+        {
+          "id": "aurangabad-city-2-1797663115667",
+          "title": "Top Indian boxers Nikhat, Minakshi and Jaismine progress at Elite Women’s National Championships - Firstpost",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPRllBYkc4UlV0U0lZRUpNQUdMUG50UzFfYkMtRVJZVkFTSEthSk5fZXJ2aVlCZEZuVGlSRHlENUpvUnNmSldRUDVQajNydG5KTi01WHlUOHU1RjBoSE5tSmVFZWhZY21ZV05fdzdjRlZabkh6QUkxSkRwbjY1dkJvd2IzSThYM2ZVelJPWDA3VkRBdU1id2ozWHFiS3Q5NXhYQXpvVHpHX2lyMWNfNF9nNm9HX2Q0TzEzSDlZUnVZM1E1d3NrVnpkZXI4OXBHZzV5WUM5dlp2QmLSAd4BQVVfeXFMT0Z0UXQ5SzVzQW9mMFpKRmJRRzJBT05jUkRMUUVIc0g0LWp6TUdSY3lfcWVKbFVRX2ZuT2U4Rk9VV1hHbEszYjdhMmphaXJqc3FRU1RoN2VuZkhHUUhJN1VuR2RFbzJZaGdETmRNbjdITkVaSU5GZ0Y4Y0NSSVd1bW9nREhIbWVqMHZsQ2g3MzdwUnhjcENFbDZad0ZwUlFxZ1Vfbm9URmRsX3MwVlhDazN3eHNJUEl5b2tKLVRHQ1h4V29qTzBSeHF3MXkzUGdkSWlZTUlqV3lucGRlQkdn?oc=5",
+          "time": "23h ago",
+          "body": "Top Indian boxers Nikhat, Minakshi and Jaismine progress at Elite Women’s National Championships  Firstpost",
+          "category": "sports",
+          "city": "aurangabad",
+          "summary": {
+            "bullets": [
+              "Top Indian boxers Nikhat, Minakshi and Jaismine progress at Elite Women’s National Championships Firstpost"
+            ],
+            "tldr": "Top Indian boxers Nikhat, Minakshi and Jaismine progress at Elite Women’s Nation"
+          }
+        },
+        {
+          "id": "aurangabad-city-3-1797663115667",
+          "title": "Substantive Equality Permits Special Measures: Supreme Court Asks BCI, NLU Consortium To Examine... - Verdictum",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPSWxHQUx2TGFwSWhjejlTYjlMNk84RWhNbFhpTTNYakVvX3ktMEQxNUtxVmxIeXZOVWl6R0s0SnVaVkR5VG4wcjZfY1hyWkxic205c192MVBBdkkyLWRDaHMtb0k4bzIxTUl1ZXlhemhCWGMxV0gyb3RnbFFVZTNHN1RHREhMbTU4dk9vSGVqU2k3SWN5bnNuMVB5UlBPc3RHQkVWMG0tSTBXZHozNVpIaVlVaDVtVVcxYmJHSFpla1gtM0lkRmV3VUUyckliV0l3VFp0U2hYRTQwc1nSAeABQVVfeXFMTWkzSHRTcDVPWTQyOTJ0OUZrOTJRYk0zVmxtdGJScGxBdVFUWjlVcGtVR1RVYzM1bGJGM2ZrUWlTVkM5V1hEUm1RcEh4RVRJWTByWThLQ2dYdlpxcWU4MUhHT0x5Tlc0cGozRXFLbTBoa19PYjlpYTVRQW5PUTREcWFJLWRsOERDbFBtVDFpbGlWZzE1Y1oxdXVlekJ4VzR3NWZ5bUd3RjJpMnNXT3FXMWlveFYxdmE5NTJHMGRGUVRBc1pzcTRncUE3dmpSTGRIY3lCZFBleDZUcGFwSmFsQWQ?oc=5",
+          "time": "21h ago",
+          "body": "Substantive Equality Permits Special Measures: Supreme Court Asks BCI, NLU Consortium To Examine...  Verdictum",
+          "category": "city",
+          "city": "aurangabad",
+          "summary": {
+            "bullets": [
+              "Substantive Equality Permits Special Measures: Supreme Court Asks BCI, NLU Consortium To Examine..."
+            ],
+            "tldr": "Substantive Equality Permits Special Measures: Supreme Court Asks BCI, NLU Conso"
+          }
+        },
+        {
+          "id": "aurangabad-city-4-1797663115667",
+          "title": "Danve seeks reactor safety policy after Chhatrapati Sambhajinagar chemical plant accident - The Times of India",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOQjIxVkNmblNJd18wRHVBUWtsT3ZHRnQwbGlkekJJSnlKQ1NQNzRyUmZHMUFoa3pBR05YS2JRYy1MOXh5RXluLTVNaVNEcmE3ZDUzQjB3UFpzdzE0emp0NzFTaklPb19IYmNxckRmb3hkMWlBRGpXaURLRVR4bHFlUUZFNjNSdDFtNHFNOThHeWg1dHp6Uk9WMkdCWjNBWTJJdWR2UTVycWNUb0tnZ3o3c1R2SEtLLWM0T1haa2xhZ2N0UU1JNWYxQkx0MUZOeXpxaVRDY0RvMzB5MjFfcHhhRUhjLVlWRHNBRWM4cUhlX01VcDREVndPQnk4NNIB-wFBVV95cUxOQjIxVkNmblNJd18wRHVBUWtsT3ZHRnQwbGlkekJJSnlKQ1NQNzRyUmZHMUFoa3pBR05YS2JRYy1MOXh5RXluLTVNaVNEcmE3ZDUzQjB3UFpzdzE0emp0NzFTaklPb19IYmNxckRmb3hkMWlBRGpXaURLRVR4bHFlUUZFNjNSdDFtNHFNOThHeWg1dHp6Uk9WMkdCWjNBWTJJdWR2UTVycWNUb0tnZ3o3c1R2SEtLLWM0T1haa2xhZ2N0UU1JNWYxQkx0MUZOeXpxaVRDY0RvMzB5MjFfcHhhRUhjLVlWRHNBRWM4cUhlX01VcDREVndPQnk4NA?oc=5",
+          "time": "17h ago",
+          "body": "Danve seeks reactor safety policy after Chhatrapati Sambhajinagar chemical plant accident  The Times of India",
+          "category": "politics",
+          "city": "aurangabad",
+          "summary": {
+            "bullets": [
+              "Danve seeks reactor safety policy after Chhatrapati Sambhajinagar chemical plant accident The Times of India"
+            ],
+            "tldr": "Danve seeks reactor safety policy after Chhatrapati Sambhajinagar chemical plant"
+          }
+        },
+        {
+          "id": "aurangabad-city-5-1797663115667",
+          "title": "MGM Tender Scam: Satish Chavan Arrested - Nagpur Today",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ERW1FeHIyWnozVVFSU19NamR2Nm85bm91MmxUd0FCN1hfZmdvcm1FSkN5eVhEcmNjVjgycHkxQlFGNFRSZ0IxZHpUQlNIdGNVVjJaMVFPUWVkem9kVm13SFlRdDhSRXFtdXh3alUxNFluelRC?oc=5",
+          "time": "23h ago",
+          "body": "MGM Tender Scam: Satish Chavan Arrested  Nagpur Today",
+          "category": "city",
+          "city": "aurangabad",
+          "summary": {
+            "bullets": [
+              "MGM Tender Scam: Satish Chavan Arrested  Nagpur Today"
+            ],
+            "tldr": "MGM Tender Scam: Satish Chavan Arrested  Nagpur Today"
+          }
+        },
+        {
+          "id": "aurangabad-city-6-1797663115667",
+          "title": "Jaismine Arundhati among 5 Services boxers to enter semifinals at National C'ships - The Week",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOUUtxLURudWxkYUtPTWd6NFBsZVEwaDVxbmh1YUJsTks2Q1RETFBBdC00REp5VWF0NTcwOTB4VzZ1Z3BiSGlrb01oTUx6WEhpMXBMQ2JmTVNYMkZtMW9EMEZfN3g5c1ZBNzUySUw5VE1vbUJvZTV5a1A0MHljWTlnLXgtTDNwaDBjZF9sdktaNElmYzNPMWl0aHIwcm42dUlwa1h3QS14Y0I3V1E2NzFnbVU5TUlIamVNaHRJMmtMbm1JcFVyS1NQanRGN19MRWU5ekwxV2IyRm5NZXRfOEHSAd4BQVVfeXFMTlFLcS1EbnVsZGFLT01nejRQbGVRMGg1cW5odWFCbE5LNkNURExQQXQtNERKeVVhdDU3MDkweFc2dWdwYkhpa29NaE1MelhIaTFwTENiZk1TWDJGbTFvRDBGXzd4OXNWQTc1MklMOVRNb21Cb2U1eWtQNDB5Y1k5Zy14LUwzcGgwY2RfbHZLWjRJZmMzTzFpdGhyMHJuNnVJcGtYd0EteGNCN1dRNjcxZ21VOU1JSGplTWh0STJrTG5tSXBVcktTUGp0RjdfTEVlOXpMMVdiMkZuTWV0XzhB?oc=5",
+          "time": "16h ago",
+          "body": "Jaismine Arundhati among 5 Services boxers to enter semifinals at National C'ships  The Week",
+          "category": "city",
+          "city": "aurangabad",
+          "summary": {
+            "bullets": [
+              "Jaismine Arundhati among 5 Services boxers to enter semifinals at National C'ships The Week"
+            ],
+            "tldr": "Jaismine Arundhati among 5 Services boxers to enter semifinals at National C'shi"
+          }
+        },
+        {
+          "id": "aurangabad-city-7-1797663115667",
+          "title": "BOM Recruitment 2026 Notification Out, Apply Online Starts For 500 Generalist Officers - Adda247",
+          "source": "Google News",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNS0pGMFpuSVdvQTNPajQzcENHQmk1cUNYY2gxZUxQRUpCUndDb1laQXV5eThMMElNSzMyMm9jNzdrYTh2MkNHMmp5Zk5saEN0ZUlTdlpBWWdNMm9fdUU5ZXFEb2ZsS0Jmeld0Nkw3ZDF1WTdRam5zV1VKUWR4aUctVl8wSHVCYWJublpYNWtjYXhLY3pRRnc?oc=5",
+          "time": "1h ago",
+          "body": "BOM Recruitment 2026 Notification Out, Apply Online Starts For 500 Generalist Officers  Adda247",
+          "category": "city",
+          "city": "aurangabad",
+          "summary": {
+            "bullets": [
+              "BOM Recruitment 2026 Notification Out, Apply Online Starts For 500 Generalist Officers Adda247"
+            ],
+            "tldr": "BOM Recruitment 2026 Notification Out, Apply Online Starts For 500 Generalist Of"
+          }
+        }
+      ]
+    }
+  }
+}
